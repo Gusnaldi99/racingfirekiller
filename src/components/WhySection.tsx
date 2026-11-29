@@ -41,7 +41,7 @@ export default function WhySection() {
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
             <div>
               <div className="text-xs sm:text-sm font-heading font-bold text-rfk-red-light tracking-wider uppercase mb-3">
-                01 / KEUNGGULAN &bull; KETAHANAN MAKSIMAL
+                01 / KEUNGGULAN
               </div>
               <h2 className="text-3xl sm:text-5xl font-extrabold uppercase font-heading tracking-tight text-rfk-white leading-tight">
                 SAAT API MUNCUL, <br />
@@ -49,7 +49,7 @@ export default function WhySection() {
               </h2>
             </div>
             <p className="text-base sm:text-lg text-rfk-silver-light max-w-lg font-sans leading-relaxed">
-              Kondisi ekstrem pada mobil balap dan modifikasi membutuhkan pemadaman instan yang tidak merusak komponen bernilai tinggi. Racing Fire Killer Hartindo AF11E hadir sebagai solusi pemadaman yang bersih dan aman.
+              Mobil balap dan mobil modifikasi membutuhkan perlindungan kebakaran yang mampu bekerja cepat tanpa meninggalkan residu pada komponen kendaraan. RFK Hartindo AF11E menawarkan pemadaman yang bersih dengan media nonkonduktif.
             </p>
           </div>
         </ScrollReveal>
@@ -95,8 +95,8 @@ export default function WhySection() {
                 <div className="mt-6 pt-4 border-t border-rfk-border/40 flex items-center justify-between gap-4">
                   <span className="text-xs sm:text-sm font-heading uppercase tracking-wider text-rfk-silver font-semibold">
                     {index === 0
-                      ? "Dielektrik Tinggi: Aman ECU & Wiring Harness"
-                      : "Menguap 100%: Mesin Tetap Bersih"}
+                      ? "Nonkonduktif • ECU & wiring harness"
+                      : "Tanpa residu media pemadam"}
                   </span>
                   <svg
                     viewBox="0 0 88 22"

@@ -19,15 +19,15 @@ export default function ShowcaseSection() {
                 <Flag className="w-4 h-4 text-rfk-red-light" aria-hidden="true" />
                 <span>04 / SHOWCASE</span>
                 <span className="text-rfk-border" aria-hidden="true">/</span>
-                <span className="text-rfk-silver">TERUJI DI LINTASAN &amp; PAMERAN</span>
+                <span className="text-rfk-silver">INSTALASI RFK</span>
               </div>
               <h2 className="text-3xl sm:text-5xl font-extrabold uppercase font-heading tracking-tight text-rfk-white leading-tight">
-                DIPERCAYA DI AJANG <br />
-                <span className="text-rfk-red-light">MOTORSPORT BERGENGSI.</span>
+                RACING FIRE KILLER <br />
+                <span className="text-rfk-red-light">DI DUNIA MOTORSPORT.</span>
               </h2>
             </div>
             <p className="text-base sm:text-lg text-rfk-silver-light max-w-lg font-sans leading-relaxed">
-              Dari panggung modifikasi dunia SEMA Show Las Vegas hingga lintasan drifting bersama tim Garasi Drift, tabung dan sistem pemadam Racing Fire Killer melindungi mobil balap bernilai tinggi tanpa merusak komponen.
+              Dari BMW Passato yang tampil di SEMA Show Las Vegas hingga Driftbull milik Garasi Drift, RFK hadir pada berbagai proyek otomotif dan motorsport. Lihat bagaimana RFK 4 kg Fire Suppression Kit diintegrasikan pada masing-masing kendaraan.
             </p>
           </div>
         </ScrollReveal>
@@ -86,21 +86,21 @@ export default function ShowcaseSection() {
 
                     {/* Feature Highlights Pills */}
                     <div className="flex flex-wrap gap-2.5 mb-6">
-                      <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-rfk-charcoal/60 border border-rfk-border/60 group-hover:border-rfk-red/30 transition-colors text-xs sm:text-sm font-heading font-medium uppercase text-rfk-silver-light">
+                      <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-rfk-charcoal/60 border border-rfk-border/60 group-hover:border-rfk-red/30 transition-colors text-xs sm:text-sm font-heading font-medium text-rfk-silver-light">
                         <ShieldCheck className="w-3.5 h-3.5 text-rfk-red-light" aria-hidden="true" />
-                        Gas Bersih RFK Hartindo AF11E
+                        RFK Hartindo AF11E
                       </span>
-                      <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-rfk-charcoal/60 border border-rfk-border/60 group-hover:border-rfk-red/30 transition-colors text-xs sm:text-sm font-heading font-medium uppercase text-rfk-silver-light">
+                      <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-rfk-charcoal/60 border border-rfk-border/60 group-hover:border-rfk-red/30 transition-colors text-xs sm:text-sm font-heading font-medium text-rfk-silver-light">
                         <Gauge className="w-3.5 h-3.5 text-rfk-red-light" aria-hidden="true" />
-                        Tekanan Kerja 14 Bar
+                        Tekanan kerja 14 bar
                       </span>
-                      <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-rfk-charcoal/60 border border-rfk-border/60 group-hover:border-rfk-red/30 transition-colors text-xs sm:text-sm font-heading font-medium uppercase text-rfk-silver-light">
+                      <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-rfk-charcoal/60 border border-rfk-border/60 group-hover:border-rfk-red/30 transition-colors text-xs sm:text-sm font-heading font-medium text-rfk-silver-light">
                         <Zap className="w-3.5 h-3.5 text-rfk-red-light" aria-hidden="true" />
-                        Nonkonduktif Aman ECU
+                        Nonkonduktif
                       </span>
-                      <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-rfk-charcoal/60 border border-rfk-border/60 group-hover:border-rfk-red/30 transition-colors text-xs sm:text-sm font-heading font-medium uppercase text-rfk-silver-light">
+                      <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-rfk-charcoal/60 border border-rfk-border/60 group-hover:border-rfk-red/30 transition-colors text-xs sm:text-sm font-heading font-medium text-rfk-silver-light">
                         <Flame className="w-3.5 h-3.5 text-rfk-red-light" aria-hidden="true" />
-                        Padam Rata-rata 10 Detik
+                        Waktu pemadaman rata-rata 10 detik
                       </span>
                     </div>
                   </div>
@@ -108,7 +108,7 @@ export default function ShowcaseSection() {
                   {/* Action Link to Detail Page */}
                   <div className="pt-4 border-t border-rfk-border/60 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                     <span className="text-sm font-mono text-rfk-silver-light">
-                      5 Foto Dokumentasi Instalasi
+                      5 Foto Instalasi
                     </span>
                     <Link
                       href={`/showcase/${item.slug}/`}

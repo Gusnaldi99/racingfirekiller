@@ -43,7 +43,7 @@ export default function ProductSection() {
               </h2>
             </div>
             <p className="text-base sm:text-lg text-rfk-silver-light max-w-lg font-sans leading-relaxed">
-              Racing Fire Killer Hartindo AF11E tersedia dalam varian tabung mandiri 1 KG dan 2 KG hingga paket lengkap 4 KG Fire Suppression Kit motorsport, siap dipasang dengan braket kokoh atau sistem nosel multi-titik.
+              Racing Fire Killer menghadirkan dua lini produk perlindungan kebakaran kendaraan: Manual Series dengan APAR portabel berkapasitas 1 kg dan 2 kg, serta Suppression Series dengan Fire Suppression Kit 4 kg untuk kebutuhan motorsport. Seluruh produk menggunakan clean agent RFK Hartindo AF11E.
             </p>
           </div>
         </ScrollReveal>
@@ -77,7 +77,7 @@ export default function ProductSection() {
                   <span className={`text-xs sm:text-sm font-mono ${isSelected ? "text-rfk-white" : "text-rfk-silver"}`}>
                     {codeLabel}
                   </span>
-                  <span className="text-base sm:text-lg uppercase">{prod.capacity}</span>
+                  <span className="text-base sm:text-lg">{prod.capacity}</span>
                   <span
                     className={`text-xs uppercase font-semibold px-2 py-0.5 rounded ${
                       isSelected ? "bg-rfk-black/30 text-rfk-white" : "bg-rfk-charcoal text-rfk-silver-light"
@@ -128,12 +128,12 @@ export default function ProductSection() {
                 <span className="px-3 py-1 rounded bg-rfk-red/20 text-rfk-red-light font-heading font-bold text-xs sm:text-sm uppercase tracking-wider border border-rfk-red/30">
                   {activeProduct.badge}
                 </span>
-                <span className="text-xs sm:text-sm font-mono text-rfk-silver-light uppercase">
-                  {activeProduct.id === "rfk-4kg" ? "SISTEM PEMADAM MOTORSPORT LENGKAP" : `TABUNG ${activeProduct.capacity}`}
+                <span className="text-xs sm:text-sm font-mono text-rfk-silver-light">
+                  {activeProduct.subHeader}
                 </span>
               </div>
 
-              <h3 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold uppercase font-heading text-rfk-white tracking-tight mb-2">
+              <h3 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold font-heading text-rfk-white tracking-tight mb-2">
                 {activeProduct.name}
               </h3>
 
@@ -196,7 +196,7 @@ export default function ProductSection() {
                     <span>Material Tabung &amp; Tekanan Uji</span>
                   </div>
                   <div className="text-sm font-semibold text-rfk-white font-sans">
-                    {activeProduct.specs.material} (Tekanan Uji: {activeProduct.specs.testPressure})
+                    {activeProduct.specs.material} ({activeProduct.id === "rfk-4kg" ? "tekanan uji tabung" : "tekanan uji"}: {activeProduct.specs.testPressure})
                   </div>
                 </div>
               </div>
@@ -205,13 +205,9 @@ export default function ProductSection() {
               <div>
                 <a
                   href={`#kontak`}
-                  className="inline-flex items-center justify-center bg-rfk-red hover:bg-rfk-red-dark text-rfk-white font-heading font-bold text-sm sm:text-base tracking-wider uppercase px-7 py-4 rounded transition-colors duration-200 focus-visible:ring-2 focus-visible:ring-rfk-white min-h-[48px]"
+                  className="inline-flex items-center justify-center bg-rfk-red hover:bg-rfk-red-dark text-rfk-white font-heading font-bold text-sm sm:text-base tracking-wider px-7 py-4 rounded transition-colors duration-200 focus-visible:ring-2 focus-visible:ring-rfk-white min-h-[48px]"
                 >
-                  <span>
-                    {activeProduct.id === "rfk-4kg"
-                      ? "KONSULTASI FIRE SUPPRESSION KIT 4 KG"
-                      : `KONSULTASI TABUNG ${activeProduct.capacity}`}
-                  </span>
+                  <span>{activeProduct.ctaLabel}</span>
                 </a>
               </div>
             </div>
@@ -220,7 +216,7 @@ export default function ProductSection() {
 
         {/* Footnote */}
         <p className="text-xs sm:text-sm text-rfk-silver/80 text-center mt-6 font-sans">
-          * Seluruh unit Racing Fire Killer dijamin keaslian formula RFK Hartindo AF11E dengan garansi tekanan resmi selama 5 tahun.
+          * Seluruh produk menggunakan media pemadam asli RFK Hartindo AF11E dan dilengkapi garansi tekanan selama 5 tahun.
         </p>
       </div>
     </section>

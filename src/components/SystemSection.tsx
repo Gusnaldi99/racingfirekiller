@@ -36,7 +36,7 @@ export default function SystemSection() {
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
             <div>
               <div className="text-xs sm:text-sm font-heading font-bold text-rfk-red-light tracking-wider uppercase mb-3">
-                03 / SISTEM &bull; PROTEKSI AKTIF MOTORSPORT
+                03 / SISTEM PEMADAMAN
               </div>
               <h2 className="text-3xl sm:text-5xl font-extrabold uppercase font-heading tracking-tight text-rfk-white leading-tight">
                 DIRANCANG UNTUK <br />
@@ -44,7 +44,7 @@ export default function SystemSection() {
               </h2>
             </div>
             <p className="text-base sm:text-lg text-rfk-silver-light max-w-lg font-sans leading-relaxed">
-              Saat insiden terjadi di lintasan balap, respons cepat menentukan keselamatan. Sistem RFK dirancang untuk pemadaman seketika melalui tabung mandiri di kabin maupun paket sistem pelepas manual multi-nosel.
+              Respons cepat sangat penting saat terjadi kebakaran. RFK menawarkan alat pemadam api portabel 1 kg dan 2 kg untuk penggunaan manual, serta RFK 4 kg Fire Suppression Kit dengan aktivasi mekanis dan distribusi media pemadam melalui beberapa nosel.
             </p>
           </div>
         </ScrollReveal>
@@ -57,18 +57,18 @@ export default function SystemSection() {
               <div>
                 <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-rfk-charcoal text-rfk-silver-light text-xs sm:text-sm font-heading font-semibold uppercase tracking-wider mb-4 border border-rfk-border">
                   <Shield className="w-3.5 h-3.5 text-rfk-red-light" aria-hidden="true" />
-                  <span>Opsi 1: Tabung Portabel Mandiri</span>
+                  <span>Opsi 1: Alat Pemadam Api Portabel</span>
                 </div>
-                <h3 className="font-heading font-extrabold text-2xl sm:text-3xl uppercase text-rfk-white tracking-wide mb-3">
-                  Tabung Mandiri Kabin
+                <h3 className="font-heading font-extrabold text-2xl sm:text-3xl text-rfk-white tracking-wide mb-3">
+                  TABUNG PORTABEL 1 kg &amp; 2 kg
                 </h3>
                 <p className="text-sm sm:text-base text-rfk-silver-light font-sans leading-relaxed mb-6">
-                  Penempatan tabung 1.0 KG atau 2.0 KG di dalam kabin dengan braket dudukan kokoh yang mudah dijangkau pengemudi. Dilengkapi pin pengaman agar tabung dapat dilepas dan digunakan dalam hitungan detik saat darurat.
+                  Tabung 1 kg atau 2 kg ditempatkan di dalam kabin menggunakan braket, pada lokasi yang mudah dijangkau. Tabung dapat dilepas dari dudukannya dan dioperasikan secara manual saat diperlukan.
                 </p>
               </div>
               <div className="pt-4 border-t border-rfk-border/40 text-xs sm:text-sm text-rfk-silver-light font-mono flex items-center justify-between">
-                <span>Penempatan: Lantai Kabin / Konsol</span>
-                <span className="text-rfk-red-light font-bold">Respons Manual Instan</span>
+                <span>Penempatan: lantai kabin atau konsol</span>
+                <span className="text-rfk-red-light font-bold">Pengoperasian manual</span>
               </div>
             </div>
           </ScrollReveal>
@@ -77,20 +77,20 @@ export default function SystemSection() {
           <ScrollReveal delayMs={90}>
             <div className="h-full p-8 rounded-xl bg-rfk-surface border border-rfk-red/45 flex flex-col justify-between">
               <div>
-                <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-rfk-red/20 text-rfk-red-light text-xs sm:text-sm font-heading font-semibold uppercase tracking-wider mb-4 border border-rfk-red/30">
+                <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-rfk-red/20 text-rfk-red-light text-xs sm:text-sm font-heading font-semibold tracking-wider mb-4 border border-rfk-red/30">
                   <Radio className="w-3.5 h-3.5" aria-hidden="true" />
-                  <span>Opsi 2: Paket Sistem Pemadam Terintegrasi</span>
+                  <span>OPSI 2: RFK 4 kg FIRE SUPPRESSION KIT</span>
                 </div>
-                <h3 className="font-heading font-extrabold text-2xl sm:text-3xl uppercase text-rfk-white tracking-wide mb-3">
-                  Sistem Pemadam Pelepas Manual
+                <h3 className="font-heading font-extrabold text-2xl sm:text-3xl text-rfk-white tracking-wide mb-3">
+                  SISTEM PEMADAM TERINTEGRASI 4 kg
                 </h3>
                 <p className="text-sm sm:text-base text-rfk-silver-light font-sans leading-relaxed mb-6">
-                  Sistem pemadam motorsport terintegrasi dengan aktivasi manual melalui kabel penarik darurat di kokpit. Menyalurkan gas RFK Hartindo AF11E dari tabung 4 KG secara mekanis ke 8 titik nosel distribusi di ruang mesin, turbocharger, dan tangki bahan bakar tanpa bergantung pada kelistrikan mobil.
+                  Sistem diaktifkan secara manual melalui kabel penarik darurat. Media RFK Hartindo AF11E dari tabung 4 kg dialirkan melalui pipa tembaga menuju delapan nosel di area yang dilindungi. Aktivasi tidak bergantung pada kelistrikan kendaraan.
                 </p>
               </div>
               <div className="pt-4 border-t border-rfk-border/40 text-xs sm:text-sm text-rfk-silver-light font-mono flex items-center justify-between">
-                <span>Cakupan: Ruang Mesin + Tangki Bahan Bakar</span>
-                <span className="text-rfk-red-light font-bold">100% Mekanis Tanpa Kelistrikan</span>
+                <span>Cakupan: ruang mesin dan tangki bahan bakar</span>
+                <span className="text-rfk-red-light font-bold">Aktivasi mekanis</span>
               </div>
             </div>
           </ScrollReveal>
@@ -161,7 +161,7 @@ export default function SystemSection() {
                 Butuh Konfigurasi Khusus untuk Mobil Anda?
               </h4>
               <p className="text-sm sm:text-base text-rfk-silver-light font-sans">
-                Tim teknis RFK siap membantu menghitung volume ruang mesin dan menentukan posisi nosel yang paling tepat.
+                Tim teknis RFK siap membantu menentukan konfigurasi instalasi RFK 4 kg Fire Suppression Kit, termasuk kebutuhan ruang mesin dan penempatan nosel.
               </p>
             </div>
             <a

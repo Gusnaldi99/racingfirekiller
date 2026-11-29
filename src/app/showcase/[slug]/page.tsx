@@ -24,7 +24,7 @@ export function generateMetadata({ params }: PageProps): Metadata {
   if (!item) {
     return {
       title: "Showcase Tidak Ditemukan | Racing Fire Killer",
-      description: "Halaman showcase instalasi sistem proteksi Racing Fire Killer.",
+      description: "Dokumentasi instalasi produk Racing Fire Killer pada kendaraan.",
     };
   }
 

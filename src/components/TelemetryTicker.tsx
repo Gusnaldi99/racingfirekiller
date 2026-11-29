@@ -3,12 +3,12 @@ import React from "react";
 const TICKER_ITEMS = [
   "RFK HARTINDO AF11E CLEAN AGENT",
   "PADAM RATA-RATA 10 DETIK",
-  "TEKANAN KERJA 14 BAR",
-  "UJI HIDROLIK 27 BAR",
-  "NONKONDUKTIF AMAN ECU",
-  "0% RESIDU TANPA KERAK",
+  "TEKANAN KERJA 14 bar",
+  "UJI HIDROLIK 27 bar",
+  "NONKONDUKTIF",
+  "TANPA RESIDU",
   "EN3 / ISO 7165 / BUREAU VERITAS",
-  "GARANSI RESMI 5 TAHUN",
+  "GARANSI TEKANAN 5 TAHUN",
 ];
 
 /**
@@ -33,7 +33,7 @@ export default function TelemetryTicker() {
             {TICKER_ITEMS.map((item) => (
               <div
                 key={`${dupIndex}-${item}`}
-                className="flex items-center gap-4 px-5 text-xs sm:text-sm font-heading font-semibold uppercase tracking-wider text-rfk-silver-light/90 whitespace-nowrap"
+                className="flex items-center gap-4 px-5 text-xs sm:text-sm font-heading font-semibold tracking-wider text-rfk-silver-light/90 whitespace-nowrap"
               >
                 <span className="w-1.5 h-1.5 rounded-full bg-rfk-red-light shrink-0" />
                 <span>{item}</span>

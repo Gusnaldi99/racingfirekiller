@@ -28,7 +28,7 @@ export default function Hero() {
           {/* Main Hero Copy */}
           <div className="lg:col-span-7 flex flex-col items-start">
             <p className="animate-rfk-hero-enter text-xs sm:text-sm font-heading font-bold tracking-wider uppercase text-rfk-silver mb-4">
-              KESELAMATAN KEBAKARAN OTOMOTIF &bull; RFK 2026
+              PERLINDUNGAN KEBAKARAN OTOMOTIF &bull; RFK 2026
             </p>
 
             <h1 className="animate-rfk-hero-enter text-4xl sm:text-6xl lg:text-7xl font-extrabold uppercase font-heading tracking-tight text-rfk-white leading-[0.95] mb-6">
@@ -38,7 +38,7 @@ export default function Hero() {
             </h1>
 
             <p className="animate-rfk-hero-enter text-base sm:text-lg lg:text-xl text-rfk-silver-light max-w-xl font-sans leading-relaxed mb-8">
-              Pemadam api mutakhir dengan gas bersih untuk mobil operasional harian serta sangat efektif untuk mobil modifikasi hingga mobil balap sekalipun. Hembusan gas Racing Fire Killer mengejar sumber panas dan memadamkan api di sela tersulit tanpa meninggalkan residu pada mesin dan tidak membuat korsleting pada komponen elektrikal.
+              Racing Fire Killer menggunakan clean agent RFK Hartindo AF11E dengan Heat Seeking Technology yang mampu menjangkau sumber panas dan memadamkan api hingga ke area yang sulit dijangkau. Nonkonduktif dan tanpa meninggalkan residu, RFK dirancang untuk perlindungan kebakaran kendaraan harian, mobil modifikasi, hingga mobil balap.
             </p>
 
             {/* Primary & Secondary CTAs */}
@@ -47,7 +47,7 @@ export default function Hero() {
                 href="#produk"
                 className="rfk-cta-sheen inline-flex items-center justify-center bg-rfk-red hover:bg-rfk-red-dark text-rfk-white font-heading font-bold text-sm sm:text-base tracking-wider uppercase px-7 py-4 rounded transition-[transform,background-color] duration-200 hover:-translate-y-1 shadow-lg shadow-rfk-red/25 focus-visible:ring-2 focus-visible:ring-rfk-white min-h-[48px]"
               >
-                <span>PILIH VARIAN TABUNG</span>
+                <span>LIHAT PILIHAN PRODUK</span>
               </a>
 
               <a
@@ -137,10 +137,10 @@ export default function Hero() {
               {/* Material / Agent Label Card */}
               <div className="absolute -bottom-4 -left-2 sm:-left-4 z-30 bg-rfk-black/95 border border-rfk-red/60 px-4 py-3.5 rounded-lg shadow-xl">
                 <div className="text-xs uppercase tracking-wider text-rfk-silver-light font-heading">
-                  Media Pemadam
+                  Media pemadam
                 </div>
                 <div className="text-sm sm:text-base font-bold text-rfk-white font-heading">
-                  RFK Hartindo AF11E Clean Agent
+                  RFK Hartindo AF11E (clean agent)
                 </div>
               </div>
             </div>
@@ -167,7 +167,7 @@ export default function Hero() {
                   <span className="text-2xl sm:text-3xl lg:text-4xl font-extrabold text-rfk-white tracking-tight">
                     <AnimatedCounter value={metric.value} />
                   </span>
-                  <span className="text-xs sm:text-sm font-bold text-rfk-red-light uppercase tracking-wider">
+                  <span className="text-xs sm:text-sm font-bold text-rfk-red-light tracking-wider">
                     {metric.unit}
                   </span>
                 </div>

@@ -345,12 +345,12 @@ export default function SuppressionDiagram({
     <div className="rounded-2xl bg-rfk-surface border border-rfk-border/80 p-5 sm:p-6">
       <div className="mb-4 pb-3 border-b border-rfk-border/50">
         <div className="text-xs font-heading font-bold uppercase tracking-wider text-rfk-silver">
-          Skema Kerja 8 Nosel &bull; 100% Mekanis
+          Skema Distribusi 8 Nosel &bull; Aktivasi Mekanis
         </div>
         <div className="text-sm font-heading font-bold text-rfk-white uppercase">
-          {activeStep === 0 && "Tahap 01: Kabel Darurat Ditarik dari Kokpit"}
-          {activeStep === 1 && "Tahap 02: Katup 14 Bar Terbuka & Mengalir ke Pipa Tembaga"}
-          {activeStep === 2 && "Tahap 03: 8 Nosel Menyedot & Memadamkan Api Tanpa Residu"}
+          {activeStep === 0 && "Aktivasi Kabel Darurat"}
+          {activeStep === 1 && "Katup Terbuka dan Media Mengalir ke Pipa Tembaga"}
+          {activeStep === 2 && "Media Pemadam Disalurkan melalui 8 Nosel"}
         </div>
       </div>
 
@@ -379,7 +379,7 @@ export default function SuppressionDiagram({
               stroke={valvePressurized ? "#D30201" : "#2A2A2A"}
             />
             <text x="199" y="44" textAnchor="middle" fill="#B1B1B0" fontSize="10" fontWeight="700">
-              TABUNG 4 KG
+              TABUNG 4 kg
             </text>
 
             <rect
@@ -461,7 +461,7 @@ export default function SuppressionDiagram({
               strokeWidth="1.5"
             />
             <text x="199" y="131" textAnchor="middle" fill="#FDFDFD" fontSize="8" fontWeight="700">
-              14 BAR
+              14 bar
             </text>
 
             {/* Copper Distribution Manifold Pipe */}
@@ -490,7 +490,7 @@ export default function SuppressionDiagram({
 
             {/* Legend Strip */}
             <text x="290" y="226" textAnchor="middle" fill="#B1B1B0" fontSize="10">
-              Kabel Mekanis (Merah) &bull; Pipa Tembaga (Kuning) &bull; Gas RFK Hartindo AF11E Penyedot Api (Biru Muda)
+              Kabel mekanis (merah) &bull; Pipa tembaga (kuning) &bull; Media RFK Hartindo AF11E (biru muda)
             </text>
           </svg>
 

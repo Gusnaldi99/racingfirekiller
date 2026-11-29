@@ -4,9 +4,9 @@ import { TECH_SPECS } from "@/data/rfkData";
 
 export default function SpecsSection() {
   const certifications = [
-    { title: "CE Marking", desc: "Kesesuaian standar keselamatan Uni Eropa" },
-    { title: "EN3 Certified", desc: "Standar ketat Eropa untuk tabung pemadam api" },
-    { title: "ISO 9001", desc: "Manajemen mutu manufaktur berstandar global" },
+    { title: "CE Marking", desc: "Penandaan kesesuaian terhadap persyaratan Uni Eropa" },
+    { title: "EN3", desc: "Standar untuk alat pemadam api portabel" },
+    { title: "ISO 9001", desc: "Sistem manajemen mutu" },
     { title: "Bureau Veritas", desc: "Verifikasi independen integritas material tabung" },
   ];
 
@@ -28,7 +28,7 @@ export default function SpecsSection() {
             </h2>
           </div>
           <p className="text-base sm:text-lg text-rfk-silver-light max-w-lg font-sans leading-relaxed">
-            Spesifikasi resmi yang tertera pada setiap kemasan dan tabung Racing Fire Killer, teruji di laboratorium bersertifikasi internasional.
+            Informasi spesifikasi teknis dan sertifikasi produk Racing Fire Killer.
           </p>
         </div>
 
@@ -57,7 +57,7 @@ export default function SpecsSection() {
           <div className="p-6 sm:p-8 border-b border-rfk-border/70 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div>
               <h3 className="font-heading font-bold uppercase text-xl sm:text-2xl text-rfk-white tracking-wider">
-                Spesifikasi Teknis Tabung RFK
+                Spesifikasi Teknis Produk RFK Hartindo AF11E
               </h3>
               <p className="text-sm text-rfk-silver-light font-sans mt-0.5">
                 Kesesuaian parameter produk Racing Fire Killer Hartindo AF11E 2026
@@ -93,7 +93,7 @@ export default function SpecsSection() {
 
           <div className="p-4 sm:p-6 bg-rfk-black/80 border-t border-rfk-border/60 text-sm sm:text-base text-rfk-silver-light font-sans flex flex-col sm:flex-row items-center justify-between gap-4">
             <div>
-              Instruksi Darurat: 1. Tarik Pin Pengaman &bull; 2. Arahkan ke Sumber Api &bull; 3. Tekan Tuas Katup &bull; 4. Sapukan Merata
+              Penggunaan tabung portabel: 1. Tarik pin pengaman &bull; 2. Arahkan ke sumber api &bull; 3. Tekan tuas &bull; 4. Sapukan semprotan secara merata.
             </div>
             <div className="text-rfk-red-light font-heading font-bold uppercase tracking-wider text-xs sm:text-sm shrink-0">
               DIRANCANG UNTUK KONDISI DARURAT

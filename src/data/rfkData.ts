@@ -4,6 +4,8 @@ export interface CanisterProduct {
   capacity: string;
   weightNumber: number | string;
   badge: string;
+  subHeader: string;
+  ctaLabel: string;
   tagline: string;
   description: string;
   idealFor: string;
@@ -56,26 +58,26 @@ export const METRICS: MetricItem[] = [
   {
     value: "10",
     unit: "DETIK",
-    label: "Rata-rata Pemadaman",
-    detail: "Reaksi pemadaman cepat sebelum api merambat ke tangki atau kabin.",
+    label: "Waktu Pemadaman Rata-rata",
+    detail: "Dirancang untuk memadamkan api dengan cepat sebelum kebakaran meluas.",
   },
   {
     value: "5",
     unit: "TAHUN",
     label: "Garansi Tekanan",
-    detail: "Jaminan keandalan tabung dan katup sesuai sertifikasi resmi pabrikan.",
+    detail: "Garansi tekanan tabung selama 5 tahun.",
   },
   {
     value: "A B C",
     unit: "KELAS API",
-    label: "Perlindungan Penuh",
-    detail: "Efektif memadamkan material padat, bahan bakar balap, dan gas.",
+    label: "Tiga Kelas Api",
+    detail: "Untuk kebakaran material padat, cairan mudah terbakar, dan gas.",
   },
   {
     value: "14",
-    unit: "BAR",
+    unit: "bar",
     label: "Tekanan Kerja",
-    detail: "Diverifikasi dengan uji tekanan hidrolik hingga 27 Bar tanpa kebocoran.",
+    detail: "Tekanan kerja 14 bar dengan tekanan uji hidrolik 27 bar.",
   },
 ];
 
@@ -83,33 +85,33 @@ export const FEATURE_PILLARS: FeaturePillar[] = [
   {
     number: "01",
     title: "NONKONDUKTIF",
-    summary: "Aman untuk sistem kelistrikan bertegangan tinggi.",
+    summary: "Tidak menghantarkan arus listrik.",
     detail:
-      "Formula gas bersih RFK Hartindo AF11E bersifat nonkonduktif sehingga tidak menimbulkan korsleting pada ECU, rangkaian kabel balap (wiring harness), alternator, maupun panel instrumen digital.",
+      "Clean agent RFK Hartindo AF11E bersifat nonkonduktif, sehingga sesuai untuk penggunaan di sekitar ECU, wiring harness, alternator, dan panel instrumen digital.",
     iconName: "Zap",
   },
   {
     number: "02",
     title: "TANPA RESIDU",
-    summary: "Menguap bersih tanpa merusak komponen mesin.",
+    summary: "Tidak meninggalkan endapan media pemadam.",
     detail:
-      "Berbeda dengan APAR serbuk kimia konvensional yang bersifat korosif dan merusak bagian dalam mesin, RFK Hartindo AF11E menguap tanpa meninggalkan residu serbuk. Mesin tetap terlindungi dan dapat diperiksa kembali tanpa kerak.",
+      "Berbeda dengan media pemadam serbuk kimia, clean agent RFK Hartindo AF11E tidak meninggalkan residu setelah digunakan. Hal ini memudahkan pemeriksaan dan pembersihan komponen setelah penggunaan.",
     iconName: "ShieldCheck",
   },
   {
     number: "03",
     title: "PEMADAMAN CEPAT",
-    summary: "Memadamkan api dalam waktu rata-rata 10 detik.",
+    summary: "Waktu pemadaman rata-rata 10 detik.",
     detail:
-      "Bekerja seketika memutus reaksi berantai segitiga api serta menurunkan suhu panas ekstrem di ruang mesin hingga ke batas aman dalam hitungan detik.",
+      "Dengan Heat Seeking Technology, clean agent RFK Hartindo AF11E menjangkau titik api dan menghambat reaksi berantai pembakaran.",
     iconName: "Timer",
   },
   {
     number: "04",
-    title: "PROTEKSI TIGA KELAS API",
-    summary: "Satu formula untuk kelas api A, B, dan C.",
+    title: "PERLINDUNGAN TIGA KELAS API",
+    summary: "Untuk kebakaran kelas A, B, dan C.",
     detail:
-      "Melindungi dari kebakaran material padat di kabin (Kelas A), cairan bahan bakar seperti bensin, solar, avgas, dan metanol balap (Kelas B), serta gas bertekanan (Kelas C).",
+      "Efektif untuk kebakaran material padat (kelas A), cairan mudah terbakar seperti bensin, solar, avgas, dan metanol (kelas B), serta gas (kelas C).",
     iconName: "Flame",
   },
 ];
@@ -117,62 +119,71 @@ export const FEATURE_PILLARS: FeaturePillar[] = [
 export const CANISTER_PRODUCTS: CanisterProduct[] = [
   {
     id: "rfk-1kg",
-    name: "RFK HARTINDO AF11E 1 KG",
-    capacity: "1.0 KG",
+    name: "RFK HARTINDO AF11E 1 kg",
+    capacity: "1 kg",
     weightNumber: 1,
-    badge: "RINGKAS & EFISIEN",
-    tagline: "Perlindungan kabin dan ruang sempit siap pasang",
+    badge: "MANUAL SERIES",
+    subHeader: "APAR PORTABEL 1 kg",
+    ctaLabel: "KONSULTASI TABUNG 1 kg",
+    tagline: "Compact fire protection for automotive enthusiasts.",
     description:
-      "Dirancang untuk mobil harian berperforma tinggi, mobil sport ringkas, dan peserta track day. Ukuran tabung yang ergonomis memudahkan penempatan di bawah jok penumpang, konsol tengah, atau partisi kabin pengemudi.",
-    idealFor: "Mobil harian berperforma tinggi, Track Day, Hot Hatch, dan mobil sport 2 pintu.",
+      "RFK Hartindo AF11E 1 kg merupakan alat pemadam api portabel yang dirancang untuk pemilik kendaraan yang mengutamakan kepraktisan. Ukurannya yang ringkas memudahkan penempatan di dalam kendaraan tanpa memakan banyak ruang, dengan lokasi yang mudah dijangkau saat dibutuhkan.",
+    idealFor:
+      "Mobil harian, mobil klasik, mobil premium, mobil koleksi, kendaraan komunitas otomotif, serta motor besar dan touring.",
     image: "/assets/tabung/RFK-1-KG.webp",
     specs: {
-      agent: "RFK Hartindo AF11E (Gas Bersih)",
+      agent: "RFK Hartindo AF11E (clean agent)",
       fireRating: "8A 34B C",
-      workingPressure: "14 Bar",
-      testPressure: "27 Bar",
+      workingPressure: "14 bar",
+      testPressure: "27 bar",
       operatingTemp: "-30°C hingga +60°C",
-      material: "Tabung Baja Seamless Kekuatan Tinggi",
+      material: "Tabung baja seamless berkekuatan tinggi",
     },
   },
   {
     id: "rfk-2kg",
-    name: "RFK HARTINDO AF11E 2 KG",
-    capacity: "2.0 KG",
+    name: "RFK HARTINDO AF11E 2 kg",
+    capacity: "2 kg",
     weightNumber: 2,
-    badge: "PERLINDUNGAN SEIMBANG",
-    tagline: "Kapasitas optimal untuk mobil modifikasi dan kompetisi",
+    badge: "MANUAL SERIES",
+    subHeader: "APAR PORTABEL 2 kg",
+    ctaLabel: "KONSULTASI TABUNG 2 kg",
+    tagline: "More capacity. More confidence.",
     description:
-      "Pilihan paling banyak digunakan oleh bengkel modifikasi, tim drift, dan peserta time attack. Memberikan durasi semprot lebih lama untuk ruang mesin berkapasitas besar serta turbocharger yang bekerja pada suhu tinggi.",
-    idealFor: "Mobil modifikasi jalan raya, Pro Drift, Time Attack, dan balap turing.",
+      "RFK Hartindo AF11E 2 kg menawarkan kapasitas media pemadam yang lebih besar dibandingkan varian 1 kg, dengan tetap mempertahankan kepraktisan APAR portabel. Pilihan untuk pemilik kendaraan yang membutuhkan kapasitas tambahan tanpa harus memasang sistem pemadam terintegrasi.",
+    idealFor:
+      "Mobil harian, mobil klasik, mobil premium, mobil koleksi, mobil modifikasi, kendaraan berperforma tinggi, track day, serta kendaraan off-road.",
     image: "/assets/tabung/RFK-2-KG.webp",
     specs: {
-      agent: "RFK Hartindo AF11E (Gas Bersih)",
+      agent: "RFK Hartindo AF11E (clean agent)",
       fireRating: "13A 70B C",
-      workingPressure: "14 Bar",
-      testPressure: "27 Bar",
+      workingPressure: "14 bar",
+      testPressure: "27 bar",
       operatingTemp: "-30°C hingga +60°C",
-      material: "Tabung Baja Seamless Kekuatan Tinggi",
+      material: "Tabung baja seamless berkekuatan tinggi",
     },
   },
   {
     id: "rfk-4kg",
-    name: "RFK 4 KG FIRE SUPPRESSION KIT",
-    capacity: "4.0 KG",
+    name: "RFK 4 kg FIRE SUPPRESSION KIT",
+    capacity: "4 kg",
     weightNumber: 4,
-    badge: "SUPPRESSION KIT",
-    tagline: "Paket lengkap sistem pemadam terintegrasi untuk ruang mesin dan kokpit",
+    badge: "SUPPRESSION SERIES",
+    subHeader: "SISTEM PEMADAM KEBAKARAN TERINTEGRASI 4 kg",
+    ctaLabel: "KONSULTASI FIRE SUPPRESSION KIT 4 kg",
+    tagline: "Motorsport-grade fire suppression system for racing vehicles.",
     description:
-      "Paket sistem pemadam berstandar regulasi kompetisi dengan aktivasi pelepas manual. Dilengkapi tabung 4.0 KG RFK Hartindo AF11E bertekanan tinggi, katup mekanis dengan indikator tekanan, kabel penarik darurat di kokpit, pipa distribusi tembaga tahan tekanan tinggi, serta 8 titik nosel kuningan untuk pemadaman serentak pada ruang mesin, turbocharger, dan kompartemen tangki bahan bakar tanpa bergantung pada kelistrikan mobil.",
-    idealFor: "Mobil balap reli profesional, Pro Drift, Time Attack, Drag Race Pro, dan mobil balap sirkuit dengan regulasi scrutineering resmi.",
+      "RFK 4 kg Fire Suppression Kit dirancang sebagai sistem pemadam kebakaran yang terpasang pada kendaraan balap. Clean agent RFK Hartindo AF11E disalurkan melalui jaringan pipa dan nosel ke area berisiko kebakaran, seperti ruang mesin, kokpit, dan area sistem bahan bakar. Varian aktivasi manual menggunakan kabel penarik mekanis tanpa bergantung pada sistem kelistrikan kendaraan.",
+    idealFor:
+      "Touring race, rally, drifting, time attack, kompetisi off-road, track day, dan kendaraan balap lainnya.",
     image: "/assets/tabung/Perlengkapan-pemadam-kebakaran-otomotif.webp",
     specs: {
-      agent: "RFK Hartindo AF11E (Gas Bersih)",
+      agent: "RFK Hartindo AF11E (clean agent)",
       fireRating: "21A 113B C (Multi-Nosel)",
-      workingPressure: "14 Bar",
-      testPressure: "27 Bar",
+      workingPressure: "14 bar",
+      testPressure: "27 bar",
       operatingTemp: "-30°C hingga +60°C",
-      material: "Tabung 4 KG Baja Seamless + Pipa Tembaga & 8 Nosel Kuningan",
+      material: "Tabung baja seamless 4 kg, pipa tembaga, dan 8 nosel kuningan",
     },
   },
 ];
@@ -180,70 +191,70 @@ export const CANISTER_PRODUCTS: CanisterProduct[] = [
 export const SYSTEM_STEPS: SystemStep[] = [
   {
     step: "01",
-    title: "TARIK KABEL DARURAT MANUAL",
-    tagline: "Kabel penarik darurat di kokpit dan sisi luar bodi",
+    title: "AKTIVASI MANUAL",
+    tagline: "Kabel penarik darurat di kokpit dan sisi luar kendaraan",
     description:
-      "Pengemudi atau marshal dapat mengaktifkan sistem seketika dengan menarik kabel penarik darurat mekanis (safety pull-cable) yang terpasang di kabin kemudi maupun di sisi luar bodi kendaraan.",
+      "Pengemudi atau marshal dapat mengaktifkan RFK 4 kg Fire Suppression Kit dengan menarik kabel darurat yang terpasang di kokpit atau sisi luar kendaraan.",
   },
   {
     step: "02",
-    title: "PEMBUKAAN KATUP MEKANIS",
-    tagline: "Katup bertekanan kerja 14 Bar bereaksi seketika",
+    title: "PEMBUKAAN KATUP",
+    tagline: "Katup mekanis dengan tekanan kerja 14 bar",
     description:
-      "Tarikan kabel membuka katup utama tabung 4 KG secara mekanis murni tanpa membutuhkan daya aki atau kelistrikan mobil, mengalirkan gas RFK Hartindo AF11E langsung ke jalur pipa distribusi tembaga.",
+      "Tarikan kabel membuka katup tabung 4 kg secara mekanis. Media RFK Hartindo AF11E mengalir melalui pipa distribusi tembaga tanpa memerlukan daya dari sistem kelistrikan kendaraan.",
   },
   {
     step: "03",
-    title: "DISTRIBUSI SERENTAK 8 NOSEL",
-    tagline: "Cakupan merata ke ruang mesin dan tangki bahan bakar",
+    title: "DISTRIBUSI MELALUI 8 NOSEL",
+    tagline: "Media pemadam disalurkan ke area yang dilindungi",
     description:
-      "Delapan titik nosel kuningan menyemprotkan kabut gas bersih ke titik kritis bersuhu tinggi (turbocharger, manifold, dan tangki bensin) untuk memutus rantai api dalam waktu rata-rata 10 detik tanpa residu.",
+      "Delapan nosel kuningan menyalurkan RFK Hartindo AF11E ke area yang telah ditentukan. Clean agent menjangkau titik api dan bekerja tanpa meninggalkan residu.",
   },
 ];
 
 export const TECH_SPECS: TechSpecRow[] = [
-  { parameter: "Media Pemadam", value: "RFK Hartindo AF11E (Gas Cair Bersih / Clean Agent)", standard: "Bebas CFC & Halon" },
-  { parameter: "Kapasitas Tersedia", value: "1.0 KG / 2.0 KG / 4.0 KG (Suppression Kit)", standard: "Spesifikasi Motorsport" },
+  { parameter: "Media Pemadam", value: "RFK Hartindo AF11E (clean agent)", standard: "Bebas CFC & halon" },
+  { parameter: "Kapasitas Tersedia", value: "Tabung portabel 1 kg dan 2 kg; RFK 4 kg Fire Suppression Kit", standard: "Pilihan produk RFK" },
   { parameter: "Klasifikasi Api", value: "Kelas A (Padat), Kelas B (Cairan), Kelas C (Gas)", standard: "EN3 / ISO 7165" },
-  { parameter: "Tekanan Kerja", value: "14 Bar pada 20°C", standard: "Indikator Tekanan Presisi" },
-  { parameter: "Tekanan Pengujian", value: "27 Bar", standard: "Uji Integritas Hidrolik" },
-  { parameter: "Rentang Suhu Operasional", value: "-30°C hingga +60°C", standard: "Tahan Iklim Tropis & Ekstrem" },
-  { parameter: "Material Tabung", value: "Baja Seamless Kekuatan Tinggi", standard: "Lapisan Hitam Tahan Korosi" },
-  { parameter: "Katup & Tuas", value: "Kuningan dan Aluminium Anodized Merah", standard: "Pin Pengaman Lepas Cepat" },
+  { parameter: "Tekanan Kerja", value: "14 bar pada 20°C", standard: "Indikator tekanan" },
+  { parameter: "Tekanan Pengujian", value: "27 bar", standard: "Uji tekanan hidrolik" },
+  { parameter: "Rentang Suhu Operasional", value: "-30°C hingga +60°C", standard: "Rentang suhu operasional" },
+  { parameter: "Material Tabung", value: "Baja seamless berkekuatan tinggi", standard: "Lapisan hitam tahan korosi" },
+  { parameter: "Katup & Tuas", value: "Kuningan dan aluminium anodized merah", standard: "Pin pengaman (tabung portabel)" },
   { parameter: "Sertifikasi Standar", value: "CE Marking, EN3 Certified, ISO 9001, Bureau Veritas", standard: "Lulus Uji Lab Internasional" },
-  { parameter: "Masa Garansi & Ketahanan", value: "5 Tahun Jaminan Kebocoran Tekanan", standard: "Dukungan Purnajual Resmi" },
+  { parameter: "Masa Garansi & Ketahanan", value: "Garansi tekanan 5 tahun", standard: "Dukungan purnajual resmi" },
 ];
 
 export const FAQS: FaqItem[] = [
   {
     id: "faq-1",
-    question: "Mengapa APAR serbuk kimia biasa tidak disarankan untuk ruang mesin mobil balap?",
+    question: "Apa perbedaan RFK Hartindo AF11E dengan APAR serbuk kimia?",
     answer:
-      "APAR serbuk kimia konvensional mengandung garam kimia yang bersifat asam dan abrasif. Saat disemprotkan ke mesin panas, serbuk meleleh menjadi kerak lengket yang masuk ke celah silinder, sensor, dan bearing turbo, sehingga berisiko menyebabkan kerusakan mesin total. Selain itu, residunya bersifat korosif terhadap soket kabel kelistrikan. RFK Hartindo AF11E adalah gas bersih yang memadamkan api seketika dan menguap 100% tanpa residu.",
+      "APAR serbuk kimia meninggalkan residu yang dapat menempel pada komponen mesin dan konektor listrik, sehingga memerlukan pembersihan setelah penggunaan. Residu yang terpapar kelembapan juga berpotensi menyebabkan korosi, termasuk karat pada komponen besi dan baja. RFK Hartindo AF11E merupakan clean agent yang bersifat nonkonduktif dan tidak meninggalkan residu setelah digunakan.",
   },
   {
     id: "faq-2",
-    question: "Apakah formula RFK Hartindo AF11E aman untuk kabel kelistrikan dan ECU mobil?",
+    question: "Apakah RFK Hartindo AF11E dapat digunakan di sekitar sistem kelistrikan dan ECU?",
     answer:
-      "Aman. RFK Hartindo AF11E memiliki kekuatan dielektrik tinggi dan bersifat nonkonduktif. Gas ini tidak menghantarkan arus listrik sehingga tidak memicu korsleting pada ECU mandiri, Power Distribution Module (PDM), koil pengapian, maupun baterai litium kendaraan balap.",
+      "RFK Hartindo AF11E bersifat nonkonduktif. Media pemadam ini tidak menghantarkan arus listrik, sehingga sesuai untuk penggunaan di sekitar komponen seperti ECU, Power Distribution Module (PDM), dan rangkaian kabel kendaraan.",
   },
   {
     id: "faq-3",
-    question: "Bagaimana cara pemasangan tabung RFK di dalam kendaraan?",
+    question: "Bagaimana pemasangan tabung RFK 1 kg dan 2 kg di kendaraan?",
     answer:
-      "Setiap unit tabung RFK dilengkapi braket dudukan kokoh yang dapat dipasang secara fleksibel pada interior kendaraan, seperti lantai kabin atau konsol yang mudah dijangkau pengemudi. Tabung dilengkapi pin pengaman yang mudah ditarik untuk respons cepat saat darurat.",
+      "Tabung portabel 1 kg dan 2 kg dilengkapi braket untuk penempatan di dalam kabin. Pilih lokasi pemasangan yang memungkinkan tabung terpasang dengan kokoh dan mudah dijangkau saat dibutuhkan.",
   },
   {
     id: "faq-4",
-    question: "Bagaimana cara kerja Fire Suppression Kit pada kendaraan balap?",
+    question: "Bagaimana cara kerja RFK 4 kg Fire Suppression Kit?",
     answer:
-      "Fire Suppression Kit RFK 4 KG menggunakan sistem pelepas manual berstandar motorsport. Sistem diaktifkan secara mekanis melalui kabel penarik darurat dari dalam kokpit atau sisi luar kendaraan. Saat kabel ditarik, katup tabung terbuka seketika dan mengalirkan gas RFK Hartindo AF11E melalui pipa distribusi tembaga ke 8 titik nosel di ruang mesin, turbo, dan tangki bahan bakar secara serentak tanpa bergantung pada kelistrikan mobil.",
+      "Sistem diaktifkan dengan menarik kabel darurat dari kokpit atau sisi luar kendaraan. Katup mekanis membuka dan menyalurkan media RFK Hartindo AF11E melalui pipa tembaga ke delapan nosel di area yang dilindungi. Sistem tidak bergantung pada kelistrikan kendaraan.",
   },
   {
     id: "faq-5",
-    question: "Berapa lama masa kedaluwarsa tabung dan bagaimana perawatannya?",
+    question: "Bagaimana garansi dan perawatan tabung RFK?",
     answer:
-      "Tabung RFK dilengkapi indikator tekanan (pressure gauge) untuk memantau posisi jarum di zona hijau setiap saat. Formula RFK Hartindo AF11E tidak mengendap atau menggumpal seperti serbuk kimia. Kami memberikan garansi resmi 5 tahun beserta layanan inspeksi tekanan purnajual.",
+      "Tabung RFK dilengkapi indikator tekanan untuk membantu pemeriksaan kondisi tekanan. Racing Fire Killer memberikan garansi tekanan selama 5 tahun serta layanan inspeksi tekanan purnajual.",
   },
 ];
 

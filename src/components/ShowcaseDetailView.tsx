@@ -122,7 +122,7 @@ export default function ShowcaseDetailView({ item, otherShowcase }: ShowcaseDeta
                 className="min-h-[46px] inline-flex items-center gap-2.5 bg-rfk-red hover:bg-rfk-red-dark text-rfk-white font-heading font-bold text-sm uppercase tracking-wider px-6 py-3.5 rounded transition-colors shadow-lg shadow-rfk-red/25 focus-visible:ring-2 focus-visible:ring-rfk-white"
               >
                 <MessageSquare className="w-4 h-4" />
-                <span>KONSULTASI INSTALASI SEPERTI INI</span>
+                <span>KONSULTASI INSTALASI</span>
               </a>
 
               <a
@@ -143,7 +143,7 @@ export default function ShowcaseDetailView({ item, otherShowcase }: ShowcaseDeta
           <div className="mb-8">
             <div className="flex items-center gap-2 text-xs sm:text-sm font-heading font-bold text-rfk-red-light tracking-wider uppercase mb-2">
               <ShieldCheck className="w-4 h-4" aria-hidden="true" />
-              <span>DOKUMENTASI FOTO INSTALASI RFK</span>
+              <span>DOKUMENTASI INSTALASI RFK</span>
             </div>
             <h2 className="text-2xl sm:text-4xl font-extrabold uppercase font-heading text-rfk-white">
               GALERI &amp; INTEGRASI SISTEM
@@ -239,7 +239,7 @@ export default function ShowcaseDetailView({ item, otherShowcase }: ShowcaseDeta
             <div className="lg:col-span-7">
               <div className="flex items-center gap-2 text-xs sm:text-sm font-heading font-bold text-rfk-red-light tracking-wider uppercase mb-3">
                 <Flame className="w-4 h-4" aria-hidden="true" />
-                <span>KEUNGGULAN PROTEKSI BALAP</span>
+                <span>PERLINDUNGAN KEBAKARAN MOTORSPORT</span>
               </div>
               <h2 className="text-2xl sm:text-4xl font-extrabold uppercase font-heading text-rfk-white leading-tight mb-6">
                 {item.whyRfk.heading}
@@ -285,7 +285,7 @@ export default function ShowcaseDetailView({ item, otherShowcase }: ShowcaseDeta
             {/* 4 Feature Cards Column */}
             <div className="lg:col-span-5 space-y-4">
               <div className="text-xs sm:text-sm font-heading font-bold text-rfk-silver-light tracking-wider uppercase mb-2">
-                4 KEUNGGULAN PROTEKSI PADA UNIT INI
+                4 KEUNGGULAN SISTEM RFK
               </div>
               {item.features.map((feat) => (
                 <div
@@ -317,7 +317,7 @@ export default function ShowcaseDetailView({ item, otherShowcase }: ShowcaseDeta
           <div className="mb-16">
             <div className="flex items-center gap-2 text-xs sm:text-sm font-heading font-bold text-rfk-red-light tracking-wider uppercase mb-2">
               <Wrench className="w-4 h-4" aria-hidden="true" />
-              <span>KONFIGURASI PEMASANGAN TEKNIS</span>
+              <span>KONFIGURASI INSTALASI</span>
             </div>
             <h2 className="text-2xl sm:text-4xl font-extrabold uppercase font-heading text-rfk-white mb-8">
               {item.installationHighlights.title}
@@ -442,13 +442,13 @@ export default function ShowcaseDetailView({ item, otherShowcase }: ShowcaseDeta
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="inline-flex items-center gap-2 text-xs sm:text-sm font-heading font-bold text-rfk-red-light tracking-wider uppercase mb-3">
             <ShieldCheck className="w-4 h-4" aria-hidden="true" />
-            <span>KONSULTASI &amp; PEMESANAN SISTEM RFK</span>
+            <span>KONSULTASI &amp; PEMESANAN RFK</span>
           </div>
-          <h2 className="text-3xl sm:text-5xl font-extrabold uppercase font-heading text-rfk-white mb-4 leading-tight">
-            INGIN PASANG SISTEM RFK PADA MOBIL ANDA?
+          <h2 className="text-3xl sm:text-5xl font-extrabold font-heading text-rfk-white mb-4 leading-tight">
+            INGIN MEMASANG RFK 4 kg FIRE SUPPRESSION KIT PADA MOBIL ANDA?
           </h2>
           <p className="text-base sm:text-lg text-rfk-silver-light max-w-2xl mx-auto font-sans mb-8 leading-relaxed">
-            Konsultasikan tipe tabung, jalur nozzle, dan konfigurasi instalasi yang sesuai dengan platform mobil balap, track day, maupun proyek modifikasi Anda langsung bersama tim teknis resmi RFK.
+            Diskusikan konfigurasi RFK 4 kg Fire Suppression Kit, jalur distribusi, dan penempatan nosel untuk kendaraan balap, track day, atau proyek modifikasi Anda bersama tim teknis RFK.
           </p>
 
           <div className="flex flex-col sm:flex-row items-center justify-center gap-4">

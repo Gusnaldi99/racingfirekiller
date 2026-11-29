@@ -22,7 +22,7 @@ export default function Footer() {
             <span>SIAP SEDIA. BERKENDARA AMAN.</span>
           </div>
           <div className="text-rfk-silver-light">
-            KESELAMATAN KEBAKARAN OTOMOTIF &bull; RFK HARTINDO AF11E
+            PERLINDUNGAN KEBAKARAN OTOMOTIF &bull; RFK HARTINDO AF11E
           </div>
         </div>
       </div>
@@ -50,7 +50,7 @@ export default function Footer() {
             </div>
 
             <p className="text-sm text-rfk-silver-light max-w-sm font-sans leading-relaxed mb-6">
-              Sistem proteksi dan pemadam kebakaran berstandar motorsport untuk mobil balap dan modifikasi. Formula gas bersih RFK Hartindo AF11E bersifat nonkonduktif dan tanpa residu.
+              Racing Fire Killer menyediakan alat pemadam api portabel 1 kg dan 2 kg serta RFK 4 kg Fire Suppression Kit. Menggunakan clean agent RFK Hartindo AF11E yang nonkonduktif dan tidak meninggalkan residu.
             </p>
 
             <div className="text-xs sm:text-sm font-mono text-rfk-silver-light">
@@ -82,13 +82,13 @@ export default function Footer() {
               Layanan &amp; Konsultasi
             </div>
             <p className="text-sm text-rfk-silver-light font-sans leading-relaxed mb-4">
-              Konsultasikan kebutuhan tabung dan instalasi sistem fire suppression kendaraan Anda bersama tim teknis RFK.
+              Konsultasikan pilihan tabung portabel atau konfigurasi instalasi RFK 4 kg Fire Suppression Kit bersama tim RFK.
             </p>
             <Link
               href="/#kontak"
               className="inline-flex items-center justify-center bg-rfk-charcoal hover:bg-rfk-charcoal-light text-rfk-white border border-rfk-border font-heading font-bold text-sm uppercase tracking-wider px-5 py-3 rounded transition-colors min-h-[44px]"
             >
-              <span>KONSULTASI WHATSAPP</span>
+              <span>KONSULTASI VIA WHATSAPP</span>
             </Link>
           </div>
         </div>

@@ -23,9 +23,9 @@ export const viewport: Viewport = {
 };
 
 export const metadata: Metadata = {
-  title: "Racing Fire Killer | Sistem Pemadam Mobil Balap & Modifikasi",
+  title: "Racing Fire Killer | Pemadam Kebakaran untuk Mobil Balap & Modifikasi",
   description:
-    "Racing Fire Killer menyediakan tabung pemadam RFK Hartindo AF11E 1 kg, 2 kg, dan 4 kg Fire Suppression Kit untuk mobil balap dan modifikasi. Formula nonkonduktif, tanpa residu, rata-rata padam 10 detik, dan garansi tekanan 5 tahun.",
+    "Racing Fire Killer menghadirkan alat pemadam api portabel RFK Hartindo AF11E 1 kg dan 2 kg serta RFK 4 kg Fire Suppression Kit untuk mobil balap dan modifikasi. Nonkonduktif, tanpa residu, dengan garansi tekanan 5 tahun.",
   keywords: [
     "racing fire killer",
     "APAR mobil balap",
@@ -48,9 +48,9 @@ export const metadata: Metadata = {
     type: "website",
     locale: "id_ID",
     url: "https://www.racingfirekiller.com/",
-    title: "Racing Fire Killer | Sistem Pemadam Mobil Balap & Modifikasi",
+    title: "Racing Fire Killer | Pemadam Kebakaran untuk Mobil Balap & Modifikasi",
     description:
-      "Sistem pemadam api dan tabung gas bersih Racing Fire Killer Hartindo AF11E untuk mobil balap serta modifikasi. Nonkonduktif, tanpa residu, dan padam rata-rata dalam 10 detik.",
+      "Alat pemadam api portabel dan RFK 4 kg Fire Suppression Kit untuk mobil balap dan modifikasi. Menggunakan clean agent RFK Hartindo AF11E yang nonkonduktif dan tidak meninggalkan residu.",
     siteName: "Racing Fire Killer",
     images: [
       {
@@ -63,9 +63,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: "summary_large_image",
-    title: "Racing Fire Killer | Sistem Pemadam Mobil Balap & Modifikasi",
+    title: "Racing Fire Killer | Pemadam Kebakaran untuk Mobil Balap & Modifikasi",
     description:
-      "Perlindungan kebakaran mobil balap dengan formula RFK Hartindo AF11E yang nonkonduktif dan tanpa residu.",
+      "Perlindungan kebakaran untuk mobil balap dengan clean agent RFK Hartindo AF11E yang nonkonduktif dan tidak meninggalkan residu.",
     images: ["/assets/logo/rfk-logo.jpg"],
   },
   robots: {
@@ -93,7 +93,7 @@ export default function RootLayout({
         url: "https://www.racingfirekiller.com",
         logo: "https://www.racingfirekiller.com/assets/logo/rfk-logo-white.png",
         description:
-          "Sistem pemadam kebakaran otomotif dan motorsport performa tinggi berteknologi RFK Hartindo AF11E.",
+          "Alat pemadam api dan sistem pemadam kebakaran untuk kendaraan otomotif dan motorsport dengan media RFK Hartindo AF11E.",
         parentOrganization: {
           "@type": "Organization",
           name: "PT Solusi Keselamatan Berkendara",
@@ -104,7 +104,7 @@ export default function RootLayout({
         "@id": "https://www.racingfirekiller.com/#product-af11e",
         name: "Racing Fire Killer Hartindo AF11E",
         description:
-          "Tabung pemadam kebakaran gas bersih bersertifikasi EN3 dan CE untuk ruang mesin dan kabin mobil balap.",
+          "Alat pemadam api dengan clean agent RFK Hartindo AF11E untuk kendaraan balap, dengan sertifikasi EN3 dan CE.",
         brand: {
           "@type": "Brand",
           name: "Racing Fire Killer",

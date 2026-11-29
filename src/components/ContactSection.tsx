@@ -19,12 +19,12 @@ export default function ContactSection() {
     e.preventDefault();
 
     const textLines = [
-      "Halo Tim Racing Fire Killer, saya ingin berkonsultasi mengenai proteksi kebakaran kendaraan:",
+      "Halo Tim Racing Fire Killer, saya ingin berkonsultasi mengenai perlindungan kebakaran kendaraan:",
       `*Nama:* ${formData.name}`,
       `*Kontak:* ${formData.contact}`,
       `*Kendaraan:* ${formData.vehicle || "Belum dicantumkan"}`,
-      `*Ukuran yang diminati:* ${formData.size || "Perlu rekomendasi tim"}`,
-      `*Catatan kebutuhan:* ${formData.notes || "Mohon informasi rekomendasi terbaik"}`,
+      `*Produk yang diminati:* ${formData.size || "Belum tahu (perlu rekomendasi)"}`,
+      `*Detail kebutuhan:* ${formData.notes || "Mohon informasi rekomendasi terbaik"}`,
     ];
 
     const encoded = encodeURIComponent(textLines.join("\n"));
@@ -54,11 +54,11 @@ export default function ContactSection() {
 
               <h2 className="text-3xl sm:text-5xl font-extrabold uppercase font-heading tracking-tight text-rfk-white leading-tight mb-6">
                 BUTUH REKOMENDASI <br />
-                <span className="text-rfk-red-light">SISTEM PEMADAM</span>?
+                <span className="text-rfk-red-light">PRODUK RFK</span>?
               </h2>
 
               <p className="text-base sm:text-lg text-rfk-silver-light font-sans leading-relaxed mb-8">
-                Belum yakin ukuran tabung atau konfigurasi pemasangan mana yang paling sesuai untuk mobil Anda? Sampaikan spesifikasi kendaraan Anda agar tim RFK dapat membantu konsultasi teknis dan pemesanan.
+                Belum yakin memilih tabung portabel atau RFK 4 kg Fire Suppression Kit? Sampaikan spesifikasi kendaraan Anda kepada tim RFK untuk mendapatkan rekomendasi produk, pemasangan, dan informasi pemesanan.
               </p>
 
               {/* 5 Year Warranty Badge Box */}
@@ -68,10 +68,10 @@ export default function ContactSection() {
                 </div>
                 <div>
                   <div className="font-heading font-extrabold text-xl sm:text-2xl text-rfk-white uppercase tracking-wider mb-1">
-                    5 TAHUN GARANSI RESMI
+                    GARANSI TEKANAN 5 TAHUN
                   </div>
                   <div className="text-sm sm:text-base text-rfk-silver-light font-sans leading-relaxed">
-                    Jaminan jangka panjang terhadap tekanan tabung, keaslian formula RFK Hartindo AF11E, serta ketersediaan suku cadang braket.
+                    Garansi tekanan tabung selama 5 tahun, dengan media pemadam asli RFK Hartindo AF11E serta dukungan purnajual.
                   </div>
                 </div>
               </div>
@@ -84,7 +84,7 @@ export default function ContactSection() {
                 </div>
                 <div className="flex flex-wrap items-center gap-2">
                   <span className="text-rfk-white font-bold font-heading uppercase">Respons:</span>
-                  <span>Maksimal 1 x 24 Jam Kerja melalui WhatsApp</span>
+                  <span>Respons melalui WhatsApp maksimal 1 x 24 jam kerja</span>
                 </div>
                 <div className="flex flex-wrap items-center gap-2">
                   <span className="text-rfk-white font-bold font-heading uppercase">Situs Resmi:</span>
@@ -101,14 +101,14 @@ export default function ContactSection() {
                 FORMULIR KONSULTASI RFK
               </h3>
               <p className="text-sm sm:text-base text-rfk-silver-light font-sans mb-8">
-                Isi formulir di bawah ini untuk meneruskan detail kendaraan Anda ke tim konsultasi WhatsApp resmi kami.
+                Isi formulir berikut untuk menyampaikan kebutuhan kendaraan Anda kepada tim RFK melalui WhatsApp.
               </p>
 
               {submitted && (
                 <div className="mb-6 p-4 rounded-lg bg-green-500/10 border border-green-500/30 text-green-400 text-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                   <div className="flex items-center gap-2.5">
                     <CheckCircle2 className="w-5 h-5 shrink-0" aria-hidden="true" />
-                    <span>Permintaan Anda telah disiapkan.</span>
+                    <span>Pesan konsultasi siap dikirim.</span>
                   </div>
                   {lastWaUrl && (
                     <a
@@ -117,7 +117,7 @@ export default function ContactSection() {
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-1 font-heading font-bold uppercase tracking-wider text-rfk-white hover:text-green-300 underline underline-offset-2 shrink-0"
                     >
-                      <span>Buka WhatsApp Sekarang &rarr;</span>
+                      <span>Buka WhatsApp &rarr;</span>
                     </a>
                   )}
                 </div>
@@ -188,7 +188,7 @@ export default function ContactSection() {
                       htmlFor="form-size"
                       className="block text-sm font-heading font-bold uppercase tracking-wider text-rfk-white mb-1.5"
                     >
-                      Ukuran yang Diminati
+                      Produk yang diminati
                     </label>
                     <select
                       id="form-size"
@@ -196,11 +196,11 @@ export default function ContactSection() {
                       onChange={(e) => setFormData({ ...formData, size: e.target.value })}
                       className="w-full min-h-[48px] px-4 py-3 rounded-lg bg-rfk-black/80 border border-rfk-border text-base text-rfk-white focus:border-rfk-red focus:outline-none focus:ring-1 focus:ring-rfk-red transition-colors"
                     >
-                      <option value="">Belum tahu (Perlu rekomendasi)</option>
-                      <option value="1 KG (Ringkas & Efisien)">1 KG (Ringkas &amp; Efisien)</option>
-                      <option value="2 KG (Perlindungan Seimbang)">2 KG (Perlindungan Seimbang)</option>
-                      <option value="4 KG (Fire Suppression Kit Motorsport)">
-                        4 KG (Fire Suppression Kit Motorsport)
+                      <option value="">Belum tahu (perlu rekomendasi)</option>
+                      <option value="Tabung portabel 1 kg">Tabung portabel 1 kg</option>
+                      <option value="Tabung portabel 2 kg">Tabung portabel 2 kg</option>
+                      <option value="RFK 4 kg Fire Suppression Kit">
+                        RFK 4 kg Fire Suppression Kit
                       </option>
                     </select>
                   </div>
@@ -211,7 +211,7 @@ export default function ContactSection() {
                     htmlFor="form-notes"
                     className="block text-sm font-heading font-bold uppercase tracking-wider text-rfk-white mb-1.5"
                   >
-                    Detail Kebutuhan
+                    Detail kebutuhan
                   </label>
                   <textarea
                     id="form-notes"
@@ -219,7 +219,7 @@ export default function ContactSection() {
                     maxLength={2000}
                     value={formData.notes}
                     onChange={(e) => setFormData({ ...formData, notes: e.target.value })}
-                    placeholder="Ceritakan spesifikasi mobil, ruang mesin, atau ajang balap yang Anda ikuti..."
+                    placeholder="Spesifikasi kendaraan, konfigurasi ruang mesin, atau jenis kompetisi yang diikuti."
                     className="w-full px-4 py-3 rounded-lg bg-rfk-black/80 border border-rfk-border text-base text-rfk-white placeholder-rfk-silver/75 focus:border-rfk-red focus:outline-none focus:ring-1 focus:ring-rfk-red transition-colors"
                   />
                 </div>
@@ -228,7 +228,7 @@ export default function ContactSection() {
                   type="submit"
                   className="group w-full min-h-[52px] bg-rfk-red hover:bg-rfk-red-dark text-rfk-white font-heading font-bold tracking-wider uppercase text-base py-4 rounded-lg flex items-center justify-center gap-2 transition-colors duration-200 focus-visible:ring-2 focus-visible:ring-rfk-white"
                 >
-                  <span>KIRIM PERMINTAAN KONSULTASI VIA WHATSAPP</span>
+                  <span>KONSULTASI VIA WHATSAPP</span>
                   <Send className="w-5 h-5 transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true" />
                 </button>
               </form>

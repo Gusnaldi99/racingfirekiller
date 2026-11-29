@@ -21,15 +21,13 @@ export default function FaqSection() {
             <div className="inline-flex items-center gap-2 text-xs sm:text-sm font-heading font-bold text-rfk-red-light tracking-wider uppercase mb-3">
               <HelpCircle className="w-4 h-4" aria-hidden="true" />
               <span>05 / TANYA JAWAB</span>
-              <span className="text-rfk-border" aria-hidden="true">/</span>
-              <span className="text-rfk-silver">PERTANYAAN UMUM</span>
             </div>
             <h2 className="text-3xl sm:text-5xl font-extrabold uppercase font-heading tracking-tight text-rfk-white leading-tight">
               PERTANYAAN SEPUTAR <br />
-              <span className="text-rfk-red-light">PROTEKSI KEBAKARAN</span> MOBIL.
+              <span className="text-rfk-red-light">PERLINDUNGAN KEBAKARAN</span> KENDARAAN.
             </h2>
             <p className="text-base sm:text-lg text-rfk-silver-light max-w-xl mx-auto font-sans leading-relaxed mt-4">
-              Jawaban teknis dari tim keselamatan kebakaran otomotif mengenai formula RFK Hartindo AF11E dan penerapannya pada kendaraan balap.
+              Informasi mengenai RFK Hartindo AF11E, pilihan produk, pemasangan, dan perawatan.
             </p>
           </div>
         </ScrollReveal>
@@ -88,9 +86,9 @@ export default function FaqSection() {
         <ScrollReveal delayMs={150}>
           <div className="mt-12 text-center p-6 rounded-xl bg-rfk-surface/40 border border-rfk-border/50">
             <p className="text-sm sm:text-base text-rfk-silver-light font-sans">
-              Punya pertanyaan spesifik tentang ruang mesin atau konfigurasi mobil Anda?{" "}
+              Punya pertanyaan mengenai kebutuhan atau konfigurasi kendaraan Anda?{" "}
               <a href="#kontak" className="text-rfk-red-light font-heading font-bold uppercase underline underline-offset-4 hover:text-rfk-white ml-1">
-                Hubungi Tim Konsultasi RFK
+                Hubungi tim RFK.
               </a>
             </p>
           </div>

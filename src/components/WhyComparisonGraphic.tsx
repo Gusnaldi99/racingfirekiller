@@ -215,7 +215,7 @@ export default function WhyComparisonGraphic() {
       pCtx.fillStyle = "#B1B1B0";
       pCtx.font = "600 10.5px sans-serif";
       pCtx.textAlign = "center";
-      pCtx.fillText("Serbuk mengendap & membentuk kerak panas", W / 2, 121);
+      pCtx.fillText("Residu serbuk dan potensi korosi serta karat", W / 2, 121);
 
       // ==========================================
       // RIGHT CANVAS: GAS BERSIH HARTINDO AF11E
@@ -397,7 +397,7 @@ export default function WhyComparisonGraphic() {
       cCtx.fillStyle = "#E2E2E2";
       cCtx.font = "600 10.5px sans-serif";
       cCtx.textAlign = "center";
-      cCtx.fillText("Gas tipis menyedot api & menguap 0% residu", W / 2, 121);
+      cCtx.fillText("Pemadaman api tanpa meninggalkan residu", W / 2, 121);
 
       rafId = requestAnimationFrame(tick);
     };
@@ -414,7 +414,7 @@ export default function WhyComparisonGraphic() {
     <div className="mb-14 p-6 sm:p-8 rounded-xl bg-rfk-surface border border-rfk-border/80">
       <div className="mb-6 pb-4 border-b border-rfk-border/50">
         <span className="text-xs font-heading font-bold uppercase tracking-wider text-rfk-silver">
-          Visualisasi Reaksi Media Pemadam di Ruang Mesin
+          Perbandingan Media Pemadam di Ruang Mesin
         </span>
       </div>
 
@@ -427,10 +427,10 @@ export default function WhyComparisonGraphic() {
             </div>
             <div>
               <h3 className="font-heading font-bold uppercase text-base sm:text-lg tracking-wider text-rfk-white mb-1">
-                Risiko APAR Serbuk Konvensional
+                APAR Serbuk Kimia Konvensional
               </h3>
               <p className="text-sm sm:text-base text-rfk-silver-light leading-relaxed font-sans">
-                Serbuk kimia meleleh saat terkena panas mesin, lalu membentuk kerak korosif yang merusak turbocharger, intake, dan silinder hingga berisiko menyebabkan kerusakan mesin total.
+                Serbuk kimia dapat meninggalkan endapan pada mesin, saluran udara, dan konektor listrik. Residu tersebut sulit dibersihkan dan, apabila terpapar kelembapan, berpotensi menyebabkan korosi, termasuk karat pada komponen besi dan baja.
               </p>
             </div>
           </div>
@@ -439,7 +439,7 @@ export default function WhyComparisonGraphic() {
             <canvas
               ref={powderCanvasRef}
               className="w-full aspect-[360/128] block"
-              aria-label="Animasi serbuk APAR konvensional menumpuk sebagai kerak pada permukaan mesin"
+              aria-label="Animasi residu serbuk dan potensi korosi serta karat pada permukaan mesin"
             />
           </div>
         </div>
@@ -461,10 +461,10 @@ export default function WhyComparisonGraphic() {
             </div>
             <div>
               <h3 className="font-heading font-bold uppercase text-base sm:text-lg tracking-wider text-rfk-white mb-1">
-                Solusi Gas Bersih RFK Hartindo AF11E
+                Clean Agent RFK Hartindo AF11E
               </h3>
               <p className="text-sm sm:text-base text-rfk-silver-light leading-relaxed font-sans">
-                Hembusan gas tipis menyedot panas dan memadamkan api secara instan, lalu menguap bersih 100% tanpa meninggalkan residu serbuk pada mesin, ECU, dan kabin.
+                Dengan Heat Seeking Technology, clean agent RFK Hartindo AF11E menjangkau sumber panas dan memadamkan api hingga ke area yang sulit dijangkau, tanpa meninggalkan residu pada mesin, ECU, maupun kabin.
               </p>
             </div>
           </div>
@@ -473,7 +473,7 @@ export default function WhyComparisonGraphic() {
             <canvas
               ref={cleanCanvasRef}
               className="w-full aspect-[360/128] block"
-              aria-label="Animasi hembusan gas tipis RFK Hartindo AF11E menyedot api dan menguap bersih tanpa residu"
+              aria-label="Animasi pemadaman api tanpa meninggalkan residu dengan clean agent RFK Hartindo AF11E"
             />
           </div>
         </div>

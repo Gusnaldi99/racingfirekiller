@@ -57,14 +57,14 @@ export const SHOWCASES: ShowcaseItem[] = [
     title: "BMW Passato",
     subtitle: "Mobil Modifikasi Motorsport Pameran SEMA Show",
     heroHeadline: "STANDAR PROTEKSI INTERNASIONAL UNTUK MOBIL PAMERAN SEMA SHOW.",
-    badge: "SEMA SHOW BUILD / SPEK INTERNASIONAL",
+    badge: "SEMA SHOW BUILD",
     tagline: "Proteksi Bersih untuk Mobil Balap dan Modifikasi Berkelas",
     coverImage: "/assets/passato/bmw-sema-1.jpg",
     overview:
-      "BMW Passato adalah proyek modifikasi dan motorsport berstandar internasional yang tampil di pameran SEMA Show Las Vegas. Untuk memenuhi standar pemeriksaan teknis (scrutineering) internasional sekaligus menjaga kebersihan ruang mesin, BMW Passato menggunakan RFK 4.0 KG Fire Suppression Kit dengan sistem pelepas manual mekanis, gas bersih RFK Hartindo AF11E, pipa distribusi tembaga, dan braket motorsport.",
+      "BMW Passato merupakan proyek modifikasi yang tampil di SEMA Show Las Vegas. Kendaraan ini dilengkapi RFK 4 kg Fire Suppression Kit dengan aktivasi manual, media RFK Hartindo AF11E, pipa distribusi tembaga, dan braket pemasangan.",
     cardSummary:
-      "Mobil modifikasi motorsport internasional yang tampil di ajang SEMA Show Las Vegas. Dilengkapi RFK 4.0 KG Fire Suppression Kit pelepas manual dengan distribusi multi-nosel dan formula gas bersih tanpa residu.",
-    categoryTag: "MODIFIKASI MOTORSPORT INTERNASIONAL",
+      "BMW Passato tampil di SEMA Show Las Vegas dengan RFK 4 kg Fire Suppression Kit, dilengkapi aktivasi manual dan distribusi media pemadam melalui beberapa nosel.",
+    categoryTag: "MODIFIKASI MOTORSPORT",
     carSpecs: [
       { label: "Platform Mobil", value: "Sasis BMW M Performance" },
       { label: "Panggung Internasional", value: "Pameran SEMA Show" },
@@ -74,111 +74,111 @@ export const SHOWCASES: ShowcaseItem[] = [
       { label: "Manajemen Mesin", value: "ECU Balap Mandiri & Kabel Mil-Spec" },
     ],
     rfkSystemSpecs: [
-      { label: "Sistem Pemadam", value: "RFK 4.0 KG Fire Suppression Kit (Pelepas Manual)" },
-      { label: "Media Pemadam", value: "RFK Hartindo AF11E (Gas Cair Bersih)" },
-      { label: "Kapasitas Tabung", value: "RFK 4.0 KG Spek Kompetisi Motorsport" },
-      { label: "Aktivasi Sistem", value: "Manual Mekanis via Kabel Penarik Darurat (Tanpa Kelistrikan)" },
-      { label: "Tekanan Kerja", value: "14 Bar (Uji Tekanan Hidrolik 27 Bar)" },
-      { label: "Distribusi & Braket", value: "Pipa Tembaga, 8 Titik Nosel Kuningan & Braket Heavy-Duty" },
+      { label: "Sistem Pemadam", value: "RFK 4 kg Fire Suppression Kit (aktivasi manual)" },
+      { label: "Media Pemadam", value: "RFK Hartindo AF11E (clean agent)" },
+      { label: "Kapasitas Tabung", value: "4 kg" },
+      { label: "Aktivasi Sistem", value: "Aktivasi mekanis melalui kabel penarik darurat (tanpa kelistrikan)" },
+      { label: "Tekanan Kerja", value: "14 bar (Uji Tekanan Hidrolik 27 bar)" },
+      { label: "Distribusi & Braket", value: "Pipa tembaga, 8 nosel kuningan, dan braket heavy-duty" },
       { label: "Zona Proteksi", value: "Ruang Mesin (Turbo & Manifold), Tangki BBM & Kokpit" },
       { label: "Waktu Padam Rata-rata", value: "Kurang dari 10 Detik Pelepasan Efektif" },
-      { label: "Karakteristik Residu", value: "100% Tanpa Residu, Nonkonduktif, Aman Komponen" },
+      { label: "Karakteristik Residu", value: "Tanpa residu; nonkonduktif" },
     ],
     features: [
       {
         number: "01",
-        title: "GAS BERSIH TANPA RESIDU",
+        title: "CLEAN AGENT TANPA RESIDU",
         description:
-          "RFK Hartindo AF11E menguap bersih tanpa meninggalkan endapan serbuk kimia korosif. Komponen titanium, aluminium presisi, dan sensor mesin kustom tetap terlindungi tanpa kerusakan.",
+          "Clean agent RFK Hartindo AF11E tidak meninggalkan residu pada komponen mesin, termasuk titanium, aluminium, dan sensor.",
       },
       {
         number: "02",
-        title: "PELEPAS MANUAL 100% MEKANIS",
+        title: "AKTIVASI MANUAL MEKANIS",
         description:
-          "Aktivasi menggunakan kabel penarik darurat (safety pull-cable) di kokpit dan sisi luar bodi tanpa bergantung pada daya aki atau sistem kelistrikan mobil.",
+          "Sistem diaktifkan melalui kabel penarik darurat di kokpit atau sisi luar kendaraan, tanpa bergantung pada daya aki maupun kelistrikan mobil.",
       },
       {
         number: "03",
-        title: "NONKONDUKTIF UNTUK KABEL MIL-SPEC",
+        title: "NONKONDUKTIF",
         description:
-          "Sifat dielektrik tinggi mencegah risiko korsleting pada PDM, layar instrumen balap digital, dan rangkaian kabel motorsport bertegangan tinggi.",
+          "Media RFK Hartindo AF11E tidak menghantarkan arus listrik dan sesuai untuk penggunaan di sekitar PDM, instrumen digital, dan wiring harness.",
       },
       {
         number: "04",
-        title: "DISTRIBUSI 8 NOSEL RUANG MESIN",
+        title: "DISTRIBUSI MELALUI 8 NOSEL",
         description:
-          "Delapan titik nosel kuningan melalui pipa tembaga diarahkan ke area turbocharger, manifold, dan saluran bahan bakar untuk memadamkan api secara serentak.",
+          "Delapan nosel kuningan yang terhubung melalui pipa tembaga menyalurkan media pemadam ke area yang telah ditentukan.",
       },
     ],
     whyRfk: {
-      heading: "Mengapa BMW Passato Memilih Racing Fire Killer?",
+      heading: "Perlindungan Kebakaran pada BMW Passato",
       paragraphs: [
-        "Membangun mobil untuk pameran dunia seperti SEMA Show menuntut ketelitian pada setiap komponen. Ketika biaya besar diinvestasikan untuk mesin balap kustom, sistem kabel berstandar militer, dan panel aerodinamika serat karbon, risiko kebakaran tidak bisa diabaikan.",
-        "Penggunaan APAR serbuk kimia (dry chemical powder) konvensional berisiko besar bagi mobil berperforma tinggi. Sekali disemprotkan, serbuk asamnya akan meleleh ke sela silinder mesin panas, menyumbat filter udara, dan mengikis konektor kelistrikan hingga menyebabkan kerusakan mesin permanen.",
-        "Racing Fire Killer menjadi solusi yang tepat untuk kebutuhan tersebut. Dengan formula gas cair bersih RFK Hartindo AF11E, sistem ini memadamkan api rata-rata dalam 10 detik dengan memutus reaksi rantai pembakaran. Gas ini menguap seketika tanpa noda, tanpa korosi, dan tanpa risiko korsleting, sehingga BMW Passato tetap aman saat dipamerkan maupun diuji di lintasan.",
+        "Proyek modifikasi seperti BMW Passato menuntut perhatian terhadap setiap detail, mulai dari mesin kustom, sistem kelistrikan, hingga komponen aerodinamika. Perlindungan kebakaran menjadi bagian penting dalam menjaga kendaraan dan komponennya.",
+        "Media pemadam berbasis serbuk kimia dapat meninggalkan endapan di ruang mesin dan pada konektor listrik. Pada kendaraan dengan komponen bernilai tinggi, residu tersebut dapat menambah kebutuhan pembersihan dan pemeriksaan setelah penggunaan.",
+        "RFK 4 kg Fire Suppression Kit menggunakan clean agent RFK Hartindo AF11E. Media pemadam bekerja dengan menghambat reaksi berantai pembakaran tanpa meninggalkan residu. Sifatnya yang nonkonduktif mendukung penggunaan di sekitar perangkat elektronik kendaraan.",
       ],
       callout:
-        "Bagi para builder dan pemilik mobil berperforma tinggi, RFK bukan sekadar alat pemadam, melainkan perlindungan penting untuk menjaga aset otomotif bernilai tinggi.",
+        "Perlindungan kebakaran merupakan bagian penting dari persiapan mobil berperforma tinggi, baik untuk pameran maupun penggunaan di lintasan.",
     },
     installationHighlights: {
-      title: "Detail Konfigurasi Pemasangan RFK 4.0 KG pada BMW Passato",
+      title: "Detail Konfigurasi Pemasangan RFK 4 kg pada BMW Passato",
       points: [
         {
-          location: "Tabung 4.0 KG & Kabel Tarik Kokpit",
+          location: "Tabung 4 kg & Kabel Tarik Kokpit",
           description:
-            "Tabung RFK 4.0 KG Fire Suppression Kit dipasang kokoh pada sasis kabin dengan kabel penarik darurat manual (pull-cable) yang mudah dijangkau pengemudi saat mengenakan sarung tangan balap.",
+            "Tabung RFK 4 kg Fire Suppression Kit dipasang pada sasis kabin, dengan kabel penarik darurat yang mudah dijangkau pengemudi.",
         },
         {
           location: "Braket Kokoh Motorsport",
           description:
-            "Braket heavy-duty dirancang menahan getaran berfrekuensi tinggi saat mobil melaju kencang di sirkuit tanpa ada celah goyang.",
+            "Braket heavy-duty digunakan untuk menjaga posisi tabung saat kendaraan bergerak.",
         },
         {
           location: "Pipa Tembaga & 8 Titik Nosel",
           description:
-            "Jalur pipa tembaga bertekanan tinggi menyalurkan gas ke 8 titik nosel di area turbocharger, manifold, tangki bahan bakar, dan kokpit untuk pemadaman serentak.",
+            "Pipa tembaga menghubungkan tabung dengan delapan nosel di area turbocharger, manifold, tangki bahan bakar, dan kokpit.",
         },
         {
           location: "Panel Indikator Tekanan",
           description:
-            "Indikator tekanan pada katup mekanis dipasang menghadap ke arah pandang mekanik dan pengemudi untuk pemeriksaan cepat sebelum mobil turun ke lintasan atau arena pameran.",
+            "Indikator tekanan ditempatkan agar mudah diperiksa oleh pengemudi dan mekanik sebelum kendaraan digunakan.",
         },
       ],
     },
     gallery: [
       {
         src: "/assets/passato/bmw-sema-1.jpg",
-        title: "Tampilan Penuh BMW Passato",
+        title: "Tampilan BMW Passato",
         caption:
-          "Tampilan BMW Passato di ajang motorsport internasional dengan paket aerodinamika lebar dan sistem Fire Suppression Kit 4.0 KG pelepas manual.",
+          "BMW Passato dengan paket aerodinamika lebar dan RFK 4 kg Fire Suppression Kit.",
         tag: "01 / EKSTERIOR & AERO",
       },
       {
         src: "/assets/passato/bmw-sema-2.jpg",
-        title: "Integrasi Tabung 4.0 KG & Kabel Tarik Kokpit",
+        title: "Tabung 4 kg & Kabel Aktivasi",
         caption:
-          "Penempatan tabung RFK 4.0 KG Fire Suppression Kit dan jalur kabel aktivasi manual di area kokpit tanpa mengganggu jarak pandang pengemudi.",
+          "Penempatan tabung RFK 4 kg Fire Suppression Kit dan kabel aktivasi manual di area kokpit.",
         tag: "02 / INTEGRASI KOKPIT",
       },
       {
         src: "/assets/passato/bmw-sema-3.jpg",
-        title: "Detail Braket & Katup Mekanis 4.0 KG",
+        title: "Detail Braket & Katup Mekanis",
         caption:
-          "Braket kokoh yang mengikat tabung 4.0 KG beserta katup mekanis berindikator tekanan agar tetap stabil menghadapi guncangan di sirkuit.",
-        tag: "03 / DUDUKAN TABUNG 4 KG",
+          "Braket pemasangan tabung dan katup mekanis dengan indikator tekanan.",
+        tag: "03 / DUDUKAN TABUNG 4 kg",
       },
       {
         src: "/assets/passato/bmw-sema-4.jpg",
-        title: "Proteksi Area Ruang Mesin & Turbo",
+        title: "Perlindungan Ruang Mesin & Turbo",
         caption:
-          "Kompartemen mesin bertenaga tinggi dengan perlindungan terarah untuk meredam risiko panas pada manifold dan sistem induksi udara.",
+          "Penempatan sistem pemadam pada area ruang mesin dan turbocharger.",
         tag: "04 / PROTEKSI RUANG MESIN",
       },
       {
         src: "/assets/passato/bmw-sema-5.jpg",
-        title: "Setelan Lintasan Siap Balap",
+        title: "Konfigurasi Kendaraan",
         caption:
-          "Teruji di lintasan sirkuit dan pameran kelas dunia, membuktikan aspek keselamatan dan kerapian instalasi dapat berjalan beriringan.",
+          "Integrasi sistem pemadam RFK pada proyek BMW Passato.",
         tag: "05 / SIAP LINTASAN",
       },
     ],
@@ -189,7 +189,7 @@ export const SHOWCASES: ShowcaseItem[] = [
       role: "Builder Otomotif Internasional",
     },
     whatsappMessage:
-      "Halo Tim Racing Fire Killer, saya tertarik dengan sistem fire suppression motorsport seperti yang terpasang pada BMW Passato. Saya ingin konsultasi untuk mobil saya.",
+      "Halo Tim Racing Fire Killer, saya tertarik dengan RFK 4 kg Fire Suppression Kit seperti yang terpasang pada BMW Passato. Saya ingin berkonsultasi mengenai pemasangan pada mobil saya.",
   },
   {
     slug: "driftbull-garasi-drift",
@@ -200,10 +200,10 @@ export const SHOWCASES: ShowcaseItem[] = [
     tagline: "Dipercaya Tim Garasi Drift untuk Menghadapi Panas Ekstrem Lintasan Drift",
     coverImage: "/assets/driftbull/driftbull-1.jpg",
     overview:
-      "Driftbull adalah mobil kompetisi drifting profesional milik Garasi Drift (Ziko Harnadi & Dipo Dwiki). Di arena drifting, mesin dipaksa bekerja pada putaran RPM tinggi secara terus-menerus dengan sudut kemiringan ekstrem dan suhu knalpot yang mencapai ratusan derajat Celsius. Garasi Drift memilih RFK 4.0 KG Fire Suppression Kit pelepas manual sebagai sistem pemadam kebakaran untuk melindungi pengemudi dan mesin Driftbull.",
+      "Driftbull merupakan mobil kompetisi drifting milik Garasi Drift (Ziko Harnadi & Dipo Dwiki). Penggunaan kendaraan pada putaran mesin tinggi menuntut perhatian terhadap risiko kebakaran. Driftbull dilengkapi RFK 4 kg Fire Suppression Kit dengan aktivasi manual.",
     cardSummary:
-      "Mobil drift kompetisi milik Garasi Drift yang menghadapi suhu mesin tinggi dan putaran RPM ekstrem. Mengandalkan RFK 4.0 KG Fire Suppression Kit pelepas manual untuk pemadaman cepat tanpa meninggalkan residu serbuk kimia korosif.",
-    categoryTag: "KEJUARAAN PRO DRIFT",
+      "Driftbull milik Garasi Drift menggunakan RFK 4 kg Fire Suppression Kit dengan aktivasi manual untuk mendukung perlindungan kebakaran pada kendaraan drift kompetisi.",
+    categoryTag: "MOBIL DRIFT KOMPETISI",
     carSpecs: [
       { label: "Nama Mobil", value: "Driftbull oleh Garasi Drift" },
       { label: "Tim Balap", value: "Tim Motorsport Garasi Drift" },
@@ -213,112 +213,112 @@ export const SHOWCASES: ShowcaseItem[] = [
       { label: "Kabin & Keselamatan", value: "Roll Cage Penuh Standar FIA & Sekat Firewall" },
     ],
     rfkSystemSpecs: [
-      { label: "Sistem Pemadam", value: "RFK 4.0 KG Fire Suppression Kit (Pelepas Manual)" },
-      { label: "Media Pemadam", value: "RFK Hartindo AF11E (Gas Bersih)" },
-      { label: "Kapasitas Tabung", value: "RFK 4.0 KG Spek Kompetisi Motorsport" },
-      { label: "Aktivasi Sistem", value: "Manual Mekanis via Kabel Penarik Darurat (Tanpa Kelistrikan)" },
-      { label: "Tekanan Kerja", value: "14 Bar Standar Kerja Presisi" },
-      { label: "Distribusi & Braket", value: "Pipa Tembaga, 8 Titik Nosel Kuningan & Braket Heavy-Duty" },
+      { label: "Sistem Pemadam", value: "RFK 4 kg Fire Suppression Kit (aktivasi manual)" },
+      { label: "Media Pemadam", value: "RFK Hartindo AF11E (clean agent)" },
+      { label: "Kapasitas Tabung", value: "4 kg" },
+      { label: "Aktivasi Sistem", value: "Aktivasi mekanis melalui kabel penarik darurat (tanpa kelistrikan)" },
+      { label: "Tekanan Kerja", value: "14 bar" },
+      { label: "Distribusi & Braket", value: "Pipa tembaga, 8 nosel kuningan, dan braket heavy-duty" },
       { label: "Cakupan Zona", value: "Ruang Mesin, Jalur Turbocharger, Tangki Bahan Bakar & Kokpit" },
-      { label: "Waktu Respons", value: "Pemadaman Seketika Rata-rata 10 Detik" },
-      { label: "Dampak Kelistrikan", value: "Nonkonduktif, Aman untuk ECU Balap & PDM" },
+      { label: "Waktu Respons", value: "Waktu pemadaman rata-rata 10 detik" },
+      { label: "Dampak Kelistrikan", value: "Nonkonduktif; untuk penggunaan di sekitar ECU dan PDM" },
     ],
     features: [
       {
         number: "01",
-        title: "TAHAN GUNCANGAN G-FORCE LATERAL",
+        title: "BRAKET HEAVY-DUTY",
         description:
-          "Saat drifting pada kecepatan tinggi dengan transisi arah yang cepat, braket heavy-duty menjaga tabung 4.0 KG dan jalur pipa tembaga tetap terkunci aman tanpa bergeser.",
+          "Braket digunakan untuk menjaga posisi tabung 4 kg dan jalur distribusi saat kendaraan mengalami perubahan arah dan getaran di lintasan.",
       },
       {
         number: "02",
-        title: "REDAM PANAS TURBOCHARGER SEKETIKA",
+        title: "PEMADAMAN DI AREA RUANG MESIN",
         description:
-          "Semprotan gas cair RFK Hartindo AF11E melalui nosel terarah menyerap panas secara cepat di sekitar rumah turbo, manifold knalpot, dan tangki bahan bakar.",
+          "RFK Hartindo AF11E disalurkan melalui nosel ke area turbocharger, manifold knalpot, dan tangki bahan bakar untuk membantu pemadaman saat terjadi kebakaran.",
       },
       {
         number: "03",
-        title: "MESIN MUDAH DIPERIKSA KEMBALI",
+        title: "TANPA RESIDU",
         description:
-          "Tanpa kerak serbuk kimia yang lengket dan menyumbat sela mesin, kru Garasi Drift dapat segera memeriksa kondisi mesin dan bersiap kembali ke lintasan.",
+          "Media pemadam tidak meninggalkan residu serbuk, sehingga memudahkan kru melakukan pemeriksaan komponen setelah penggunaan.",
       },
       {
         number: "04",
-        title: "AKTIVASI MANUAL MEKANIS DI KOKPIT",
+        title: "AKTIVASI MANUAL DARI KOKPIT",
         description:
-          "Kabel penarik darurat manual dipasang dalam jangkauan tangan drifter saat sabuk pengaman 6-titik terkunci rapat, membuka katup 4.0 KG seketika tanpa bergantung pada kelistrikan mobil.",
+          "Kabel penarik darurat ditempatkan dalam jangkauan pengemudi. Sistem diaktifkan secara mekanis tanpa bergantung pada kelistrikan kendaraan.",
       },
     ],
     whyRfk: {
-      heading: "Mengapa Garasi Drift Mempercayakan Driftbull kepada RFK?",
+      heading: "Perlindungan Kebakaran pada Driftbull",
       paragraphs: [
-        "Drifting adalah cabang motorsport yang sangat membebani ketahanan mesin dan komponen. Mobil melaju menyamping dalam kecepatan tinggi, roda belakang berputar menghasilkan asap tebal, sementara aliran udara pendingin dari depan berkurang karena posisi mobil yang miring.",
-        "Kondisi tersebut membuat suhu ruang mesin melonjak hingga lebih dari 850°C pada manifold knalpot dan rumah turbocharger. Dengan tekanan bahan bakar balap yang tinggi di sekitar mesin, kebocoran kecil sekalipun dapat memicu api seketika.",
-        "Garasi Drift menghindari penggunaan APAR serbuk kimia biasa. Jika serbuk konvensional disemprotkan, partikelnya dapat merusak bagian dalam mesin turbo dan mengotori soket kabel ECU mandiri, yang berujung pada kerusakan mahal dan terhentinya kejuaraan.",
-        "Dengan Racing Fire Killer, Driftbull mendapatkan perlindungan yang sesuai untuk mobil kompetisi: gas bersih RFK Hartindo AF11E memadamkan api rata-rata dalam hitungan detik, menguap tanpa residu, dan bersifat nonkonduktif sehingga seluruh perangkat elektronika Driftbull tetap aman.",
+        "Dalam kompetisi drifting, mesin dan komponen kendaraan bekerja di bawah beban tinggi. Putaran mesin yang tinggi dan perubahan arah kendaraan menjadi bagian dari karakter penggunaan mobil drift.",
+        "Temperatur tinggi di area manifold dan turbocharger, serta sistem bahan bakar bertekanan, merupakan faktor yang perlu diperhatikan dalam perlindungan kebakaran kendaraan.",
+        "Media pemadam serbuk kimia dapat meninggalkan residu pada komponen mesin dan konektor ECU, sehingga memerlukan pembersihan dan pemeriksaan lebih lanjut setelah penggunaan.",
+        "RFK 4 kg Fire Suppression Kit pada Driftbull menggunakan RFK Hartindo AF11E, clean agent nonkonduktif yang bekerja untuk memadamkan api tanpa meninggalkan residu.",
       ],
       callout:
-        "Di lintasan drift kompetisi, rasa percaya diri pengemudi lahir dari jaminan keamanan mobil. RFK membantu drifter menekan pedal gas hingga batas maksimal dengan lebih tenang.",
+        "Perlindungan kebakaran merupakan bagian dari persiapan kendaraan untuk kompetisi drifting.",
     },
     installationHighlights: {
-      title: "Konfigurasi Pemasangan Proteksi RFK 4.0 KG pada Driftbull",
+      title: "Konfigurasi Pemasangan Proteksi RFK 4 kg pada Driftbull",
       points: [
         {
-          location: "Tabung 4.0 KG pada Kabin / Roll Cage",
+          location: "Tabung 4 kg pada Kabin / Roll Cage",
           description:
-            "Tabung RFK 4.0 KG Fire Suppression Kit terpasang kokoh di dalam interior Driftbull lengkap dengan katup pelepas manual dan indikator tekanan yang mudah dipantau kru.",
+            "Tabung RFK 4 kg Fire Suppression Kit dipasang di dalam kabin Driftbull, dilengkapi katup mekanis dan indikator tekanan.",
         },
         {
           location: "Braket Heavy Duty",
           description:
-            "Menggunakan material berkekuatan tinggi yang dirancang menahan entakan keras saat benturan ban, getaran limiter RPM tinggi, dan suspensi balap yang kaku.",
+            "Braket heavy-duty digunakan untuk menjaga posisi tabung saat kendaraan mengalami getaran dan perubahan arah.",
         },
         {
           location: "Jalur Pipa Tembaga & 8 Nosel",
           description:
-            "Delapan titik nosel kuningan diarahkan langsung ke area rawan kebakaran seperti ruang mesin, turbocharger, exhaust manifold, dan kompartemen tangki bahan bakar balap.",
+            "Delapan nosel kuningan menyalurkan media pemadam ke area ruang mesin, turbocharger, exhaust manifold, dan kompartemen tangki bahan bakar.",
         },
         {
           location: "Kabel Penarik Darurat Manual (Pull-Cable)",
           description:
-            "Tuas kabel penarik darurat berwarna merah mencolok dipasang di kokpit dan sisi luar bodi agar mudah ditarik oleh drifter maupun marshal meski mengenakan sarung tangan balap tebal.",
+            "Kabel penarik darurat dipasang di kokpit dan sisi luar kendaraan agar dapat dijangkau oleh pengemudi maupun marshal.",
         },
       ],
     },
     gallery: [
       {
         src: "/assets/driftbull/driftbull-1.jpg",
-        title: "Instalasi Tabung 4.0 KG Fire Suppression Kit",
+        title: "Instalasi RFK 4 kg Fire Suppression Kit",
         caption:
-          "Integrasi tabung RFK 4.0 KG Fire Suppression Kit pelepas manual pada Driftbull untuk menjaga kesiapan proteksi kebakaran di setiap sesi tandem balap.",
-        tag: "01 / TABUNG 4 KG KIT",
+          "Penempatan tabung RFK 4 kg Fire Suppression Kit dengan aktivasi manual pada Driftbull.",
+        tag: "01 / TABUNG 4 kg KIT",
       },
       {
         src: "/assets/driftbull/driftbull-2.jpg",
-        title: "Braket Presisi Tahan G-Force Drift",
+        title: "Detail Braket Heavy-Duty",
         caption:
-          "Detail braket dudukan kokoh yang mengikat tabung 4.0 KG dengan presisi tinggi, tahan terhadap entakan lateral dan getaran sasis yang keras.",
+          "Braket pemasangan tabung 4 kg pada kendaraan drift.",
         tag: "02 / BRAKET HEAVY DUTY",
       },
       {
         src: "/assets/driftbull/driftbull-3.jpg",
-        title: "Integrasi Kokpit & Kabel Pelepas Manual",
+        title: "Kokpit & Kabel Aktivasi Manual",
         caption:
-          "Tampilan kabin kompetisi Garasi Drift dengan sistem RFK 4.0 KG dan akses kabel tarik darurat yang rapi berdampingan bersama jok balap dan setir kompetisi.",
+          "Penempatan sistem RFK dan kabel penarik darurat di area kokpit Driftbull.",
         tag: "03 / KOKPIT BALAP",
       },
       {
         src: "/assets/driftbull/driftbull-4.jpg",
         title: "Tampilan Driftbull Garasi Drift",
         caption:
-          "Mobil kompetisi Driftbull karya Garasi Drift, siap menaklukkan aspal dengan sudut kemiringan tajam dan kecepatan tinggi.",
+          "Tampilan kendaraan drift kompetisi milik Garasi Drift.",
         tag: "04 / TAMPILAN PENUH",
       },
       {
         src: "/assets/driftbull/driftbull-5.jpg",
-        title: "Siap Beraksi di Lintasan Sirkuit",
+        title: "Driftbull di Lintasan",
         caption:
-          "Driftbull menunjukkan bahwa mobil drift bertenaga besar perlu didukung sistem pemadam kebakaran motorsport yang andal.",
+          "RFK 4 kg Fire Suppression Kit sebagai bagian dari konfigurasi perlindungan kebakaran Driftbull.",
         tag: "05 / SIAP KOMPETISI",
       },
     ],
@@ -329,7 +329,7 @@ export const SHOWCASES: ShowcaseItem[] = [
       role: "Tim Drift Profesional & Kreator Otomotif",
     },
     whatsappMessage:
-      "Halo Tim Racing Fire Killer, saya melihat instalasi RFK di Driftbull Garasi Drift dan tertarik memasang sistem fire suppression motorsport untuk mobil saya. Mohon informasinya.",
+      "Halo Tim Racing Fire Killer, saya melihat instalasi RFK 4 kg Fire Suppression Kit pada Driftbull Garasi Drift. Saya ingin mendapatkan informasi mengenai pemasangan pada mobil saya.",
   },
 ];
 
