@@ -88,7 +88,7 @@ export default function ShowcaseSection() {
                     <div className="flex flex-wrap gap-2.5 mb-6">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-rfk-charcoal/60 border border-rfk-border/60 group-hover:border-rfk-red/30 transition-colors text-xs sm:text-sm font-heading font-medium uppercase text-rfk-silver-light">
                         <ShieldCheck className="w-3.5 h-3.5 text-rfk-red-light" aria-hidden="true" />
-                        Gas Bersih Hartindo AF11E
+                        Gas Bersih RFK Hartindo AF11E
                       </span>
                       <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-rfk-charcoal/60 border border-rfk-border/60 group-hover:border-rfk-red/30 transition-colors text-xs sm:text-sm font-heading font-medium uppercase text-rfk-silver-light">
                         <Gauge className="w-3.5 h-3.5 text-rfk-red-light" aria-hidden="true" />

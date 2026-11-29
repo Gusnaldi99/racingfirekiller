@@ -38,7 +38,7 @@ export default function Hero() {
             </h1>
 
             <p className="animate-rfk-hero-enter text-base sm:text-lg lg:text-xl text-rfk-silver-light max-w-xl font-sans leading-relaxed mb-8">
-              Sistem pemadam api dan tabung gas bersih untuk mobil balap serta modifikasi. Hembusan gas Hartindo AF11E menyedot panas dan memadamkan api tanpa meninggalkan residu pada mesin maupun kelistrikan.
+              Pemadam api mutakhir dengan gas bersih untuk mobil operasional harian serta sangat efektif untuk mobil modifikasi hingga mobil balap sekalipun. Hembusan gas Racing Fire Killer mengejar sumber panas dan memadamkan api di sela tersulit tanpa meninggalkan residu pada mesin dan tidak membuat korsleting pada komponen elektrikal.
             </p>
 
             {/* Primary & Secondary CTAs */}
@@ -140,7 +140,7 @@ export default function Hero() {
                   Media Pemadam
                 </div>
                 <div className="text-sm sm:text-base font-bold text-rfk-white font-heading">
-                  Hartindo AF11E Clean Agent
+                  RFK Hartindo AF11E Clean Agent
                 </div>
               </div>
             </div>

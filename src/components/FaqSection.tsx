@@ -29,7 +29,7 @@ export default function FaqSection() {
               <span className="text-rfk-red-light">PROTEKSI KEBAKARAN</span> MOBIL.
             </h2>
             <p className="text-base sm:text-lg text-rfk-silver-light max-w-xl mx-auto font-sans leading-relaxed mt-4">
-              Jawaban teknis dari tim keselamatan kebakaran otomotif mengenai formula Hartindo AF11E dan penerapannya pada kendaraan balap.
+              Jawaban teknis dari tim keselamatan kebakaran otomotif mengenai formula RFK Hartindo AF11E dan penerapannya pada kendaraan balap.
             </p>
           </div>
         </ScrollReveal>

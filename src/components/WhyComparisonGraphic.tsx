@@ -461,7 +461,7 @@ export default function WhyComparisonGraphic() {
             </div>
             <div>
               <h3 className="font-heading font-bold uppercase text-base sm:text-lg tracking-wider text-rfk-white mb-1">
-                Solusi Gas Bersih Hartindo AF11E
+                Solusi Gas Bersih RFK Hartindo AF11E
               </h3>
               <p className="text-sm sm:text-base text-rfk-silver-light leading-relaxed font-sans">
                 Hembusan gas tipis menyedot panas dan memadamkan api secara instan, lalu menguap bersih 100% tanpa meninggalkan residu serbuk pada mesin, ECU, dan kabin.
@@ -473,7 +473,7 @@ export default function WhyComparisonGraphic() {
             <canvas
               ref={cleanCanvasRef}
               className="w-full aspect-[360/128] block"
-              aria-label="Animasi hembusan gas tipis Hartindo AF11E menyedot api dan menguap bersih tanpa residu"
+              aria-label="Animasi hembusan gas tipis RFK Hartindo AF11E menyedot api dan menguap bersih tanpa residu"
             />
           </div>
         </div>

@@ -49,7 +49,7 @@ export default function WhySection() {
               </h2>
             </div>
             <p className="text-base sm:text-lg text-rfk-silver-light max-w-lg font-sans leading-relaxed">
-              Kondisi ekstrem pada mobil balap dan modifikasi membutuhkan pemadaman instan yang tidak merusak komponen bernilai tinggi. Hartindo AF11E hadir sebagai solusi pemadaman yang bersih dan aman.
+              Kondisi ekstrem pada mobil balap dan modifikasi membutuhkan pemadaman instan yang tidak merusak komponen bernilai tinggi. Racing Fire Killer Hartindo AF11E hadir sebagai solusi pemadaman yang bersih dan aman.
             </p>
           </div>
         </ScrollReveal>

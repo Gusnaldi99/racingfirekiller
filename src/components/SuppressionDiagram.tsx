@@ -490,7 +490,7 @@ export default function SuppressionDiagram({
 
             {/* Legend Strip */}
             <text x="290" y="226" textAnchor="middle" fill="#B1B1B0" fontSize="10">
-              Kabel Mekanis (Merah) &bull; Pipa Tembaga (Kuning) &bull; Hembusan Gas AF11E Penyedot Api (Biru Muda)
+              Kabel Mekanis (Merah) &bull; Pipa Tembaga (Kuning) &bull; Gas RFK Hartindo AF11E Penyedot Api (Biru Muda)
             </text>
           </svg>
 

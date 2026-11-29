@@ -60,7 +60,7 @@ export default function SpecsSection() {
                 Spesifikasi Teknis Tabung RFK
               </h3>
               <p className="text-sm text-rfk-silver-light font-sans mt-0.5">
-                Kesesuaian parameter produk Hartindo AF11E 2026
+                Kesesuaian parameter produk Racing Fire Killer Hartindo AF11E 2026
               </p>
             </div>
             <div className="inline-flex items-center gap-2 px-3.5 py-2 rounded bg-rfk-black/80 border border-rfk-border text-sm font-mono text-rfk-silver-light">

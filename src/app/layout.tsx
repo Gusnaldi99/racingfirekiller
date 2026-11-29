@@ -25,12 +25,13 @@ export const viewport: Viewport = {
 export const metadata: Metadata = {
   title: "Racing Fire Killer | Sistem Pemadam Mobil Balap & Modifikasi",
   description:
-    "RFK menyediakan tabung pemadam Hartindo AF11E 1 kg, 2 kg, dan 4 kg Fire Suppression Kit untuk mobil balap dan modifikasi. Formula nonkonduktif, tanpa residu, rata-rata padam 10 detik, dan garansi tekanan 5 tahun.",
+    "Racing Fire Killer menyediakan tabung pemadam RFK Hartindo AF11E 1 kg, 2 kg, dan 4 kg Fire Suppression Kit untuk mobil balap dan modifikasi. Formula nonkonduktif, tanpa residu, rata-rata padam 10 detik, dan garansi tekanan 5 tahun.",
   keywords: [
     "racing fire killer",
     "APAR mobil balap",
     "pemadam api motorsport",
-    "Hartindo AF11E",
+    "RFK Hartindo AF11E",
+    "Racing Fire Killer Hartindo AF11E",
     "sistem pemadam mobil balap",
     "APAR gas bersih",
     "APAR tanpa residu",
@@ -49,7 +50,7 @@ export const metadata: Metadata = {
     url: "https://www.racingfirekiller.com/",
     title: "Racing Fire Killer | Sistem Pemadam Mobil Balap & Modifikasi",
     description:
-      "Sistem pemadam api dan tabung gas bersih Hartindo AF11E untuk mobil balap serta modifikasi. Nonkonduktif, tanpa residu, dan padam rata-rata dalam 10 detik.",
+      "Sistem pemadam api dan tabung gas bersih Racing Fire Killer Hartindo AF11E untuk mobil balap serta modifikasi. Nonkonduktif, tanpa residu, dan padam rata-rata dalam 10 detik.",
     siteName: "Racing Fire Killer",
     images: [
       {
@@ -64,7 +65,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "Racing Fire Killer | Sistem Pemadam Mobil Balap & Modifikasi",
     description:
-      "Perlindungan kebakaran mobil balap dengan formula Hartindo AF11E yang nonkonduktif dan tanpa residu.",
+      "Perlindungan kebakaran mobil balap dengan formula RFK Hartindo AF11E yang nonkonduktif dan tanpa residu.",
     images: ["/assets/logo/rfk-logo.jpg"],
   },
   robots: {
@@ -92,7 +93,7 @@ export default function RootLayout({
         url: "https://www.racingfirekiller.com",
         logo: "https://www.racingfirekiller.com/assets/logo/rfk-logo-white.png",
         description:
-          "Sistem pemadam kebakaran otomotif dan motorsport performa tinggi berteknologi Hartindo AF11E.",
+          "Sistem pemadam kebakaran otomotif dan motorsport performa tinggi berteknologi RFK Hartindo AF11E.",
         parentOrganization: {
           "@type": "Organization",
           name: "PT Solusi Keselamatan Berkendara",

@@ -85,7 +85,7 @@ export default function SystemSection() {
                   Sistem Pemadam Pelepas Manual
                 </h3>
                 <p className="text-sm sm:text-base text-rfk-silver-light font-sans leading-relaxed mb-6">
-                  Sistem pemadam motorsport terintegrasi dengan aktivasi manual melalui kabel penarik darurat di kokpit. Menyalurkan gas Hartindo AF11E dari tabung 4 KG secara mekanis ke 8 titik nosel distribusi di ruang mesin, turbocharger, dan tangki bahan bakar tanpa bergantung pada kelistrikan mobil.
+                  Sistem pemadam motorsport terintegrasi dengan aktivasi manual melalui kabel penarik darurat di kokpit. Menyalurkan gas RFK Hartindo AF11E dari tabung 4 KG secara mekanis ke 8 titik nosel distribusi di ruang mesin, turbocharger, dan tangki bahan bakar tanpa bergantung pada kelistrikan mobil.
                 </p>
               </div>
               <div className="pt-4 border-t border-rfk-border/40 text-xs sm:text-sm text-rfk-silver-light font-mono flex items-center justify-between">

@@ -22,7 +22,7 @@ export default function Footer() {
             <span>SIAP SEDIA. BERKENDARA AMAN.</span>
           </div>
           <div className="text-rfk-silver-light">
-            KESELAMATAN KEBAKARAN OTOMOTIF &bull; HARTINDO AF11E
+            KESELAMATAN KEBAKARAN OTOMOTIF &bull; RFK HARTINDO AF11E
           </div>
         </div>
       </div>
@@ -50,7 +50,7 @@ export default function Footer() {
             </div>
 
             <p className="text-sm text-rfk-silver-light max-w-sm font-sans leading-relaxed mb-6">
-              Sistem proteksi dan pemadam kebakaran berstandar motorsport untuk mobil balap dan modifikasi. Formula gas bersih Hartindo AF11E bersifat nonkonduktif dan tanpa residu.
+              Sistem proteksi dan pemadam kebakaran berstandar motorsport untuk mobil balap dan modifikasi. Formula gas bersih RFK Hartindo AF11E bersifat nonkonduktif dan tanpa residu.
             </p>
 
             <div className="text-xs sm:text-sm font-mono text-rfk-silver-light">

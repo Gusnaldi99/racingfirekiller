@@ -35,7 +35,7 @@ export default function ProductSection() {
               <div className="flex items-center gap-2 text-xs sm:text-sm font-heading font-bold text-rfk-red-light tracking-wider uppercase mb-3">
                 <span>02 / PRODUK</span>
                 <span className="text-rfk-border" aria-hidden="true">/</span>
-                <span className="text-rfk-silver">HARTINDO AF11E</span>
+                <span className="text-rfk-silver">RFK HARTINDO AF11E</span>
               </div>
               <h2 className="text-3xl sm:text-5xl font-extrabold uppercase font-heading tracking-tight text-rfk-white leading-tight">
                 PERLINDUNGAN YANG <br />
@@ -43,7 +43,7 @@ export default function ProductSection() {
               </h2>
             </div>
             <p className="text-base sm:text-lg text-rfk-silver-light max-w-lg font-sans leading-relaxed">
-              Hartindo AF11E tersedia dalam varian tabung mandiri 1 KG dan 2 KG hingga paket lengkap 4 KG Fire Suppression Kit motorsport, siap dipasang dengan braket kokoh atau sistem nosel multi-titik.
+              Racing Fire Killer Hartindo AF11E tersedia dalam varian tabung mandiri 1 KG dan 2 KG hingga paket lengkap 4 KG Fire Suppression Kit motorsport, siap dipasang dengan braket kokoh atau sistem nosel multi-titik.
             </p>
           </div>
         </ScrollReveal>
@@ -220,7 +220,7 @@ export default function ProductSection() {
 
         {/* Footnote */}
         <p className="text-xs sm:text-sm text-rfk-silver/80 text-center mt-6 font-sans">
-          * Seluruh unit RFK dijamin keaslian formula Hartindo AF11E dengan garansi tekanan resmi selama 5 tahun.
+          * Seluruh unit Racing Fire Killer dijamin keaslian formula RFK Hartindo AF11E dengan garansi tekanan resmi selama 5 tahun.
         </p>
       </div>
     </section>

@@ -71,7 +71,7 @@ export default function ContactSection() {
                     5 TAHUN GARANSI RESMI
                   </div>
                   <div className="text-sm sm:text-base text-rfk-silver-light font-sans leading-relaxed">
-                    Jaminan jangka panjang terhadap tekanan tabung, keaslian formula Hartindo AF11E, serta ketersediaan suku cadang braket.
+                    Jaminan jangka panjang terhadap tekanan tabung, keaslian formula RFK Hartindo AF11E, serta ketersediaan suku cadang braket.
                   </div>
                 </div>
               </div>

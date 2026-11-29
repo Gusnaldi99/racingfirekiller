@@ -61,7 +61,7 @@ export const SHOWCASES: ShowcaseItem[] = [
     tagline: "Proteksi Bersih untuk Mobil Balap dan Modifikasi Berkelas",
     coverImage: "/assets/passato/bmw-sema-1.jpg",
     overview:
-      "BMW Passato adalah proyek modifikasi dan motorsport berstandar internasional yang tampil di pameran SEMA Show Las Vegas. Untuk memenuhi standar pemeriksaan teknis (scrutineering) internasional sekaligus menjaga kebersihan ruang mesin, BMW Passato menggunakan RFK 4.0 KG Fire Suppression Kit dengan sistem pelepas manual mekanis, gas bersih Hartindo AF11E, pipa distribusi tembaga, dan braket motorsport.",
+      "BMW Passato adalah proyek modifikasi dan motorsport berstandar internasional yang tampil di pameran SEMA Show Las Vegas. Untuk memenuhi standar pemeriksaan teknis (scrutineering) internasional sekaligus menjaga kebersihan ruang mesin, BMW Passato menggunakan RFK 4.0 KG Fire Suppression Kit dengan sistem pelepas manual mekanis, gas bersih RFK Hartindo AF11E, pipa distribusi tembaga, dan braket motorsport.",
     cardSummary:
       "Mobil modifikasi motorsport internasional yang tampil di ajang SEMA Show Las Vegas. Dilengkapi RFK 4.0 KG Fire Suppression Kit pelepas manual dengan distribusi multi-nosel dan formula gas bersih tanpa residu.",
     categoryTag: "MODIFIKASI MOTORSPORT INTERNASIONAL",
@@ -75,7 +75,7 @@ export const SHOWCASES: ShowcaseItem[] = [
     ],
     rfkSystemSpecs: [
       { label: "Sistem Pemadam", value: "RFK 4.0 KG Fire Suppression Kit (Pelepas Manual)" },
-      { label: "Media Pemadam", value: "Hartindo AF11E (Gas Cair Bersih)" },
+      { label: "Media Pemadam", value: "RFK Hartindo AF11E (Gas Cair Bersih)" },
       { label: "Kapasitas Tabung", value: "RFK 4.0 KG Spek Kompetisi Motorsport" },
       { label: "Aktivasi Sistem", value: "Manual Mekanis via Kabel Penarik Darurat (Tanpa Kelistrikan)" },
       { label: "Tekanan Kerja", value: "14 Bar (Uji Tekanan Hidrolik 27 Bar)" },
@@ -89,7 +89,7 @@ export const SHOWCASES: ShowcaseItem[] = [
         number: "01",
         title: "GAS BERSIH TANPA RESIDU",
         description:
-          "Hartindo AF11E menguap bersih tanpa meninggalkan endapan serbuk kimia korosif. Komponen titanium, aluminium presisi, dan sensor mesin kustom tetap terlindungi tanpa kerusakan.",
+          "RFK Hartindo AF11E menguap bersih tanpa meninggalkan endapan serbuk kimia korosif. Komponen titanium, aluminium presisi, dan sensor mesin kustom tetap terlindungi tanpa kerusakan.",
       },
       {
         number: "02",
@@ -115,7 +115,7 @@ export const SHOWCASES: ShowcaseItem[] = [
       paragraphs: [
         "Membangun mobil untuk pameran dunia seperti SEMA Show menuntut ketelitian pada setiap komponen. Ketika biaya besar diinvestasikan untuk mesin balap kustom, sistem kabel berstandar militer, dan panel aerodinamika serat karbon, risiko kebakaran tidak bisa diabaikan.",
         "Penggunaan APAR serbuk kimia (dry chemical powder) konvensional berisiko besar bagi mobil berperforma tinggi. Sekali disemprotkan, serbuk asamnya akan meleleh ke sela silinder mesin panas, menyumbat filter udara, dan mengikis konektor kelistrikan hingga menyebabkan kerusakan mesin permanen.",
-        "Racing Fire Killer menjadi solusi yang tepat untuk kebutuhan tersebut. Dengan formula gas cair bersih Hartindo AF11E, RFK memadamkan api rata-rata dalam 10 detik dengan memutus reaksi rantai pembakaran. Gas ini menguap seketika tanpa noda, tanpa korosi, dan tanpa risiko korsleting, sehingga BMW Passato tetap aman saat dipamerkan maupun diuji di lintasan.",
+        "Racing Fire Killer menjadi solusi yang tepat untuk kebutuhan tersebut. Dengan formula gas cair bersih RFK Hartindo AF11E, sistem ini memadamkan api rata-rata dalam 10 detik dengan memutus reaksi rantai pembakaran. Gas ini menguap seketika tanpa noda, tanpa korosi, dan tanpa risiko korsleting, sehingga BMW Passato tetap aman saat dipamerkan maupun diuji di lintasan.",
       ],
       callout:
         "Bagi para builder dan pemilik mobil berperforma tinggi, RFK bukan sekadar alat pemadam, melainkan perlindungan penting untuk menjaga aset otomotif bernilai tinggi.",
@@ -214,7 +214,7 @@ export const SHOWCASES: ShowcaseItem[] = [
     ],
     rfkSystemSpecs: [
       { label: "Sistem Pemadam", value: "RFK 4.0 KG Fire Suppression Kit (Pelepas Manual)" },
-      { label: "Media Pemadam", value: "Hartindo AF11E (Gas Bersih)" },
+      { label: "Media Pemadam", value: "RFK Hartindo AF11E (Gas Bersih)" },
       { label: "Kapasitas Tabung", value: "RFK 4.0 KG Spek Kompetisi Motorsport" },
       { label: "Aktivasi Sistem", value: "Manual Mekanis via Kabel Penarik Darurat (Tanpa Kelistrikan)" },
       { label: "Tekanan Kerja", value: "14 Bar Standar Kerja Presisi" },
@@ -234,7 +234,7 @@ export const SHOWCASES: ShowcaseItem[] = [
         number: "02",
         title: "REDAM PANAS TURBOCHARGER SEKETIKA",
         description:
-          "Semprotan gas cair Hartindo AF11E melalui nosel terarah menyerap panas secara cepat di sekitar rumah turbo, manifold knalpot, dan tangki bahan bakar.",
+          "Semprotan gas cair RFK Hartindo AF11E melalui nosel terarah menyerap panas secara cepat di sekitar rumah turbo, manifold knalpot, dan tangki bahan bakar.",
       },
       {
         number: "03",
@@ -255,7 +255,7 @@ export const SHOWCASES: ShowcaseItem[] = [
         "Drifting adalah cabang motorsport yang sangat membebani ketahanan mesin dan komponen. Mobil melaju menyamping dalam kecepatan tinggi, roda belakang berputar menghasilkan asap tebal, sementara aliran udara pendingin dari depan berkurang karena posisi mobil yang miring.",
         "Kondisi tersebut membuat suhu ruang mesin melonjak hingga lebih dari 850°C pada manifold knalpot dan rumah turbocharger. Dengan tekanan bahan bakar balap yang tinggi di sekitar mesin, kebocoran kecil sekalipun dapat memicu api seketika.",
         "Garasi Drift menghindari penggunaan APAR serbuk kimia biasa. Jika serbuk konvensional disemprotkan, partikelnya dapat merusak bagian dalam mesin turbo dan mengotori soket kabel ECU mandiri, yang berujung pada kerusakan mahal dan terhentinya kejuaraan.",
-        "Dengan Racing Fire Killer, Driftbull mendapatkan perlindungan yang sesuai untuk mobil kompetisi: gas bersih Hartindo AF11E memadamkan api rata-rata dalam hitungan detik, menguap tanpa residu, dan bersifat nonkonduktif sehingga seluruh perangkat elektronika Driftbull tetap aman.",
+        "Dengan Racing Fire Killer, Driftbull mendapatkan perlindungan yang sesuai untuk mobil kompetisi: gas bersih RFK Hartindo AF11E memadamkan api rata-rata dalam hitungan detik, menguap tanpa residu, dan bersifat nonkonduktif sehingga seluruh perangkat elektronika Driftbull tetap aman.",
       ],
       callout:
         "Di lintasan drift kompetisi, rasa percaya diri pengemudi lahir dari jaminan keamanan mobil. RFK membantu drifter menekan pedal gas hingga batas maksimal dengan lebih tenang.",
