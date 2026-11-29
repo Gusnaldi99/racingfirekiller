@@ -3,6 +3,7 @@
 import React, { useState } from "react";
 import { MessageSquare, ShieldCheck, Send, CheckCircle2 } from "lucide-react";
 import ScrollReveal from "@/components/ScrollReveal";
+import { RFK_WHATSAPP_DISPLAY, buildWhatsAppUrl } from "@/data/rfkData";
 
 export default function ContactSection() {
   const [formData, setFormData] = useState({
@@ -27,8 +28,7 @@ export default function ContactSection() {
       `*Detail kebutuhan:* ${formData.notes || "Mohon informasi rekomendasi terbaik"}`,
     ];
 
-    const encoded = encodeURIComponent(textLines.join("\n"));
-    const waUrl = `https://wa.me/6281290003278?text=${encoded}`;
+    const waUrl = buildWhatsAppUrl(textLines.join("\n"));
 
     setLastWaUrl(waUrl);
     setSubmitted(true);
@@ -81,6 +81,17 @@ export default function ContactSection() {
                 <div className="flex flex-wrap items-center gap-2">
                   <span className="text-rfk-white font-bold font-heading uppercase">Distribusi Resmi:</span>
                   <span>PT Solusi Keselamatan Berkendara</span>
+                </div>
+                <div className="flex flex-wrap items-center gap-2">
+                  <span className="text-rfk-white font-bold font-heading uppercase">WhatsApp:</span>
+                  <a
+                    href={buildWhatsAppUrl()}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="text-rfk-red-light hover:text-rfk-white font-mono font-semibold underline underline-offset-4 transition-colors"
+                  >
+                    {RFK_WHATSAPP_DISPLAY}
+                  </a>
                 </div>
                 <div className="flex flex-wrap items-center gap-2">
                   <span className="text-rfk-white font-bold font-heading uppercase">Respons:</span>

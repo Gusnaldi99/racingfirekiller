@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Barlow_Condensed, Montserrat } from "next/font/google";
+import FloatingWhatsApp from "@/components/FloatingWhatsApp";
 import "./globals.css";
 
 const barlowCondensed = Barlow_Condensed({
@@ -123,6 +124,7 @@ export default function RootLayout({
       </head>
       <body className="bg-rfk-black text-rfk-white min-h-screen antialiased selection:bg-rfk-red selection:text-rfk-white">
         {children}
+        <FloatingWhatsApp />
       </body>
     </html>
   );

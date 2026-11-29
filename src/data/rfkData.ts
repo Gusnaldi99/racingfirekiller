@@ -1,3 +1,15 @@
+export const RFK_WHATSAPP_NUMBER = "6281290003278";
+export const RFK_WHATSAPP_DISPLAY = "081290003278";
+export const RFK_WHATSAPP_DEFAULT_MESSAGE =
+  "Halo Tim Racing Fire Killer, saya ingin berkonsultasi mengenai produk dan perlindungan kebakaran kendaraan RFK.";
+
+/**
+ * Builds a direct wa.me redirect URL with an optional pre-filled message.
+ */
+export function buildWhatsAppUrl(message: string = RFK_WHATSAPP_DEFAULT_MESSAGE): string {
+  return `https://wa.me/${RFK_WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+}
+
 export interface CanisterProduct {
   id: string;
   name: string;

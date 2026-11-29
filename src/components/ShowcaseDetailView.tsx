@@ -18,6 +18,7 @@ import {
   ChevronRight,
 } from "lucide-react";
 import { ShowcaseItem } from "@/data/showcaseData";
+import { buildWhatsAppUrl } from "@/data/rfkData";
 
 interface ShowcaseDetailViewProps {
   item: ShowcaseItem;
@@ -58,7 +59,7 @@ export default function ShowcaseDetailView({ item, otherShowcase }: ShowcaseDeta
     };
   }, [lightboxOpen]);
 
-  const waUrl = `https://wa.me/6281290003278?text=${encodeURIComponent(item.whatsappMessage)}`;
+  const waUrl = buildWhatsAppUrl(item.whatsappMessage);
 
   return (
     <div className="bg-rfk-black text-rfk-white min-h-screen pt-24 pb-20">

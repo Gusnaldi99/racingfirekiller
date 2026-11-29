@@ -2,6 +2,22 @@
 
 Seluruh perubahan penting pada situs **Racing Fire Killer (RFK)** dicatat dalam berkas ini.
 
+## [2026-11-29] — Revisi Editorial Final Copywriting & Segmentasi Produk (`b85d6b8`)
+
+### Diubah
+- **Penyelarasan Copywriting Menyeluruh (`RFK Website Editorial Final.docx`)**:
+  - **Metadata & SEO (`src/app/layout.tsx`, `src/app/showcase/[slug]/page.tsx`)**: Memperbarui title, meta description, OpenGraph, Twitter Card, Schema JSON-LD, dan deskripsi showcase agar lebih jelas membedakan APAR portabel 1 kg & 2 kg dengan RFK 4 kg Fire Suppression Kit serta penggunaan istilah *clean agent* RFK Hartindo AF11E.
+  - **Hero & Telemetry Ticker (`src/components/Hero.tsx`, `src/components/TelemetryTicker.tsx`, `src/data/rfkData.ts`)**: Memperbarui eyebrow (`PERLINDUNGAN KEBAKARAN OTOMOTIF • RFK 2026`), deskripsi utama dengan *Heat Seeking Technology*, CTA `LIHAT PILIHAN PRODUK`, badge `RFK Hartindo AF11E (clean agent)`, metrik, dan item ticker (termasuk standardisasi satuan `bar` dan `GARANSI TEKANAN 5 TAHUN`).
+  - **Keunggulan & Grafik Perbandingan (`src/components/WhySection.tsx`, `src/components/WhyComparisonGraphic.tsx`, `src/data/rfkData.ts`)**: Memperbarui narasi perbandingan **APAR Serbuk Kimia Konvensional** vs **Clean Agent RFK Hartindo AF11E** (menyoroti residu serbuk dan potensi korosi/karat serta pemadaman tanpa residu) dan 4 pilar keunggulan (menghapus klaim penurunan suhu hingga batas aman sesuai catatan editorial).
+  - **Segmentasi Produk (`src/components/ProductSection.tsx`, `src/data/rfkData.ts`)**: Menyelaraskan lini produk menjadi **Manual Series** (`APAR PORTABEL 1 kg` & `2 kg`) dan **Suppression Series** (`RFK 4 kg FIRE SUPPRESSION KIT`), memperbarui tagline, deskripsi, rekomendasi kendaraan, spesifikasi, dan penulisan satuan SI (`1 kg`, `2 kg`, `4 kg`, `14 bar`, `27 bar`).
+  - **Sistem, Diagram, FAQ, Kontak & Footer (`src/components/SystemSection.tsx`, `src/components/SuppressionDiagram.tsx`, `src/components/FaqSection.tsx`, `src/components/ContactSection.tsx`, `src/components/Footer.tsx`)**: Memperbarui penjelasan opsi portabel vs suppression kit 4 kg, label tahapan diagram 8 nosel, 5 item tanya jawab FAQ, garansi tekanan 5 tahun, opsi dropdown produk dan template WhatsApp pada formulir konsultasi, serta teks footer.
+  - **Halaman Showcase & Spesifikasi (`src/components/ShowcaseSection.tsx`, `src/components/ShowcaseDetailView.tsx`, `src/components/SpecsSection.tsx`, `src/data/showcaseData.ts`)**: Memperbarui ringkasan kartu, narasi cerita, 4 keunggulan, konfigurasi instalasi, caption galeri 5 foto, tabel spesifikasi, dan pesan WhatsApp untuk **BMW Passato** dan **Driftbull - Garasi Drift**, serta teks `SpecsSection` (tetap nonaktif di beranda).
+
+### Diverifikasi
+- `npx tsc --noEmit` dan `npm run build` berjalan sukses (6 halaman statis berhasil di-generate tanpa error).
+
+---
+
 ## [2026-11-29] — Konsistensi Branding & Pembaruan Copy Hero (`ef4948a`)
 
 ### Diubah

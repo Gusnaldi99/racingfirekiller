@@ -1,6 +1,7 @@
 import React from "react";
 import Image from "next/image";
 import Link from "next/link";
+import { RFK_WHATSAPP_DISPLAY, buildWhatsAppUrl } from "@/data/rfkData";
 
 export default function Footer() {
   const links = [
@@ -53,8 +54,19 @@ export default function Footer() {
               Racing Fire Killer menyediakan alat pemadam api portabel 1 kg dan 2 kg serta RFK 4 kg Fire Suppression Kit. Menggunakan clean agent RFK Hartindo AF11E yang nonkonduktif dan tidak meninggalkan residu.
             </p>
 
-            <div className="text-xs sm:text-sm font-mono text-rfk-silver-light">
-              Distributor: PT Solusi Keselamatan Berkendara
+            <div className="text-xs sm:text-sm font-mono text-rfk-silver-light space-y-1">
+              <div>Distributor: PT Solusi Keselamatan Berkendara</div>
+              <div>
+                WhatsApp:{" "}
+                <a
+                  href={buildWhatsAppUrl()}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="text-rfk-red-light hover:text-rfk-white underline underline-offset-4 transition-colors"
+                >
+                  {RFK_WHATSAPP_DISPLAY}
+                </a>
+              </div>
             </div>
           </div>
 
@@ -84,12 +96,14 @@ export default function Footer() {
             <p className="text-sm text-rfk-silver-light font-sans leading-relaxed mb-4">
               Konsultasikan pilihan tabung portabel atau konfigurasi instalasi RFK 4 kg Fire Suppression Kit bersama tim RFK.
             </p>
-            <Link
-              href="/#kontak"
+            <a
+              href={buildWhatsAppUrl()}
+              target="_blank"
+              rel="noopener noreferrer"
               className="inline-flex items-center justify-center bg-rfk-charcoal hover:bg-rfk-charcoal-light text-rfk-white border border-rfk-border font-heading font-bold text-sm uppercase tracking-wider px-5 py-3 rounded transition-colors min-h-[44px]"
             >
               <span>KONSULTASI VIA WHATSAPP</span>
-            </Link>
+            </a>
           </div>
         </div>
 
