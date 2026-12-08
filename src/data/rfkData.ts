@@ -188,7 +188,7 @@ export const CANISTER_PRODUCTS: CanisterProduct[] = [
       "RFK 4 kg Fire Suppression Kit dirancang sebagai sistem pemadam kebakaran yang terpasang pada kendaraan balap. Clean agent RFK Hartindo AF11E disalurkan melalui jaringan pipa dan nosel ke area berisiko kebakaran, seperti ruang mesin, kokpit, dan area sistem bahan bakar. Varian aktivasi manual menggunakan kabel penarik mekanis tanpa bergantung pada sistem kelistrikan kendaraan.",
     idealFor:
       "Touring race, rally, drifting, time attack, kompetisi off-road, track day, dan kendaraan balap lainnya.",
-    image: "/assets/tabung/Perlengkapan-pemadam-kebakaran-otomotif.webp",
+    image: "/assets/tabung/RFK FIRE SUPP KIT.webp",
     specs: {
       agent: "RFK Hartindo AF11E (clean agent)",
       fireRating: "21A 113B C (Multi-Nosel)",

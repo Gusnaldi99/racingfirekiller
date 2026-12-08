@@ -123,7 +123,7 @@ export default function Hero() {
               <div className="group relative w-full h-full rounded-2xl bg-gradient-to-tr from-rfk-charcoal/30 to-rfk-surface/20 border border-rfk-border/70 p-6 flex items-center justify-center">
                 <div className="relative w-full h-full transition-transform duration-500 ease-out group-hover:scale-105">
                   <Image
-                    src="/assets/tabung/Perlengkapan-pemadam-kebakaran-otomotif.webp"
+                    src="/assets/tabung/RFK FIRE SUPP KIT.webp"
                     alt="Koleksi Tabung Racing Fire Killer Hartindo AF11E"
                     fill
                     priority
