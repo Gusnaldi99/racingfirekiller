@@ -100,7 +100,7 @@ export default function ShowcaseSection() {
                       </span>
                       <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-rfk-charcoal/60 border border-rfk-border/60 group-hover:border-rfk-red/30 transition-colors text-xs sm:text-sm font-heading font-medium text-rfk-silver-light">
                         <Flame className="w-3.5 h-3.5 text-rfk-red-light" aria-hidden="true" />
-                        Waktu pemadaman rata-rata 10 detik
+                        Waktu pemadaman ± 3 detik
                       </span>
                     </div>
                   </div>

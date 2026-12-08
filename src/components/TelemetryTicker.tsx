@@ -2,7 +2,7 @@ import React from "react";
 
 const TICKER_ITEMS = [
   "RFK HARTINDO AF11E CLEAN AGENT",
-  "PADAM RATA-RATA 10 DETIK",
+  "PADAM ± 3 DETIK",
   "TEKANAN KERJA 14 bar",
   "UJI HIDROLIK 27 bar",
   "NONKONDUKTIF",

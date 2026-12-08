@@ -68,10 +68,10 @@ export interface MetricItem {
 
 export const METRICS: MetricItem[] = [
   {
-    value: "10",
+    value: "± 3",
     unit: "DETIK",
-    label: "Waktu Pemadaman Rata-rata",
-    detail: "Dirancang untuk memadamkan api dengan cepat sebelum kebakaran meluas.",
+    label: "Waktu Pemadaman",
+    detail: "Dirancang untuk memadamkan api dalam waktu kurang lebih 3 detik sebelum kebakaran meluas.",
   },
   {
     value: "5",
@@ -113,7 +113,7 @@ export const FEATURE_PILLARS: FeaturePillar[] = [
   {
     number: "03",
     title: "PEMADAMAN CEPAT",
-    summary: "Waktu pemadaman rata-rata 10 detik.",
+    summary: "Waktu pemadaman kurang lebih 3 detik.",
     detail:
       "Dengan Heat Seeking Technology, clean agent RFK Hartindo AF11E menjangkau titik api dan menghambat reaksi berantai pembakaran.",
     iconName: "Timer",

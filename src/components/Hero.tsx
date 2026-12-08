@@ -38,7 +38,7 @@ export default function Hero() {
             </h1>
 
             <p className="animate-rfk-hero-enter text-base sm:text-lg lg:text-xl text-rfk-silver-light max-w-xl font-sans leading-relaxed mb-8">
-              Racing Fire Killer menggunakan clean agent RFK Hartindo AF11E dengan Heat Seeking Technology yang mampu menjangkau sumber panas dan memadamkan api hingga ke area yang sulit dijangkau. Nonkonduktif dan tanpa meninggalkan residu, RFK dirancang untuk perlindungan kebakaran kendaraan harian, mobil modifikasi, hingga mobil balap.
+              Pemadam api mutakhir dengan gas bersih untuk mobil operasional harian serta sangat efektif untuk mobil modifikasi hingga mobil balap sekalipun. Hembusan gas Racing Fire Killer mengejar sumber panas dan memadamkan api di sela tersulit tanpa meninggalkan residu pada mesin dan tidak membuat korsleting pada komponen elektrikal.
             </p>
 
             {/* Primary & Secondary CTAs */}

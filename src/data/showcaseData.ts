@@ -81,7 +81,7 @@ export const SHOWCASES: ShowcaseItem[] = [
       { label: "Tekanan Kerja", value: "14 bar (Uji Tekanan Hidrolik 27 bar)" },
       { label: "Distribusi & Braket", value: "Pipa tembaga, 8 nosel kuningan, dan braket heavy-duty" },
       { label: "Zona Proteksi", value: "Ruang Mesin (Turbo & Manifold), Tangki BBM & Kokpit" },
-      { label: "Waktu Padam Rata-rata", value: "Kurang dari 10 Detik Pelepasan Efektif" },
+      { label: "Waktu Padam", value: "Kurang lebih 3 Detik Pelepasan Efektif" },
       { label: "Karakteristik Residu", value: "Tanpa residu; nonkonduktif" },
     ],
     features: [
@@ -220,7 +220,7 @@ export const SHOWCASES: ShowcaseItem[] = [
       { label: "Tekanan Kerja", value: "14 bar" },
       { label: "Distribusi & Braket", value: "Pipa tembaga, 8 nosel kuningan, dan braket heavy-duty" },
       { label: "Cakupan Zona", value: "Ruang Mesin, Jalur Turbocharger, Tangki Bahan Bakar & Kokpit" },
-      { label: "Waktu Respons", value: "Waktu pemadaman rata-rata 10 detik" },
+      { label: "Waktu Respons", value: "Waktu pemadaman kurang lebih 3 detik" },
       { label: "Dampak Kelistrikan", value: "Nonkonduktif; untuk penggunaan di sekitar ECU dan PDM" },
     ],
     features: [

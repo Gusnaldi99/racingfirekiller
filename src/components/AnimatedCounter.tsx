@@ -8,15 +8,17 @@ interface AnimatedCounterProps {
 }
 
 /**
- * Animates pure numeric metric strings (e.g. "10", "5", "14") from 0 to target
+ * Animates numeric metric strings (e.g. "10", "± 5", "14") from 0 to target
  * when entering the viewport, while preserving non-numeric strings like "A B C".
  */
 export default function AnimatedCounter({
   value,
   durationMs = 1800,
 }: AnimatedCounterProps) {
-  const numericTarget = Number(value.trim());
-  const isNumeric = Number.isFinite(numericTarget) && /^\d+$/.test(value.trim());
+  const match = value.trim().match(/^([^\d]*?)(\d+)$/);
+  const prefix = match?.[1] ?? "";
+  const numericTarget = match ? Number(match[2]) : NaN;
+  const isNumeric = Boolean(match) && Number.isFinite(numericTarget);
 
   const ref = useRef<HTMLSpanElement | null>(null);
   const hasAnimatedRef = useRef(false);
@@ -47,13 +49,13 @@ export default function AnimatedCounter({
         // Ease out expo
         const eased = progress === 1 ? 1 : 1 - Math.pow(2, -10 * progress);
         const current = Math.round(eased * numericTarget);
-        el.textContent = String(current);
+        el.textContent = `${prefix}${current}`;
         if (progress < 1) {
           rafId = requestAnimationFrame(step);
         }
       };
 
-      el.textContent = "0";
+      el.textContent = `${prefix}0`;
       rafId = requestAnimationFrame(step);
     };
 
@@ -73,7 +75,7 @@ export default function AnimatedCounter({
       cancelAnimationFrame(rafId);
       observer.disconnect();
     };
-  }, [durationMs, isNumeric, numericTarget, value]);
+  }, [durationMs, isNumeric, numericTarget, prefix, value]);
 
   return (
     <span ref={ref} className="tabular-nums">

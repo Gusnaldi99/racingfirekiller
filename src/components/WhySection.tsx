@@ -49,7 +49,7 @@ export default function WhySection() {
               </h2>
             </div>
             <p className="text-base sm:text-lg text-rfk-silver-light max-w-lg font-sans leading-relaxed">
-              Mobil balap dan mobil modifikasi membutuhkan perlindungan kebakaran yang mampu bekerja cepat tanpa meninggalkan residu pada komponen kendaraan. RFK Hartindo AF11E menawarkan pemadaman yang bersih dengan media nonkonduktif.
+              Racing Fire Killer menggunakan clean agent RFK Hartindo AF11E dengan Heat Seeking Technology yang mampu menjangkau sumber panas dan memadamkan api hingga ke area yang sulit dijangkau. Nonkonduktif dan tanpa meninggalkan residu, RFK dirancang untuk perlindungan kebakaran kendaraan harian, mobil modifikasi, hingga mobil balap.
             </p>
           </div>
         </ScrollReveal>
