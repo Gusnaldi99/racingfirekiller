@@ -101,7 +101,13 @@ export default function ProductSection() {
           >
             {/* Canister Render Image */}
             <div className="lg:col-span-6 flex justify-center items-center">
-              <div className="relative w-full max-w-lg sm:max-w-xl lg:max-w-none aspect-square flex items-center justify-center p-2 sm:p-4 animate-rfk-float">
+              <div
+                className={`relative w-full flex items-center justify-center p-2 sm:p-4 animate-rfk-float ${
+                  activeProduct.id === "rfk-4kg"
+                    ? "max-w-md aspect-[3/4]"
+                    : "max-w-lg sm:max-w-xl lg:max-w-none aspect-square"
+                }`}
+              >
                 <div
                   aria-hidden="true"
                   className="absolute inset-8 rounded-full border border-dashed border-rfk-red/25 animate-rfk-spin-slow pointer-events-none"
@@ -109,7 +115,11 @@ export default function ProductSection() {
                 <div className="absolute inset-4 bg-[radial-gradient(circle,rgba(211,2,1,0.16)_0%,rgba(28,28,28,0.35)_55%,transparent_75%)] rounded-full blur-3xl pointer-events-none" />
                 <div
                   key={activeProduct.id}
-                  className="animate-rfk-product-swap relative w-full h-full min-h-[340px] sm:min-h-[440px] md:min-h-[500px] lg:min-h-[540px] flex items-center justify-center"
+                  className={`animate-rfk-product-swap relative w-full h-full flex items-center justify-center ${
+                    activeProduct.id === "rfk-4kg"
+                      ? "rounded-xl overflow-hidden"
+                      : "min-h-[340px] sm:min-h-[440px] md:min-h-[500px] lg:min-h-[540px]"
+                  }`}
                 >
                   <Image
                     src={activeProduct.image}

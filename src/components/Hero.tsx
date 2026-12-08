@@ -65,7 +65,7 @@ export default function Hero() {
 
           {/* Hero Visual: Certified Canister Trio + Live Gas-Suction Ring */}
           <div className="lg:col-span-5 relative flex justify-center lg:justify-end">
-            <div className="relative w-full max-w-md aspect-[4/3] sm:aspect-square flex items-center justify-center animate-rfk-float">
+            <div className="relative w-full max-w-sm sm:max-w-[400px] aspect-[3/4] flex items-center justify-center animate-rfk-float">
               {/* Single deliberate focus glow behind the primary product visual */}
               <div
                 aria-hidden="true"
@@ -120,8 +120,8 @@ export default function Hero() {
                 />
               </svg>
 
-              <div className="group relative w-full h-full rounded-2xl bg-gradient-to-tr from-rfk-charcoal/30 to-rfk-surface/20 border border-rfk-border/70 p-6 flex items-center justify-center">
-                <div className="relative w-full h-full transition-transform duration-500 ease-out group-hover:scale-105">
+              <div className="group relative w-full h-full rounded-2xl bg-gradient-to-tr from-rfk-charcoal/30 to-rfk-surface/20 border border-rfk-border/70 p-2 sm:p-3 flex items-center justify-center">
+                <div className="relative w-full h-full rounded-xl overflow-hidden transition-transform duration-500 ease-out group-hover:scale-105">
                   <Image
                     src="/assets/tabung/RFK FIRE SUPP KIT.webp"
                     alt="Koleksi Tabung Racing Fire Killer Hartindo AF11E"
@@ -129,7 +129,7 @@ export default function Hero() {
                     priority
                     fetchPriority="high"
                     className="object-contain drop-shadow-2xl"
-                    sizes="(max-width: 768px) 92vw, 448px"
+                    sizes="(max-width: 640px) 90vw, 400px"
                   />
                 </div>
               </div>
