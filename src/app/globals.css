@@ -76,9 +76,9 @@ textarea {
     scroll-behavior: auto;
   }
 
-  *,
-  *::before,
-  *::after {
+  *:not(.animate-rfk-marquee),
+  *:not(.animate-rfk-marquee)::before,
+  *:not(.animate-rfk-marquee)::after {
     animation-duration: 0.01ms !important;
     animation-iteration-count: 1 !important;
     transition-duration: 0.01ms !important;
@@ -187,10 +187,10 @@ textarea {
 
 @keyframes rfk-marquee {
   0% {
-    transform: translateX(0);
+    transform: translate3d(0, 0, 0);
   }
   100% {
-    transform: translateX(-50%);
+    transform: translate3d(-50%, 0, 0);
   }
 }
 
@@ -250,10 +250,13 @@ textarea {
 .animate-rfk-marquee {
   display: flex;
   width: max-content;
-  animation: rfk-marquee 44s linear infinite;
+  will-change: transform;
+  animation: rfk-marquee 30s linear infinite;
 }
 
-.group:hover .animate-rfk-marquee {
-  animation-play-state: paused;
+@media (hover: hover) and (pointer: fine) {
+  .group:hover .animate-rfk-marquee {
+    animation-play-state: paused;
+  }
 }
 
