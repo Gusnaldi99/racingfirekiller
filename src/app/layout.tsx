@@ -1,5 +1,6 @@
 import type { Metadata, Viewport } from "next";
 import { Barlow_Condensed, Montserrat } from "next/font/google";
+import { Analytics } from "@vercel/analytics/next";
 import FloatingWhatsApp from "@/components/FloatingWhatsApp";
 import { LanguageProvider } from "@/i18n/LanguageContext";
 import "./globals.css";
@@ -74,6 +75,9 @@ export const metadata: Metadata = {
     index: true,
     follow: true,
   },
+  verification: {
+    google: "omfyP6LnoIGXtF-erAl-pwU4UWNXguRg_8ycPgUi6BY",
+  },
   icons: {
     icon: "/favicon.ico",
     apple: "/apple-touch-icon.png",
@@ -147,6 +151,7 @@ export default function RootLayout({
           {children}
           <FloatingWhatsApp />
         </LanguageProvider>
+        <Analytics />
       </body>
     </html>
   );
