@@ -1,0 +1,122 @@
+# Racing Fire Killer (RFK) — Referensi Teknis Lengkap / Complete Technical Reference (ID & EN)
+
+> Dokumen referensi resmi dwibahasa (Bahasa Indonesia & Bahasa Inggris) untuk Racing Fire Killer (RFK), didistribusikan oleh PT Solusi Keselamatan Berkendara.
+> Official bilingual technical reference (Indonesian & English) for Racing Fire Killer (RFK), distributed by PT Solusi Keselamatan Berkendara.
+
+- **Website**: https://racingfirekiller.com/
+- **English View**: https://racingfirekiller.com/?lang=en
+- **WhatsApp Consultation**: +62 812-9000-3278 (https://wa.me/6281290003278)
+- **Official Distributor**: PT Solusi Keselamatan Berkendara
+- **Official Barcode (GTIN-12)**: 8 50026 73854 2 (`850026738542`)
+
+---
+
+## 1. Profil & Keunggulan Utama (Bahasa Indonesia)
+
+Pemadam api mutakhir dengan gas bersih untuk mobil operasional harian serta sangat efektif untuk mobil modifikasi hingga mobil balap sekalipun. Hembusan gas Racing Fire Killer mengejar sumber panas dan memadamkan api di sela tersulit tanpa meninggalkan residu pada mesin dan tidak membuat korsleting pada komponen elektrikal.
+
+Setiap detik menentukan saat kebakaran terjadi. RFK Hartindo AF11E hadir dengan Heat Seeking Technology yang mampu menjangkau sumber panas dan memadamkan api dengan cepat hingga ke celah yang sulit dijangkau. Nonkonduktif dan tanpa meninggalkan residu, RFK menjadi pilihan perlindungan kebakaran untuk mobil harian, mobil klasik, mobil modifikasi, hingga mobil balap.
+
+### Empat Pilar Keunggulan Teknis
+1. **Nonkonduktif**: Tidak menghantarkan arus listrik. Clean agent RFK Hartindo AF11E sesuai untuk penggunaan di sekitar ECU, Power Distribution Module (PDM), wiring harness, alternator, dan panel instrumen digital.
+2. **Tanpa Residu**: Tidak meninggalkan endapan media pemadam. Berbeda dengan APAR serbuk kimia yang meninggalkan residu dan berpotensi memicu korosi/karat saat terpapar kelembapan, clean agent RFK Hartindo AF11E memudahkan pemeriksaan dan pembersihan komponen setelah penggunaan.
+3. **Pemadaman Cepat (± 3 Detik)**: Waktu pemadaman kurang lebih 3 detik. Dengan Heat Seeking Technology, clean agent RFK Hartindo AF11E menjangkau titik api dan menghambat reaksi berantai pembakaran.
+4. **Perlindungan Tiga Kelas Api (A, B, C)**: Efektif untuk kebakaran material padat (Kelas A), cairan mudah terbakar seperti bensin, solar, avgas, dan metanol (Kelas B), serta gas (Kelas C).
+
+---
+
+## 2. Lini Produk & Spesifikasi (Bahasa Indonesia)
+
+### A. RFK HARTINDO AF11E 1 kg (Manual Series — APAR Portabel 1 kg)
+- **Tagline**: Compact fire protection for automotive enthusiasts.
+- **Deskripsi**: Alat pemadam api portabel yang dirancang untuk pemilik kendaraan yang mengutamakan kepraktisan. Ukurannya yang ringkas memudahkan penempatan di dalam kendaraan tanpa memakan banyak ruang, dengan lokasi yang mudah dijangkau saat dibutuhkan.
+- **Cocok untuk Kendaraan**: Mobil harian, mobil klasik, mobil premium, mobil koleksi, kendaraan komunitas otomotif, serta motor besar dan touring.
+- **Media Pemadam**: RFK Hartindo AF11E (clean agent)
+- **Kelas Pemadaman**: `8A 34B C`
+- **Tekanan Kerja / Tekanan Uji**: `14 bar` / `27 bar`
+- **Suhu Operasional**: `-30°C hingga +60°C`
+- **Material**: Tabung baja seamless berkekuatan tinggi
+
+### B. RFK HARTINDO AF11E 2 kg (Manual Series — APAR Portabel 2 kg)
+- **Tagline**: More capacity. More confidence.
+- **Deskripsi**: Menawarkan kapasitas media pemadam yang lebih besar dibandingkan varian 1 kg, dengan tetap mempertahankan kepraktisan APAR portabel. Pilihan untuk pemilik kendaraan yang membutuhkan kapasitas tambahan tanpa harus memasang sistem pemadam terintegrasi.
+- **Cocok untuk Kendaraan**: Mobil harian, mobil klasik, mobil premium, mobil koleksi, mobil modifikasi, kendaraan berperforma tinggi, track day, serta kendaraan off-road.
+- **Media Pemadam**: RFK Hartindo AF11E (clean agent)
+- **Kelas Pemadaman**: `13A 70B C`
+- **Tekanan Kerja / Tekanan Uji**: `14 bar` / `27 bar`
+- **Suhu Operasional**: `-30°C hingga +60°C`
+- **Material**: Tabung baja seamless berkekuatan tinggi
+
+### C. RFK 4 kg FIRE SUPPRESSION KIT (Suppression Series — Sistem Pemadam Kebakaran Terintegrasi 4 kg)
+- **Tagline**: Motorsport-grade fire suppression system for racing vehicles.
+- **Deskripsi**: Sistem pemadam kebakaran terintegrasi untuk kendaraan balap. Clean agent RFK Hartindo AF11E disalurkan melalui jaringan pipa tembaga dan nosel kuningan ke area berisiko kebakaran seperti ruang mesin, kokpit, dan area sistem bahan bakar. Varian aktivasi manual menggunakan kabel penarik mekanis tanpa bergantung pada sistem kelistrikan kendaraan.
+- **Cocok untuk Kendaraan**: Touring race, rally, drifting, time attack, kompetisi off-road, track day, dan kendaraan balap lainnya.
+- **Media Pemadam**: RFK Hartindo AF11E (clean agent)
+- **Kelas Pemadaman**: `21A 113B C (Multi-Nosel)`
+- **Tekanan Kerja / Tekanan Uji Tabung**: `14 bar` / `27 bar`
+- **Suhu Operasional**: `-30°C hingga +60°C`
+- **Material**: Tabung baja seamless 4 kg, pipa tembaga, dan nosel kuningan
+
+### Lembar Data Teknis Umum
+- **Media Pemadam**: RFK Hartindo AF11E (clean agent) — Bebas CFC & halon
+- **Klasifikasi Api**: Kelas A (Padat), Kelas B (Cairan), Kelas C (Gas) — EN3 / ISO 7165
+- **Tekanan Kerja**: 14 bar pada 20°C (dengan indikator tekanan)
+- **Tekanan Pengujian**: 27 bar (uji tekanan hidrolik)
+- **Rentang Suhu Operasional**: -30°C hingga +60°C
+- **Material Tabung**: Baja seamless berkekuatan tinggi dengan lapisan hitam tahan korosi
+- **Katup & Tuas**: Kuningan dan aluminium anodized merah (pin pengaman untuk tabung portabel)
+- **Sertifikasi Standar**: CE Marking, EN3 Certified, ISO 9001, Bureau Veritas
+- **Masa Garansi**: Garansi tekanan 5 tahun & dukungan purnajual resmi
+
+### Mekanisme Kerja RFK 4 kg Fire Suppression Kit
+1. **01 — Aktivasi Manual**: Pengemudi atau marshal menarik kabel darurat yang terpasang di kokpit atau sisi luar kendaraan.
+2. **02 — Pembukaan Katup**: Tarikan kabel membuka katup tabung 4 kg secara mekanis (14 bar). Media RFK Hartindo AF11E mengalir melalui pipa distribusi tembaga tanpa memerlukan daya dari sistem kelistrikan kendaraan.
+3. **03 — Distribusi melalui Nosel**: Nosel kuningan menyalurkan RFK Hartindo AF11E ke area yang dilindungi. Clean agent menjangkau titik api dan bekerja tanpa meninggalkan residu.
+
+---
+
+## 3. Tanya Jawab Resmi / Official FAQ (ID & EN)
+
+### Q1: Apa perbedaan RFK Hartindo AF11E dengan APAR serbuk kimia? / How does RFK Hartindo AF11E differ from dry chemical powder extinguishers?
+- **ID**: APAR serbuk kimia meninggalkan residu yang dapat menempel pada komponen mesin dan konektor listrik, sehingga memerlukan pembersihan setelah penggunaan. Residu yang terpapar kelembapan juga berpotensi menyebabkan korosi, termasuk karat pada komponen besi dan baja. RFK Hartindo AF11E merupakan clean agent yang bersifat nonkonduktif dan tidak meninggalkan residu setelah digunakan.
+- **EN**: Dry chemical powder leaves residue across engine components and electrical connectors, requiring extensive cleanup after discharge. When exposed to moisture, powder residue can also promote corrosion and rust on iron and steel parts. RFK Hartindo AF11E is an electrically non-conductive clean agent that leaves zero residue behind.
+
+### Q2: Apakah RFK Hartindo AF11E dapat digunakan di sekitar sistem kelistrikan dan ECU? / Is RFK Hartindo AF11E safe around vehicle electronics and ECUs?
+- **ID**: RFK Hartindo AF11E bersifat nonkonduktif. Media pemadam ini tidak menghantarkan arus listrik, sehingga sesuai untuk penggunaan di sekitar komponen seperti ECU, Power Distribution Module (PDM), dan rangkaian kabel kendaraan.
+- **EN**: Yes. RFK Hartindo AF11E is non-conductive—it does not conduct electrical current, making it suitable for use around standalone ECUs, Power Distribution Modules (PDMs), and vehicle wiring harnesses.
+
+### Q3: Bagaimana pemasangan tabung RFK 1 kg dan 2 kg di kendaraan? / How are the RFK 1 kg and 2 kg cylinders mounted inside a vehicle?
+- **ID**: Tabung portabel 1 kg dan 2 kg dilengkapi braket untuk penempatan di dalam kabin. Pilih lokasi pemasangan yang memungkinkan tabung terpasang dengan kokoh dan mudah dijangkau saat dibutuhkan.
+- **EN**: Both the 1 kg and 2 kg portable cylinders include a mounting bracket for cabin installation. Choose a secure mounting location that keeps the extinguisher firmly held yet within quick reach during an emergency.
+
+### Q4: Bagaimana cara kerja RFK 4 kg Fire Suppression Kit? / How does the RFK 4 kg Fire Suppression Kit work?
+- **ID**: Sistem diaktifkan dengan menarik kabel darurat dari kokpit atau sisi luar kendaraan. Katup mekanis membuka dan menyalurkan media RFK Hartindo AF11E melalui pipa tembaga ke nosel di area yang dilindungi. Sistem tidak bergantung pada kelistrikan kendaraan.
+- **EN**: The system is triggered by pulling the emergency cable from either the cockpit or vehicle exterior. A mechanical valve opens and routes RFK Hartindo AF11E clean agent through copper tubing to nozzles across protected zones—completely independent of vehicle electrical power.
+
+### Q5: Bagaimana garansi dan perawatan tabung RFK? / What warranty and maintenance apply to RFK cylinders?
+- **ID**: Tabung RFK dilengkapi indikator tekanan untuk membantu pemeriksaan kondisi tekanan. Racing Fire Killer memberikan garansi tekanan selama 5 tahun serta layanan inspeksi tekanan purnajual.
+- **EN**: Every RFK cylinder features an integrated pressure gauge for quick pressure verification. Racing Fire Killer provides a 5-year pressure warranty along with after-sales pressure inspection support.
+
+---
+
+## 4. English Overview & Product Summary
+
+Advanced clean-agent fire protection engineered for daily drivers and highly effective for modified builds and full-spec race cars alike. Racing Fire Killer's clean-agent stream seeks out heat sources and extinguishes flames in the tightest spaces without leaving engine residue or short-circuiting electrical components.
+
+- **RFK Hartindo AF11E 1 kg (Manual Series)**: `8A 34B C` rating, `14 bar` working pressure (`27 bar` hydraulic test), `-30°C to +60°C`, high-strength seamless steel cylinder with cabin bracket.
+- **RFK Hartindo AF11E 2 kg (Manual Series)**: `13A 70B C` rating, `14 bar` working pressure (`27 bar` hydraulic test), `-30°C to +60°C`, high-strength seamless steel cylinder with cabin bracket.
+- **RFK 4 kg Fire Suppression Kit (Suppression Series)**: `21A 113B C (Multi-Nozzle)` rating, `14 bar` working pressure (`27 bar` hydraulic test), 4 kg seamless steel cylinder, copper distribution tubing, brass nozzles, heavy-duty mounting brackets, and mechanical emergency pull-cable activation (zero electrical dependency).
+
+---
+
+## 5. Motorsport Showcases
+
+### Showcase 1: BMW Passato (SEMA Show Las Vegas Build)
+- **URL**: https://racingfirekiller.com/showcase/bmw-passato/
+- **Summary (ID)**: Proyek modifikasi berbasis sasis BMW M Performance yang tampil di SEMA Show Las Vegas, dilengkapi RFK 4 kg Fire Suppression Kit dengan aktivasi manual mekanis, pipa distribusi tembaga, nosel kuningan di ruang mesin (turbo & manifold), tangki BBM, dan kokpit.
+- **Summary (EN)**: Custom BMW M Performance build exhibited at the SEMA Show Las Vegas, equipped with an RFK 4 kg Fire Suppression Kit featuring manual pull-cable release, copper tubing, and brass nozzles protecting the engine bay, turbo/manifold, fuel tank, and FIA roll-cage cockpit.
+
+### Showcase 2: Driftbull — Garasi Drift (Pro Competition Drift Car)
+- **URL**: https://racingfirekiller.com/showcase/driftbull-garasi-drift/
+- **Summary (ID)**: Mobil kompetisi drifting profesional milik Garasi Drift (Ziko Harnadi & Dipo Dwiki), dilengkapi RFK 4 kg Fire Suppression Kit dengan braket heavy-duty, jalur pipa tembaga, nosel kuningan di ruang mesin, turbocharger, exhaust manifold, dan tangki bahan bakar, serta kabel penarik darurat manual di kokpit dan sisi luar bodi.
+- **Summary (EN)**: Garasi Drift's pro competition drift car (Ziko Harnadi & Dipo Dwiki), protected by an RFK 4 kg Fire Suppression Kit with heavy-duty mounting brackets, copper tubing, brass nozzles covering the engine bay, turbocharger, exhaust manifold, and fuel cell, and dual cockpit/exterior emergency pull cables.

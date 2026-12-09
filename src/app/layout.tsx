@@ -1,6 +1,7 @@
 import type { Metadata, Viewport } from "next";
 import { Barlow_Condensed, Montserrat } from "next/font/google";
 import FloatingWhatsApp from "@/components/FloatingWhatsApp";
+import { LanguageProvider } from "@/i18n/LanguageContext";
 import "./globals.css";
 
 const barlowCondensed = Barlow_Condensed({
@@ -41,14 +42,14 @@ export const metadata: Metadata = {
   authors: [{ name: "Racing Fire Killer" }],
   creator: "PT Solusi Keselamatan Berkendara",
   publisher: "Racing Fire Killer",
-  metadataBase: new URL("https://www.racingfirekiller.com"),
+  metadataBase: new URL("https://racingfirekiller.com"),
   alternates: {
     canonical: "/",
   },
   openGraph: {
     type: "website",
     locale: "id_ID",
-    url: "https://www.racingfirekiller.com/",
+    url: "https://racingfirekiller.com/",
     title: "Racing Fire Killer | Pemadam Kebakaran untuk Mobil Balap & Modifikasi",
     description:
       "Alat pemadam api portabel dan RFK 4 kg Fire Suppression Kit untuk mobil balap dan modifikasi. Menggunakan clean agent RFK Hartindo AF11E yang nonkonduktif dan tidak meninggalkan residu.",
@@ -56,8 +57,8 @@ export const metadata: Metadata = {
     images: [
       {
         url: "/assets/logo/rfk-logo.jpg",
-        width: 1200,
-        height: 630,
+        width: 1350,
+        height: 800,
         alt: "Racing Fire Killer Keselamatan Kebakaran Otomotif",
       },
     ],
@@ -89,26 +90,39 @@ export default function RootLayout({
     "@graph": [
       {
         "@type": "Organization",
-        "@id": "https://www.racingfirekiller.com/#organization",
+        "@id": "https://racingfirekiller.com/#organization",
         name: "Racing Fire Killer",
-        url: "https://www.racingfirekiller.com",
-        logo: "https://www.racingfirekiller.com/assets/logo/rfk-logo-white.png",
+        alternateName: "RFK",
+        url: "https://racingfirekiller.com/",
+        logo: {
+          "@type": "ImageObject",
+          url: "https://racingfirekiller.com/assets/logo/rfk-logo-white.png",
+        },
+        image: "https://racingfirekiller.com/assets/logo/rfk-logo.jpg",
         description:
           "Alat pemadam api dan sistem pemadam kebakaran untuk kendaraan otomotif dan motorsport dengan media RFK Hartindo AF11E.",
         parentOrganization: {
           "@type": "Organization",
           name: "PT Solusi Keselamatan Berkendara",
         },
+        contactPoint: [
+          {
+            "@type": "ContactPoint",
+            telephone: "+62-812-9000-3278",
+            contactType: "customer service",
+            areaServed: "ID",
+            availableLanguage: ["Indonesian", "English"],
+          },
+        ],
       },
       {
-        "@type": "Product",
-        "@id": "https://www.racingfirekiller.com/#product-af11e",
-        name: "Racing Fire Killer Hartindo AF11E",
-        description:
-          "Alat pemadam api dengan clean agent RFK Hartindo AF11E untuk kendaraan balap, dengan sertifikasi EN3 dan CE.",
-        brand: {
-          "@type": "Brand",
-          name: "Racing Fire Killer",
+        "@type": "WebSite",
+        "@id": "https://racingfirekiller.com/#website",
+        url: "https://racingfirekiller.com/",
+        name: "Racing Fire Killer",
+        inLanguage: ["id-ID", "en-US"],
+        publisher: {
+          "@id": "https://racingfirekiller.com/#organization",
         },
       },
     ],
@@ -117,14 +131,22 @@ export default function RootLayout({
   return (
     <html lang="id" className={`${barlowCondensed.variable} ${montserrat.variable}`}>
       <head>
+        <link
+          rel="alternate"
+          type="text/plain"
+          href="/llms.txt"
+          title="Racing Fire Killer LLM Reference"
+        />
         <script
           type="application/ld+json"
           dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd) }}
         />
       </head>
       <body className="bg-rfk-black text-rfk-white min-h-screen antialiased selection:bg-rfk-red selection:text-rfk-white">
-        {children}
-        <FloatingWhatsApp />
+        <LanguageProvider>
+          {children}
+          <FloatingWhatsApp />
+        </LanguageProvider>
       </body>
     </html>
   );

@@ -3,7 +3,9 @@
 import React, { useState } from "react";
 import Image from "next/image";
 import { ArrowDownRight } from "lucide-react";
-import { METRICS } from "@/data/rfkData";
+import { getRfkData } from "@/data/rfkData";
+import { useLanguage } from "@/i18n/LanguageContext";
+import { getUiCopy } from "@/i18n/translations";
 import HeroSuppressionCanvas, {
   SuppressionPhase,
 } from "@/components/HeroSuppressionCanvas";
@@ -11,6 +13,9 @@ import AnimatedCounter from "@/components/AnimatedCounter";
 
 export default function Hero() {
   const [phase, setPhase] = useState<SuppressionPhase>("fire");
+  const { locale } = useLanguage();
+  const copy = getUiCopy(locale).hero;
+  const metrics = getRfkData(locale).metrics;
 
   return (
     <section
@@ -28,17 +33,17 @@ export default function Hero() {
           {/* Main Hero Copy */}
           <div className="lg:col-span-7 flex flex-col items-start">
             <p className="animate-rfk-hero-enter text-xs sm:text-sm font-heading font-bold tracking-wider uppercase text-rfk-silver mb-3 sm:mb-4">
-              PERLINDUNGAN KEBAKARAN OTOMOTIF &bull; RFK 2026
+              {copy.eyebrow}
             </p>
 
             <h1 className="animate-rfk-hero-enter text-3xl sm:text-6xl lg:text-7xl font-extrabold uppercase font-heading tracking-tight text-rfk-white leading-[0.95] mb-5 sm:mb-6">
-              BUKAN SEKADAR <br />
-              <span className="text-rfk-red-light">CEPAT.</span> SIAP <br />
-              SAAT DIBUTUHKAN.
+              {copy.titleLine1} <br />
+              <span className="text-rfk-red-light">{copy.titleHighlight}</span> {copy.titleAfterHighlight} <br />
+              {copy.titleLine3}
             </h1>
 
             <p className="animate-rfk-hero-enter text-base sm:text-lg lg:text-xl text-rfk-silver-light max-w-xl font-sans leading-relaxed mb-8">
-              Pemadam api mutakhir dengan gas bersih untuk mobil operasional harian serta sangat efektif untuk mobil modifikasi hingga mobil balap sekalipun. Hembusan gas Racing Fire Killer mengejar sumber panas dan memadamkan api di sela tersulit tanpa meninggalkan residu pada mesin dan tidak membuat korsleting pada komponen elektrikal.
+              {copy.description}
             </p>
 
             {/* Primary & Secondary CTAs */}
@@ -47,14 +52,14 @@ export default function Hero() {
                 href="#produk"
                 className="rfk-cta-sheen inline-flex items-center justify-center bg-rfk-red hover:bg-rfk-red-dark text-rfk-white font-heading font-bold text-sm sm:text-base tracking-wider uppercase px-7 py-4 rounded transition-[transform,background-color] duration-200 hover:-translate-y-1 shadow-lg shadow-rfk-red/25 focus-visible:ring-2 focus-visible:ring-rfk-white min-h-[48px]"
               >
-                <span>LIHAT PILIHAN PRODUK</span>
+                <span>{copy.primaryCta}</span>
               </a>
 
               <a
                 href="#sistem"
                 className="group inline-flex items-center justify-center gap-2 bg-rfk-charcoal/85 hover:bg-rfk-charcoal text-rfk-silver-light hover:text-rfk-white border border-rfk-border hover:border-rfk-red/60 font-heading font-semibold text-sm sm:text-base tracking-wider uppercase px-7 py-4 rounded transition-[transform,background-color,border-color,color] duration-200 hover:-translate-y-0.5 focus-visible:ring-2 focus-visible:ring-rfk-red min-h-[48px]"
               >
-                <span>CARA KERJA SISTEM</span>
+                <span>{copy.secondaryCta}</span>
                 <ArrowDownRight
                   className="w-4 h-4 text-rfk-red-light transition-transform duration-200 group-hover:translate-x-0.5 group-hover:translate-y-0.5"
                   aria-hidden="true"
@@ -124,7 +129,7 @@ export default function Hero() {
                 <div className="relative w-full h-full rounded-xl overflow-hidden transition-transform duration-500 ease-out group-hover:scale-105">
                   <Image
                     src="/assets/tabung/RFK FIRE SUPP KIT.webp"
-                    alt="Koleksi Tabung Racing Fire Killer Hartindo AF11E"
+                    alt={copy.imageAlt}
                     fill
                     priority
                     fetchPriority="high"
@@ -137,10 +142,10 @@ export default function Hero() {
               {/* Material / Agent Label Card */}
               <div className="absolute -bottom-3 left-2 sm:-bottom-4 sm:-left-4 z-30 max-w-[calc(100%-1rem)] bg-rfk-black/95 border border-rfk-red/60 px-3.5 py-2.5 sm:px-4 sm:py-3.5 rounded-lg shadow-xl">
                 <div className="text-xs uppercase tracking-wider text-rfk-silver-light font-heading">
-                  Media pemadam
+                  {copy.agentLabel}
                 </div>
                 <div className="text-sm sm:text-base font-bold text-rfk-white font-heading">
-                  RFK Hartindo AF11E (clean agent)
+                  {copy.agentValue}
                 </div>
               </div>
             </div>
@@ -156,7 +161,7 @@ export default function Hero() {
         />
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-6">
           <div className="grid grid-cols-2 md:grid-cols-4 gap-4 sm:gap-6 md:gap-8">
-            {METRICS.map((metric, index) => (
+            {metrics.map((metric, index) => (
               <div
                 key={metric.label}
                 className={`flex flex-col p-3 sm:p-4 rounded-lg bg-rfk-charcoal/30 sm:bg-transparent sm:border-l sm:border-rfk-border/60 ${

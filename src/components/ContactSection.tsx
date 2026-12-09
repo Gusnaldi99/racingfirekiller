@@ -3,9 +3,17 @@
 import React, { useState } from "react";
 import { MessageSquare, ShieldCheck, Send, CheckCircle2 } from "lucide-react";
 import ScrollReveal from "@/components/ScrollReveal";
-import { RFK_WHATSAPP_DISPLAY, buildWhatsAppUrl } from "@/data/rfkData";
+import {
+  RFK_WHATSAPP_DISPLAY,
+  buildLocalizedWhatsAppUrl,
+  buildWhatsAppUrl,
+} from "@/data/rfkData";
+import { useLanguage } from "@/i18n/LanguageContext";
+import { getUiCopy } from "@/i18n/translations";
 
 export default function ContactSection() {
+  const { locale } = useLanguage();
+  const copy = getUiCopy(locale).contact;
   const [formData, setFormData] = useState({
     name: "",
     contact: "",
@@ -16,16 +24,24 @@ export default function ContactSection() {
   const [submitted, setSubmitted] = useState(false);
   const [lastWaUrl, setLastWaUrl] = useState("");
 
+  const getSelectedProductLabel = (sizeCode: string) => {
+    if (sizeCode === "1kg") return copy.productOpt1kg;
+    if (sizeCode === "2kg") return copy.productOpt2kg;
+    if (sizeCode === "4kg") return copy.productOpt4kg;
+    return "";
+  };
+
   const handleSubmit = (e: React.FormEvent) => {
     e.preventDefault();
 
+    const selectedProduct = getSelectedProductLabel(formData.size);
     const textLines = [
-      "Halo Tim Racing Fire Killer, saya ingin berkonsultasi mengenai perlindungan kebakaran kendaraan:",
-      `*Nama:* ${formData.name}`,
-      `*Kontak:* ${formData.contact}`,
-      `*Kendaraan:* ${formData.vehicle || "Belum dicantumkan"}`,
-      `*Produk yang diminati:* ${formData.size || "Belum tahu (perlu rekomendasi)"}`,
-      `*Detail kebutuhan:* ${formData.notes || "Mohon informasi rekomendasi terbaik"}`,
+      copy.waIntro,
+      `*${copy.waName}:* ${formData.name}`,
+      `*${copy.waContact}:* ${formData.contact}`,
+      `*${copy.waVehicle}:* ${formData.vehicle || copy.waVehicleEmpty}`,
+      `*${copy.waProduct}:* ${selectedProduct || copy.waProductEmpty}`,
+      `*${copy.waNotes}:* ${formData.notes || copy.waNotesEmpty}`,
     ];
 
     const waUrl = buildWhatsAppUrl(textLines.join("\n"));
@@ -47,18 +63,18 @@ export default function ContactSection() {
             <div>
               <div className="inline-flex items-center gap-2 text-xs sm:text-sm font-heading font-bold text-rfk-red-light tracking-wider uppercase mb-3">
                 <MessageSquare className="w-4 h-4" aria-hidden="true" />
-                <span>06 / KONTAK</span>
+                <span>{copy.eyebrowLeft}</span>
                 <span className="text-rfk-border" aria-hidden="true">/</span>
-                <span className="text-rfk-silver">KONSULTASI TEKNIS</span>
+                <span className="text-rfk-silver">{copy.eyebrowRight}</span>
               </div>
 
               <h2 className="text-3xl sm:text-5xl font-extrabold uppercase font-heading tracking-tight text-rfk-white leading-tight mb-6">
-                BUTUH REKOMENDASI <br />
-                <span className="text-rfk-red-light">PRODUK RFK</span>?
+                {copy.titleLine1} <br />
+                <span className="text-rfk-red-light">{copy.titleHighlight}</span>{copy.titleAfter}
               </h2>
 
               <p className="text-base sm:text-lg text-rfk-silver-light font-sans leading-relaxed mb-8">
-                Belum yakin memilih tabung portabel atau RFK 4 kg Fire Suppression Kit? Sampaikan spesifikasi kendaraan Anda kepada tim RFK untuk mendapatkan rekomendasi produk, pemasangan, dan informasi pemesanan.
+                {copy.description}
               </p>
 
               {/* 5 Year Warranty Badge Box */}
@@ -68,10 +84,10 @@ export default function ContactSection() {
                 </div>
                 <div>
                   <div className="font-heading font-extrabold text-lg sm:text-2xl text-rfk-white uppercase tracking-wider mb-1">
-                    GARANSI TEKANAN 5 TAHUN
+                    {copy.warrantyTitle}
                   </div>
                   <div className="text-sm sm:text-base text-rfk-silver-light font-sans leading-relaxed">
-                    Garansi tekanan tabung selama 5 tahun, dengan media pemadam asli RFK Hartindo AF11E serta dukungan purnajual.
+                    {copy.warrantyDesc}
                   </div>
                 </div>
               </div>
@@ -79,13 +95,13 @@ export default function ContactSection() {
               {/* Contact Details */}
               <div className="space-y-3.5 text-sm sm:text-base text-rfk-silver-light font-sans">
                 <div className="flex flex-wrap items-center gap-2">
-                  <span className="text-rfk-white font-bold font-heading uppercase">Distribusi Resmi:</span>
-                  <span>PT Solusi Keselamatan Berkendara</span>
+                  <span className="text-rfk-white font-bold font-heading uppercase">{copy.distLabel}</span>
+                  <span>{copy.distValue}</span>
                 </div>
                 <div className="flex flex-wrap items-center gap-2">
-                  <span className="text-rfk-white font-bold font-heading uppercase">WhatsApp:</span>
+                  <span className="text-rfk-white font-bold font-heading uppercase">{copy.waLabel}</span>
                   <a
-                    href={buildWhatsAppUrl()}
+                    href={buildLocalizedWhatsAppUrl(locale)}
                     target="_blank"
                     rel="noopener noreferrer"
                     className="text-rfk-red-light hover:text-rfk-white font-mono font-semibold underline underline-offset-4 transition-colors"
@@ -94,11 +110,11 @@ export default function ContactSection() {
                   </a>
                 </div>
                 <div className="flex flex-wrap items-center gap-2">
-                  <span className="text-rfk-white font-bold font-heading uppercase">Respons:</span>
-                  <span>Respons melalui WhatsApp maksimal 1 x 24 jam kerja</span>
+                  <span className="text-rfk-white font-bold font-heading uppercase">{copy.responseLabel}</span>
+                  <span>{copy.responseValue}</span>
                 </div>
                 <div className="flex flex-wrap items-center gap-2">
-                  <span className="text-rfk-white font-bold font-heading uppercase">Situs Resmi:</span>
+                  <span className="text-rfk-white font-bold font-heading uppercase">{copy.siteLabel}</span>
                   <span className="text-rfk-red-light font-mono font-semibold">racingfirekiller.com</span>
                 </div>
               </div>
@@ -109,17 +125,17 @@ export default function ContactSection() {
           <ScrollReveal variant="right" delayMs={100} className="lg:col-span-7">
             <div className="p-5 sm:p-10 rounded-2xl bg-rfk-surface border border-rfk-border shadow-xl">
               <h3 className="font-heading font-extrabold text-2xl sm:text-3xl uppercase tracking-wider text-rfk-white mb-2">
-                FORMULIR KONSULTASI RFK
+                {copy.formTitle}
               </h3>
               <p className="text-sm sm:text-base text-rfk-silver-light font-sans mb-8">
-                Isi formulir berikut untuk menyampaikan kebutuhan kendaraan Anda kepada tim RFK melalui WhatsApp.
+                {copy.formSubtitle}
               </p>
 
               {submitted && (
                 <div className="mb-6 p-4 rounded-lg bg-green-500/10 border border-green-500/30 text-green-400 text-sm flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                   <div className="flex items-center gap-2.5">
                     <CheckCircle2 className="w-5 h-5 shrink-0" aria-hidden="true" />
-                    <span>Pesan konsultasi siap dikirim.</span>
+                    <span>{copy.submittedReady}</span>
                   </div>
                   {lastWaUrl && (
                     <a
@@ -128,7 +144,7 @@ export default function ContactSection() {
                       rel="noopener noreferrer"
                       className="inline-flex items-center gap-1 font-heading font-bold uppercase tracking-wider text-rfk-white hover:text-green-300 underline underline-offset-2 shrink-0"
                     >
-                      <span>Buka WhatsApp &rarr;</span>
+                      <span>{copy.openWa}</span>
                     </a>
                   )}
                 </div>
@@ -141,7 +157,7 @@ export default function ContactSection() {
                       htmlFor="form-name"
                       className="block text-sm font-heading font-bold uppercase tracking-wider text-rfk-white mb-1.5"
                     >
-                      Nama Lengkap <span className="text-rfk-red-light">*</span>
+                      {copy.nameLabel} <span className="text-rfk-red-light">*</span>
                     </label>
                     <input
                       id="form-name"
@@ -150,7 +166,7 @@ export default function ContactSection() {
                       maxLength={120}
                       value={formData.name}
                       onChange={(e) => setFormData({ ...formData, name: e.target.value })}
-                      placeholder="Nama Anda"
+                      placeholder={copy.namePlaceholder}
                       className="w-full min-h-[48px] px-4 py-3 rounded-lg bg-rfk-black/80 border border-rfk-border text-base text-rfk-white placeholder-rfk-silver/75 focus:border-rfk-red focus:outline-none focus:ring-1 focus:ring-rfk-red transition-colors"
                     />
                   </div>
@@ -160,7 +176,7 @@ export default function ContactSection() {
                       htmlFor="form-contact"
                       className="block text-sm font-heading font-bold uppercase tracking-wider text-rfk-white mb-1.5"
                     >
-                      Nomor WhatsApp / Email <span className="text-rfk-red-light">*</span>
+                      {copy.contactLabel} <span className="text-rfk-red-light">*</span>
                     </label>
                     <input
                       id="form-contact"
@@ -169,7 +185,7 @@ export default function ContactSection() {
                       maxLength={120}
                       value={formData.contact}
                       onChange={(e) => setFormData({ ...formData, contact: e.target.value })}
-                      placeholder="08xxxxxxxxxx atau email"
+                      placeholder={copy.contactPlaceholder}
                       className="w-full min-h-[48px] px-4 py-3 rounded-lg bg-rfk-black/80 border border-rfk-border text-base text-rfk-white placeholder-rfk-silver/75 focus:border-rfk-red focus:outline-none focus:ring-1 focus:ring-rfk-red transition-colors"
                     />
                   </div>
@@ -181,7 +197,7 @@ export default function ContactSection() {
                       htmlFor="form-vehicle"
                       className="block text-sm font-heading font-bold uppercase tracking-wider text-rfk-white mb-1.5"
                     >
-                      Jenis Kendaraan
+                      {copy.vehicleLabel}
                     </label>
                     <input
                       id="form-vehicle"
@@ -189,7 +205,7 @@ export default function ContactSection() {
                       maxLength={150}
                       value={formData.vehicle}
                       onChange={(e) => setFormData({ ...formData, vehicle: e.target.value })}
-                      placeholder="Contoh: Mobil Balap / Modifikasi / BMW E36"
+                      placeholder={copy.vehiclePlaceholder}
                       className="w-full min-h-[48px] px-4 py-3 rounded-lg bg-rfk-black/80 border border-rfk-border text-base text-rfk-white placeholder-rfk-silver/75 focus:border-rfk-red focus:outline-none focus:ring-1 focus:ring-rfk-red transition-colors"
                     />
                   </div>
@@ -199,7 +215,7 @@ export default function ContactSection() {
                       htmlFor="form-size"
                       className="block text-sm font-heading font-bold uppercase tracking-wider text-rfk-white mb-1.5"
                     >
-                      Produk yang diminati
+                      {copy.productLabel}
                     </label>
                     <select
                       id="form-size"
@@ -207,12 +223,10 @@ export default function ContactSection() {
                       onChange={(e) => setFormData({ ...formData, size: e.target.value })}
                       className="w-full min-h-[48px] px-4 py-3 rounded-lg bg-rfk-black/80 border border-rfk-border text-base text-rfk-white focus:border-rfk-red focus:outline-none focus:ring-1 focus:ring-rfk-red transition-colors"
                     >
-                      <option value="">Belum tahu (perlu rekomendasi)</option>
-                      <option value="Tabung portabel 1 kg">Tabung portabel 1 kg</option>
-                      <option value="Tabung portabel 2 kg">Tabung portabel 2 kg</option>
-                      <option value="RFK 4 kg Fire Suppression Kit">
-                        RFK 4 kg Fire Suppression Kit
-                      </option>
+                      <option value="">{copy.productOptDefault}</option>
+                      <option value="1kg">{copy.productOpt1kg}</option>
+                      <option value="2kg">{copy.productOpt2kg}</option>
+                      <option value="4kg">{copy.productOpt4kg}</option>
                     </select>
                   </div>
                 </div>
@@ -222,7 +236,7 @@ export default function ContactSection() {
                     htmlFor="form-notes"
                     className="block text-sm font-heading font-bold uppercase tracking-wider text-rfk-white mb-1.5"
                   >
-                    Detail kebutuhan
+                    {copy.notesLabel}
                   </label>
                   <textarea
                     id="form-notes"
@@ -230,7 +244,7 @@ export default function ContactSection() {
                     maxLength={2000}
                     value={formData.notes}
                     onChange={(e) => setFormData({ ...formData, notes: e.target.value })}
-                    placeholder="Spesifikasi kendaraan, konfigurasi ruang mesin, atau jenis kompetisi yang diikuti."
+                    placeholder={copy.notesPlaceholder}
                     className="w-full px-4 py-3 rounded-lg bg-rfk-black/80 border border-rfk-border text-base text-rfk-white placeholder-rfk-silver/75 focus:border-rfk-red focus:outline-none focus:ring-1 focus:ring-rfk-red transition-colors"
                   />
                 </div>
@@ -239,7 +253,7 @@ export default function ContactSection() {
                   type="submit"
                   className="group w-full min-h-[52px] bg-rfk-red hover:bg-rfk-red-dark text-rfk-white font-heading font-bold tracking-wider uppercase text-base py-4 rounded-lg flex items-center justify-center gap-2 transition-colors duration-200 focus-visible:ring-2 focus-visible:ring-rfk-white"
                 >
-                  <span>KONSULTASI VIA WHATSAPP</span>
+                  <span>{copy.submitCta}</span>
                   <Send className="w-5 h-5 transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true" />
                 </button>
               </form>

@@ -2,11 +2,16 @@
 
 import React, { useState } from "react";
 import { HelpCircle, ChevronDown } from "lucide-react";
-import { FAQS } from "@/data/rfkData";
+import { getRfkData } from "@/data/rfkData";
+import { useLanguage } from "@/i18n/LanguageContext";
+import { getUiCopy } from "@/i18n/translations";
 import ScrollReveal from "@/components/ScrollReveal";
 
 export default function FaqSection() {
   const [openId, setOpenId] = useState<string | null>("faq-1");
+  const { locale } = useLanguage();
+  const copy = getUiCopy(locale).faq;
+  const faqs = getRfkData(locale).faqs;
 
   const toggle = (id: string) => {
     setOpenId((current) => (current === id ? null : id));
@@ -20,21 +25,21 @@ export default function FaqSection() {
           <div className="text-center mb-16">
             <div className="inline-flex items-center gap-2 text-xs sm:text-sm font-heading font-bold text-rfk-red-light tracking-wider uppercase mb-3">
               <HelpCircle className="w-4 h-4" aria-hidden="true" />
-              <span>05 / TANYA JAWAB</span>
+              <span>{copy.eyebrow}</span>
             </div>
             <h2 className="text-3xl sm:text-5xl font-extrabold uppercase font-heading tracking-tight text-rfk-white leading-tight">
-              PERTANYAAN SEPUTAR <br />
-              <span className="text-rfk-red-light">PERLINDUNGAN KEBAKARAN</span> KENDARAAN.
+              {copy.titleLine1} <br />
+              <span className="text-rfk-red-light">{copy.titleHighlight}</span> {copy.titleAfter}
             </h2>
             <p className="text-base sm:text-lg text-rfk-silver-light max-w-xl mx-auto font-sans leading-relaxed mt-4">
-              Informasi mengenai RFK Hartindo AF11E, pilihan produk, pemasangan, dan perawatan.
+              {copy.description}
             </p>
           </div>
         </ScrollReveal>
 
         {/* Accordion List */}
         <div className="space-y-4">
-          {FAQS.map((faq, idx) => {
+          {faqs.map((faq, idx) => {
             const isOpen = openId === faq.id;
             return (
               <ScrollReveal key={faq.id} delayMs={idx * 70}>
@@ -65,9 +70,8 @@ export default function FaqSection() {
                     id={`accordion-content-${faq.id}`}
                     role="region"
                     aria-labelledby={`accordion-btn-${faq.id}`}
-                    aria-hidden={!isOpen}
                     className={`grid transition-all duration-300 ease-out ${
-                      isOpen ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0"
+                      isOpen ? "grid-rows-[1fr] opacity-100" : "grid-rows-[0fr] opacity-0 pointer-events-none"
                     }`}
                   >
                     <div className="overflow-hidden">
@@ -86,9 +90,9 @@ export default function FaqSection() {
         <ScrollReveal delayMs={150}>
           <div className="mt-12 text-center p-6 rounded-xl bg-rfk-surface/40 border border-rfk-border/50">
             <p className="text-sm sm:text-base text-rfk-silver-light font-sans">
-              Punya pertanyaan mengenai kebutuhan atau konfigurasi kendaraan Anda?{" "}
+              {copy.calloutPrompt}{" "}
               <a href="#kontak" className="text-rfk-red-light font-heading font-bold uppercase underline underline-offset-4 hover:text-rfk-white ml-1">
-                Hubungi tim RFK.
+                {copy.calloutCta}
               </a>
             </p>
           </div>

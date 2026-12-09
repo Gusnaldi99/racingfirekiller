@@ -4,10 +4,16 @@ import React from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Flag, ArrowRight, ShieldCheck, Flame, Gauge, Zap } from "lucide-react";
-import { SHOWCASES } from "@/data/showcaseData";
+import { getShowcases } from "@/data/showcaseData";
+import { useLanguage } from "@/i18n/LanguageContext";
+import { getUiCopy } from "@/i18n/translations";
 import ScrollReveal from "@/components/ScrollReveal";
 
 export default function ShowcaseSection() {
+  const { locale } = useLanguage();
+  const copy = getUiCopy(locale).showcase;
+  const showcases = getShowcases(locale);
+
   return (
     <section id="showcase" className="py-24 bg-rfk-obsidian relative border-b border-rfk-border/50">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -17,24 +23,24 @@ export default function ShowcaseSection() {
             <div>
               <div className="flex items-center gap-2 text-xs sm:text-sm font-heading font-bold text-rfk-red-light tracking-wider uppercase mb-3">
                 <Flag className="w-4 h-4 text-rfk-red-light" aria-hidden="true" />
-                <span>04 / SHOWCASE</span>
+                <span>{copy.eyebrowLeft}</span>
                 <span className="text-rfk-border" aria-hidden="true">/</span>
-                <span className="text-rfk-silver">INSTALASI RFK</span>
+                <span className="text-rfk-silver">{copy.eyebrowRight}</span>
               </div>
               <h2 className="text-3xl sm:text-5xl font-extrabold uppercase font-heading tracking-tight text-rfk-white leading-tight">
-                RACING FIRE KILLER <br />
-                <span className="text-rfk-red-light">DI DUNIA MOTORSPORT.</span>
+                {copy.titleLine1} <br />
+                <span className="text-rfk-red-light">{copy.titleHighlight}</span>
               </h2>
             </div>
             <p className="text-base sm:text-lg text-rfk-silver-light max-w-lg font-sans leading-relaxed">
-              Dari BMW Passato yang tampil di SEMA Show Las Vegas hingga Driftbull milik Garasi Drift, RFK hadir pada berbagai proyek otomotif dan motorsport. Lihat bagaimana RFK 4 kg Fire Suppression Kit diintegrasikan pada masing-masing kendaraan.
+              {copy.description}
             </p>
           </div>
         </ScrollReveal>
 
         {/* 2 Featured Showcase Cards */}
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
-          {SHOWCASES.map((item, idx) => (
+          {showcases.map((item, idx) => (
             <ScrollReveal key={item.slug} delayMs={idx * 140} variant="scale">
               <div
                 className="h-full group relative rounded-2xl overflow-hidden bg-rfk-surface/90 border border-rfk-border/80 hover:border-rfk-red/70 hover:-translate-y-1.5 transition-all duration-300 flex flex-col shadow-2xl hover:shadow-rfk-red/15"
@@ -88,19 +94,19 @@ export default function ShowcaseSection() {
                     <div className="flex flex-wrap gap-2.5 mb-6">
                       <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-rfk-charcoal/60 border border-rfk-border/60 group-hover:border-rfk-red/30 transition-colors text-xs sm:text-sm font-heading font-medium text-rfk-silver-light">
                         <ShieldCheck className="w-3.5 h-3.5 text-rfk-red-light" aria-hidden="true" />
-                        RFK Hartindo AF11E
+                        {copy.pillAgent}
                       </span>
                       <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-rfk-charcoal/60 border border-rfk-border/60 group-hover:border-rfk-red/30 transition-colors text-xs sm:text-sm font-heading font-medium text-rfk-silver-light">
                         <Gauge className="w-3.5 h-3.5 text-rfk-red-light" aria-hidden="true" />
-                        Tekanan kerja 14 bar
+                        {copy.pillPressure}
                       </span>
                       <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-rfk-charcoal/60 border border-rfk-border/60 group-hover:border-rfk-red/30 transition-colors text-xs sm:text-sm font-heading font-medium text-rfk-silver-light">
                         <Zap className="w-3.5 h-3.5 text-rfk-red-light" aria-hidden="true" />
-                        Nonkonduktif
+                        {copy.pillNonConductive}
                       </span>
                       <span className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded bg-rfk-charcoal/60 border border-rfk-border/60 group-hover:border-rfk-red/30 transition-colors text-xs sm:text-sm font-heading font-medium text-rfk-silver-light">
                         <Flame className="w-3.5 h-3.5 text-rfk-red-light" aria-hidden="true" />
-                        Waktu pemadaman ± 3 detik
+                        {copy.pillTime}
                       </span>
                     </div>
                   </div>
@@ -108,14 +114,14 @@ export default function ShowcaseSection() {
                   {/* Action Link to Detail Page */}
                   <div className="pt-4 border-t border-rfk-border/60 flex flex-col sm:flex-row sm:items-center justify-between gap-3">
                     <span className="text-sm font-mono text-rfk-silver-light">
-                      5 Foto Instalasi
+                      {copy.photoCount}
                     </span>
                     <Link
                       href={`/showcase/${item.slug}/`}
                       className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-rfk-red hover:bg-rfk-red-dark text-rfk-white font-heading font-bold text-sm uppercase tracking-wider px-5 sm:px-6 py-3 rounded transition-colors duration-200 focus-visible:ring-2 focus-visible:ring-rfk-white min-h-[44px]"
                     >
                       <span>
-                        LIHAT DETAIL INSTALASI<span className="sr-only"> {item.title}</span>
+                        {copy.ctaDetail}<span className="sr-only"> {item.title}</span>
                       </span>
                       <ArrowRight className="w-4 h-4 transition-transform duration-200 group-hover:translate-x-1" aria-hidden="true" />
                     </Link>

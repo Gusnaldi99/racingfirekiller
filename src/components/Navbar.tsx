@@ -4,11 +4,15 @@ import React, { useState, useEffect } from "react";
 import Image from "next/image";
 import Link from "next/link";
 import { Menu, X } from "lucide-react";
+import { useLanguage } from "@/i18n/LanguageContext";
+import { getUiCopy } from "@/i18n/translations";
 
 export default function Navbar() {
   const [isOpen, setIsOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
   const [scrollProgress, setScrollProgress] = useState(0);
+  const { locale, setLocale } = useLanguage();
+  const copy = getUiCopy(locale).nav;
 
   useEffect(() => {
     let rafId = 0;
@@ -75,14 +79,40 @@ export default function Navbar() {
     };
   }, [isOpen]);
 
-  const navLinks = [
-    { label: "Keunggulan", href: "/#keunggulan" },
-    { label: "Produk", href: "/#produk" },
-    { label: "Sistem", href: "/#sistem" },
-    { label: "Showcase", href: "/#showcase" },
-    { label: "FAQ", href: "/#faq" },
-    { label: "Kontak", href: "/#kontak" },
-  ];
+  const navLinks = copy.links;
+
+  const renderLangToggle = (className = "") => (
+    <div
+      role="group"
+      aria-label={copy.langGroupAria}
+      className={`inline-flex items-center rounded-md bg-rfk-charcoal/85 border border-rfk-border p-0.5 font-heading font-bold text-xs tracking-wider ${className}`}
+    >
+      <button
+        type="button"
+        onClick={() => setLocale("id")}
+        aria-pressed={locale === "id"}
+        className={`min-w-[32px] min-h-[30px] px-2 py-1 rounded transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-rfk-red ${
+          locale === "id"
+            ? "bg-rfk-red text-rfk-white shadow-sm"
+            : "text-rfk-silver hover:text-rfk-white"
+        }`}
+      >
+        ID
+      </button>
+      <button
+        type="button"
+        onClick={() => setLocale("en")}
+        aria-pressed={locale === "en"}
+        className={`min-w-[32px] min-h-[30px] px-2 py-1 rounded transition-colors focus:outline-none focus-visible:ring-2 focus-visible:ring-rfk-red ${
+          locale === "en"
+            ? "bg-rfk-red text-rfk-white shadow-sm"
+            : "text-rfk-silver hover:text-rfk-white"
+        }`}
+      >
+        EN
+      </button>
+    </div>
+  );
 
   return (
     <>
@@ -96,14 +126,14 @@ export default function Navbar() {
         }`}
       >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-        <div className="flex items-center justify-between">
+        <div className="flex items-center justify-between gap-2">
           {/* Brand Logo */}
           <Link
             href="/"
-            className="flex items-center gap-3 group focus-visible:ring-2 focus-visible:ring-rfk-red rounded p-1"
-            aria-label="Racing Fire Killer beranda"
+            className="flex items-center gap-3 group focus-visible:ring-2 focus-visible:ring-rfk-red rounded p-1 shrink-0"
+            aria-label={copy.brandAria}
           >
-            <div className="relative w-36 h-9 sm:w-44 sm:h-10 transition-transform duration-200 group-hover:scale-105">
+            <div className="relative w-32 h-8 min-[380px]:w-36 min-[380px]:h-9 sm:w-44 sm:h-10 transition-transform duration-200 group-hover:scale-105">
               <Image
                 src="/assets/logo/RFK [Red White No Tagline].png"
                 alt="RFK Racing Fire Killer"
@@ -117,12 +147,12 @@ export default function Navbar() {
 
           {/* Desktop Navigation Links */}
           <nav
-            className="hidden md:flex items-center gap-7 text-sm font-semibold tracking-wider uppercase font-heading"
-            aria-label="Navigasi Desktop"
+            className="hidden md:flex items-center gap-5 lg:gap-7 text-sm font-semibold tracking-wider uppercase font-heading"
+            aria-label={copy.desktopNavAria}
           >
             {navLinks.map((link) => (
               <Link
-                key={link.label}
+                key={link.href}
                 href={link.href}
                 className="relative text-rfk-silver hover:text-rfk-white transition-colors duration-200 py-1.5 after:content-[''] after:absolute after:bottom-0 after:left-0 after:w-full after:h-[2px] after:bg-rfk-red-light after:scale-x-0 hover:after:scale-x-100 after:origin-left after:transition-transform after:duration-200 focus-visible:ring-2 focus-visible:ring-rfk-red rounded"
               >
@@ -131,23 +161,25 @@ export default function Navbar() {
             ))}
           </nav>
 
-          {/* Desktop CTA Button */}
-          <div className="hidden md:flex items-center gap-4">
+          {/* Desktop Language Switcher + CTA Button */}
+          <div className="hidden md:flex items-center gap-3">
+            {renderLangToggle()}
             <Link
               href="/#kontak"
               className="inline-flex items-center justify-center bg-rfk-red hover:bg-rfk-red-dark text-rfk-white font-heading tracking-wider uppercase font-bold text-sm px-5 py-2.5 rounded transition-colors duration-200 focus-visible:ring-2 focus-visible:ring-rfk-white"
             >
-              <span>KONSULTASI</span>
+              <span>{copy.ctaDesktop}</span>
             </Link>
           </div>
 
-          {/* Mobile Menu Button (min 44px tap target) */}
-          <div className="md:hidden flex items-center">
+          {/* Mobile Language Switcher + Menu Button (min 44px tap target) */}
+          <div className="md:hidden flex items-center gap-1.5">
+            {renderLangToggle()}
             <button
               type="button"
               onClick={() => setIsOpen(!isOpen)}
               className="min-w-[44px] min-h-[44px] flex items-center justify-center text-rfk-silver hover:text-rfk-white focus:outline-none focus-visible:ring-2 focus-visible:ring-rfk-red rounded"
-              aria-label={isOpen ? "Tutup menu navigasi" : "Buka menu navigasi"}
+              aria-label={isOpen ? copy.closeMenuAria : copy.openMenuAria}
               aria-expanded={isOpen}
               aria-controls="mobile-navigation"
             >
@@ -174,13 +206,13 @@ export default function Navbar() {
           id="mobile-navigation"
           role="dialog"
           aria-modal="true"
-          aria-label="Menu navigasi"
+          aria-label={copy.mobileDialogAria}
           className="md:hidden absolute inset-x-0 top-full bg-rfk-black/95 backdrop-blur-xl border-b border-rfk-border px-4 sm:px-6 py-4 sm:py-6 shadow-2xl max-h-[calc(100dvh-4.5rem)] overflow-y-auto z-50"
         >
           <div className="flex flex-col gap-1.5 font-heading tracking-wider uppercase font-semibold text-base">
             {navLinks.map((link) => (
               <Link
-                key={link.label}
+                key={link.href}
                 href={link.href}
                 onClick={() => setIsOpen(false)}
                 className="min-h-[44px] flex items-center px-3 rounded text-rfk-silver-light hover:text-rfk-white hover:bg-rfk-charcoal/40 transition-colors border-b border-rfk-charcoal/30 text-base"
@@ -193,7 +225,7 @@ export default function Navbar() {
               onClick={() => setIsOpen(false)}
               className="mt-3 min-h-[46px] inline-flex items-center justify-center bg-rfk-red hover:bg-rfk-red-dark text-rfk-white font-bold py-3 px-4 rounded text-center tracking-wider text-sm sm:text-base"
             >
-              <span>KONSULTASI DENGAN TIM RFK</span>
+              <span>{copy.ctaMobile}</span>
             </Link>
           </div>
         </div>

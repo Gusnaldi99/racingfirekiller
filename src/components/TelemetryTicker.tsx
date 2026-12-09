@@ -1,24 +1,20 @@
-import React from "react";
+"use client";
 
-const TICKER_ITEMS = [
-  "RFK HARTINDO AF11E CLEAN AGENT",
-  "PADAM ± 3 DETIK",
-  "TEKANAN KERJA 14 bar",
-  "UJI HIDROLIK 27 bar",
-  "NONKONDUKTIF",
-  "TANPA RESIDU",
-  "EN3 / ISO 7165 / BUREAU VERITAS",
-  "GARANSI TEKANAN 5 TAHUN",
-];
+import React from "react";
+import { useLanguage } from "@/i18n/LanguageContext";
+import { getUiCopy } from "@/i18n/translations";
 
 /**
  * Continuous motorsport telemetry marquee displaying verified RFK standards.
  */
 export default function TelemetryTicker() {
+  const { locale } = useLanguage();
+  const copy = getUiCopy(locale).ticker;
+
   return (
     <div
       className="group relative w-full bg-rfk-obsidian border-b border-rfk-border/60 overflow-hidden py-3 select-none"
-      aria-label="Standar performa Racing Fire Killer"
+      aria-label={copy.ariaLabel}
     >
       <div className="pointer-events-none absolute inset-y-0 left-0 w-16 bg-gradient-to-r from-rfk-obsidian to-transparent z-10" />
       <div className="pointer-events-none absolute inset-y-0 right-0 w-16 bg-gradient-to-l from-rfk-obsidian to-transparent z-10" />
@@ -30,7 +26,7 @@ export default function TelemetryTicker() {
             aria-hidden={dupIndex === 1}
             className="flex items-center shrink-0"
           >
-            {TICKER_ITEMS.map((item) => (
+            {copy.items.map((item) => (
               <div
                 key={`${dupIndex}-${item}`}
                 className="flex items-center gap-4 px-5 text-xs sm:text-sm font-heading font-semibold tracking-wider text-rfk-silver-light/90 whitespace-nowrap"

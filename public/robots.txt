@@ -1,4 +1,38 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://www.racingfirekiller.com/sitemap.xml
+# Search Engine Crawlers
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+# AI Search, Answer Engine & Generative Engine Crawlers (GEO / AIO / AEO)
+User-agent: GPTBot
+Allow: /
+
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: ClaudeBot
+Allow: /
+
+User-agent: anthropic-ai
+Allow: /
+
+User-agent: Google-Extended
+Allow: /
+
+User-agent: Applebot-Extended
+Allow: /
+
+Sitemap: https://racingfirekiller.com/sitemap.xml
+# LLMs Reference: https://racingfirekiller.com/llms.txt
+# LLMs Full Technical Reference: https://racingfirekiller.com/llms-full.txt

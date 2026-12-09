@@ -333,7 +333,297 @@ export const SHOWCASES: ShowcaseItem[] = [
   },
 ];
 
-export function getShowcaseBySlug(slug: string): ShowcaseItem | undefined {
-  return SHOWCASES.find((item) => item.slug === slug);
+export const SHOWCASES_EN: ShowcaseItem[] = [
+  {
+    slug: "bmw-passato",
+    title: "BMW Passato",
+    subtitle: "SEMA Show Motorsport Custom Build",
+    heroHeadline: "INTERNATIONAL-GRADE FIRE PROTECTION FOR A SEMA SHOW FEATURE BUILD.",
+    badge: "SEMA SHOW BUILD",
+    tagline: "Clean-Agent Protection for High-Caliber Race and Custom Builds",
+    coverImage: "/assets/passato/bmw-sema-1.jpg",
+    overview:
+      "BMW Passato is a custom motorsport project exhibited at the SEMA Show in Las Vegas. The vehicle is equipped with an RFK 4 kg Fire Suppression Kit featuring manual mechanical activation, RFK Hartindo AF11E clean agent, copper distribution tubing, and heavy-duty mounting brackets.",
+    cardSummary:
+      "Exhibited at the SEMA Show Las Vegas, BMW Passato runs an RFK 4 kg Fire Suppression Kit with manual cable activation and multi-nozzle clean-agent distribution.",
+    categoryTag: "MOTORSPORT BUILD",
+    carSpecs: [
+      { label: "Vehicle Platform", value: "BMW M Performance Chassis" },
+      { label: "International Stage", value: "SEMA Show Las Vegas" },
+      { label: "Application", value: "Track Performance & International Show" },
+      { label: "Cockpit Structure", value: "FIA-Spec Full Roll Cage" },
+      { label: "Fuel System", value: "High-Pressure Motorsport Fuel System" },
+      { label: "Engine Management", value: "Standalone Motorsport ECU & Mil-Spec Wiring" },
+    ],
+    rfkSystemSpecs: [
+      { label: "Suppression System", value: "RFK 4 kg Fire Suppression Kit (manual activation)" },
+      { label: "Extinguishing Agent", value: "RFK Hartindo AF11E (clean agent)" },
+      { label: "Cylinder Capacity", value: "4 kg" },
+      { label: "System Activation", value: "Mechanical emergency pull cable (zero electrical dependency)" },
+      { label: "Working Pressure", value: "14 bar (27 bar Hydraulic Test)" },
+      { label: "Distribution & Mount", value: "Copper tubing, brass nozzles, and heavy-duty bracket" },
+      { label: "Protected Zones", value: "Engine Bay (Turbo & Manifold), Fuel Tank & Cockpit" },
+      { label: "Knockdown Time", value: "Approx. 3 Seconds Effective Discharge" },
+      { label: "Residue Profile", value: "Zero residue; non-conductive" },
+    ],
+    features: [
+      {
+        number: "01",
+        title: "ZERO-RESIDUE CLEAN AGENT",
+        description:
+          "RFK Hartindo AF11E clean agent leaves no residue on custom engine hardware, including titanium, billet aluminum, and precision sensors.",
+      },
+      {
+        number: "02",
+        title: "MECHANICAL MANUAL ACTIVATION",
+        description:
+          "Triggered via emergency pull cables in the cockpit or exterior without relying on battery voltage or vehicle wiring.",
+      },
+      {
+        number: "03",
+        title: "NON-CONDUCTIVE",
+        description:
+          "RFK Hartindo AF11E does not conduct electricity, making it safe around PDMs, digital dashes, and custom wiring harnesses.",
+      },
+      {
+        number: "04",
+        title: "NOZZLE DISTRIBUTION",
+        description:
+          "Brass nozzles linked by copper distribution tubing discharge clean agent directly across designated high-risk zones.",
+      },
+    ],
+    whyRfk: {
+      heading: "Fire Protection on BMW Passato",
+      paragraphs: [
+        "A showcase build like BMW Passato demands attention to every engineering detail—from bespoke engine work and electronics to full aerodynamics. Fire protection plays a vital role in safeguarding both the car and its custom components.",
+        "Conventional dry chemical powder can coat engine bays and electrical connectors in stubborn deposits. On high-value custom builds, powder residue adds extensive teardown, cleaning, and inspection work after discharge.",
+        "The RFK 4 kg Fire Suppression Kit uses RFK Hartindo AF11E clean agent to interrupt the combustion chain reaction without leaving residue behind, while its non-conductive nature protects onboard electronics.",
+      ],
+      callout:
+        "Dedicated fire protection is an essential part of preparing any high-performance vehicle—both on the international show floor and on track.",
+    },
+    installationHighlights: {
+      title: "RFK 4 kg Installation Highlights on BMW Passato",
+      points: [
+        {
+          location: "4 kg Cylinder & Cockpit Pull Cable",
+          description:
+            "The RFK 4 kg Fire Suppression Kit cylinder mounts directly to the cabin chassis with an emergency pull cable positioned within the driver's reach.",
+        },
+        {
+          location: "Heavy-Duty Motorsport Bracket",
+          description:
+            "Heavy-duty mounting brackets keep the cylinder locked firmly in place under cornering and braking loads.",
+        },
+        {
+          location: "Copper Tubing & Nozzle Points",
+          description:
+            "Copper tubing links the main cylinder to nozzles aimed at the turbocharger, exhaust manifold, fuel tank, and cockpit.",
+        },
+        {
+          location: "Pressure Gauge Visibility",
+          description:
+            "The integrated pressure gauge is oriented for quick pre-run checks by the driver and crew.",
+        },
+      ],
+    },
+    gallery: [
+      {
+        src: "/assets/passato/bmw-sema-1.jpg",
+        title: "BMW Passato Exterior",
+        caption:
+          "BMW Passato featuring widebody aerodynamics and an integrated RFK 4 kg Fire Suppression Kit.",
+        tag: "01 / EXTERIOR & AERO",
+      },
+      {
+        src: "/assets/passato/bmw-sema-2.jpg",
+        title: "4 kg Cylinder & Activation Cable",
+        caption:
+          "Cockpit placement of the RFK 4 kg Fire Suppression Kit cylinder and manual pull-cable release.",
+        tag: "02 / COCKPIT INTEGRATION",
+      },
+      {
+        src: "/assets/passato/bmw-sema-3.jpg",
+        title: "Bracket & Mechanical Valve Detail",
+        caption:
+          "Cylinder mounting bracket and mechanical release valve with integrated pressure gauge.",
+        tag: "03 / 4 kg CYLINDER MOUNT",
+      },
+      {
+        src: "/assets/passato/bmw-sema-4.jpg",
+        title: "Engine Bay & Turbo Protection",
+        caption:
+          "Fire suppression routing protecting the engine bay and turbocharger assembly.",
+        tag: "04 / ENGINE BAY PROTECTION",
+      },
+      {
+        src: "/assets/passato/bmw-sema-5.jpg",
+        title: "Full Vehicle Configuration",
+        caption:
+          "Complete RFK fire suppression integration aboard the BMW Passato project.",
+        tag: "05 / TRACK READY",
+      },
+    ],
+    testimonialOrQuote: {
+      quote:
+        "At the highest level of motorsport customization, aesthetics and safety must stand on equal ground. RFK delivers the cleanest suppression protection without harming a high-value engine bay.",
+      author: "Passato Motorsport Engineering",
+      role: "International Automotive Builder",
+    },
+    whatsappMessage:
+      "Hello Racing Fire Killer Team, I am interested in the RFK 4 kg Fire Suppression Kit installed on BMW Passato and would like to consult on fitting it to my vehicle.",
+  },
+  {
+    slug: "driftbull-garasi-drift",
+    title: "Driftbull - Garasi Drift",
+    subtitle: "Pro Competition Drift Car",
+    heroHeadline: "ACTIVE FIRE SUPPRESSION IN THE MOST EXTREME PRO DRIFT ARENAS.",
+    badge: "GARASI DRIFT / PRO DRIFT CAR",
+    tagline: "Trusted by Garasi Drift to Tackle Extreme Competition Drift Temperatures",
+    coverImage: "/assets/driftbull/driftbull-1.jpg",
+    overview:
+      "Driftbull is Garasi Drift's professional competition drift car (Ziko Harnadi & Dipo Dwiki). Sustained high-RPM operation and restricted airflow during sideways runs demand serious fire safety—equipped with an RFK 4 kg Fire Suppression Kit with manual activation.",
+    cardSummary:
+      "Garasi Drift's Driftbull relies on an RFK 4 kg Fire Suppression Kit with manual mechanical activation for pro-level competition drift fire protection.",
+    categoryTag: "COMPETITION DRIFT CAR",
+    carSpecs: [
+      { label: "Vehicle Name", value: "Driftbull by Garasi Drift" },
+      { label: "Race Team", value: "Garasi Drift Motorsport Team" },
+      { label: "Motorsport Discipline", value: "Professional Drifting / Tandem Battle" },
+      { label: "Engine Setup", value: "High-Boost Turbocharged Competition Engine" },
+      { label: "Steering & Angle", value: "Pro Drift Angle Kit & Hydraulic Handbrake" },
+      { label: "Cabin & Safety", value: "FIA-Spec Full Roll Cage & Firewall Bulkhead" },
+    ],
+    rfkSystemSpecs: [
+      { label: "Suppression System", value: "RFK 4 kg Fire Suppression Kit (manual activation)" },
+      { label: "Extinguishing Agent", value: "RFK Hartindo AF11E (clean agent)" },
+      { label: "Cylinder Capacity", value: "4 kg" },
+      { label: "System Activation", value: "Mechanical emergency pull cable (zero electrical dependency)" },
+      { label: "Working Pressure", value: "14 bar" },
+      { label: "Distribution & Mount", value: "Copper tubing, brass nozzles, and heavy-duty bracket" },
+      { label: "Zone Coverage", value: "Engine Bay, Turbocharger Line, Fuel Cell & Cockpit" },
+      { label: "Response Time", value: "Approx. 3 seconds knockdown time" },
+      { label: "Electrical Impact", value: "Non-conductive; safe around standalone ECUs and PDMs" },
+    ],
+    features: [
+      {
+        number: "01",
+        title: "HEAVY-DUTY BRACKET",
+        description:
+          "Keeps the 4 kg cylinder and distribution plumbing secure under rapid transitions and chassis vibration on track.",
+      },
+      {
+        number: "02",
+        title: "ENGINE BAY SUPPRESSION",
+        description:
+          "RFK Hartindo AF11E discharges through nozzles aimed at the turbocharger, exhaust manifold, and fuel cell for rapid knockdown.",
+      },
+      {
+        number: "03",
+        title: "ZERO RESIDUE",
+        description:
+          "Leaves no powder crust behind, enabling the pit crew to inspect components immediately after discharge.",
+      },
+      {
+        number: "04",
+        title: "MANUAL COCKPIT ACTIVATION",
+        description:
+          "Emergency pull cables sit within immediate reach of the driver and operate mechanically without vehicle electrical power.",
+      },
+    ],
+    whyRfk: {
+      heading: "Fire Protection on Driftbull",
+      paragraphs: [
+        "In competitive drifting, engines and drivetrains run under relentless load—combining sustained high RPM with rapid chassis transitions.",
+        "Extreme heat around the exhaust manifold and turbocharger alongside pressurized fuel lines makes fire suppression a critical safety priority.",
+        "Dry chemical powder leaves residue across engine hardware and ECU connectors, forcing lengthy teardown and cleanup before a car can return to competition.",
+        "Driftbull's RFK 4 kg Fire Suppression Kit deploys RFK Hartindo AF11E—a non-conductive clean agent that suppresses flames rapidly with zero residue.",
+      ],
+      callout:
+        "Reliable fire protection is an integral part of preparing any vehicle for professional drift competition.",
+    },
+    installationHighlights: {
+      title: "RFK 4 kg Protection Layout on Driftbull",
+      points: [
+        {
+          location: "4 kg Cylinder in Cabin / Roll Cage",
+          description:
+            "The RFK 4 kg Fire Suppression Kit cylinder mounts inside Driftbull's cabin, complete with its mechanical valve and pressure gauge.",
+        },
+        {
+          location: "Heavy-Duty Mounting Bracket",
+          description:
+            "Heavy-duty brackets secure the cylinder against high-G transitions and track vibration.",
+        },
+        {
+          location: "Copper Tubing & Nozzle Network",
+          description:
+            "Brass nozzles deliver clean agent across the engine bay, turbocharger, exhaust manifold, and fuel tank compartment.",
+        },
+        {
+          location: "Manual Emergency Pull-Cable",
+          description:
+            "Emergency pull cables are positioned inside the cockpit and on the exterior for instant access by driver or track marshal.",
+        },
+      ],
+    },
+    gallery: [
+      {
+        src: "/assets/driftbull/driftbull-1.jpg",
+        title: "RFK 4 kg Fire Suppression Kit Installation",
+        caption:
+          "Placement of the manual-activation RFK 4 kg Fire Suppression Kit cylinder inside Driftbull.",
+        tag: "01 / 4 kg KIT CYLINDER",
+      },
+      {
+        src: "/assets/driftbull/driftbull-2.jpg",
+        title: "Heavy-Duty Bracket Detail",
+        caption:
+          "Heavy-duty mounting bracket securing the 4 kg cylinder inside the drift chassis.",
+        tag: "02 / HEAVY-DUTY BRACKET",
+      },
+      {
+        src: "/assets/driftbull/driftbull-3.jpg",
+        title: "Cockpit & Manual Release Cable",
+        caption:
+          "RFK system placement and emergency pull-cable routing inside Driftbull's cockpit.",
+        tag: "03 / RACE COCKPIT",
+      },
+      {
+        src: "/assets/driftbull/driftbull-4.jpg",
+        title: "Garasi Drift Driftbull Stance",
+        caption:
+          "Garasi Drift's pro competition drift machine.",
+        tag: "04 / FULL VIEW",
+      },
+      {
+        src: "/assets/driftbull/driftbull-5.jpg",
+        title: "Driftbull on Track",
+        caption:
+          "The RFK 4 kg Fire Suppression Kit integrated into Driftbull's competition safety package.",
+        tag: "05 / COMPETITION READY",
+      },
+    ],
+    testimonialOrQuote: {
+      quote:
+        "In pro drifting, engine and turbo temperatures operate at extreme boiling points. Racing Fire Killer gives us total peace of mind to push hard through every clipping point without hesitation.",
+      author: "Garasi Drift Motorsport",
+      role: "Pro Drift Team & Automotive Creators",
+    },
+    whatsappMessage:
+      "Hello Racing Fire Killer Team, I saw the RFK 4 kg Fire Suppression Kit installed on Garasi Drift's Driftbull and would like details on installing it in my car.",
+  },
+];
+
+export function getShowcases(locale: "id" | "en" = "id"): ShowcaseItem[] {
+  return locale === "en" ? SHOWCASES_EN : SHOWCASES;
+}
+
+export function getShowcaseBySlug(
+  slug: string,
+  locale: "id" | "en" = "id"
+): ShowcaseItem | undefined {
+  const list = locale === "en" ? SHOWCASES_EN : SHOWCASES;
+  return list.find((item) => item.slug === slug);
 }
 

@@ -1,22 +1,19 @@
-import React from "react";
-import dynamic from "next/dynamic";
-import { Zap, ShieldCheck, Timer, Flame } from "lucide-react";
-import { FEATURE_PILLARS } from "@/data/rfkData";
-import ScrollReveal from "@/components/ScrollReveal";
+"use client";
 
-const WhyComparisonGraphic = dynamic(
-  () => import("@/components/WhyComparisonGraphic"),
-  {
-    ssr: false,
-    loading: () => (
-      <div className="mb-14 p-6 sm:p-8 rounded-xl bg-rfk-surface border border-rfk-border/80 min-h-[340px]" />
-    ),
-  }
-);
+import React from "react";
+import { Zap, ShieldCheck, Timer, Flame } from "lucide-react";
+import { getRfkData } from "@/data/rfkData";
+import { useLanguage } from "@/i18n/LanguageContext";
+import { getUiCopy } from "@/i18n/translations";
+import ScrollReveal from "@/components/ScrollReveal";
+import WhyComparisonGraphic from "@/components/WhyComparisonGraphic";
 
 export default function WhySection() {
-  const flagshipPillars = FEATURE_PILLARS.slice(0, 2);
-  const supportingPillars = FEATURE_PILLARS.slice(2, 4);
+  const { locale } = useLanguage();
+  const copy = getUiCopy(locale).why;
+  const pillars = getRfkData(locale).featurePillars;
+  const flagshipPillars = pillars.slice(0, 2);
+  const supportingPillars = pillars.slice(2, 4);
 
   const getIcon = (name: string) => {
     switch (name) {
@@ -41,15 +38,15 @@ export default function WhySection() {
           <div className="flex flex-col md:flex-row md:items-end justify-between mb-16 gap-6">
             <div>
               <div className="text-xs sm:text-sm font-heading font-bold text-rfk-red-light tracking-wider uppercase mb-3">
-                01 / KEUNGGULAN
+                {copy.eyebrow}
               </div>
               <h2 className="text-3xl sm:text-5xl font-extrabold uppercase font-heading tracking-tight text-rfk-white leading-tight">
-                SAAT API MUNCUL, <br />
-                <span className="text-rfk-red-light">SETIAP DETIK</span> BERARTI.
+                {copy.titleLine1} <br />
+                <span className="text-rfk-red-light">{copy.titleHighlight}</span> {copy.titleAfter}
               </h2>
             </div>
             <p className="text-base sm:text-lg text-rfk-silver-light max-w-lg font-sans leading-relaxed">
-              Setiap detik menentukan saat kebakaran terjadi. RFK Hartindo AF11E hadir dengan Heat Seeking Technology yang mampu menjangkau sumber panas dan memadamkan api dengan cepat hingga ke celah yang sulit dijangkau. Nonkonduktif dan tanpa meninggalkan residu, RFK menjadi pilihan perlindungan kebakaran untuk mobil harian, mobil klasik, mobil modifikasi, hingga mobil balap.
+              {copy.description}
             </p>
           </div>
         </ScrollReveal>
@@ -94,9 +91,7 @@ export default function WhySection() {
                 {/* Purposeful micro-diagram illustrating why AF11E protects racing hardware */}
                 <div className="mt-6 pt-4 border-t border-rfk-border/40 flex flex-wrap items-center justify-between gap-3 sm:gap-4">
                   <span className="text-xs sm:text-sm font-heading uppercase tracking-wider text-rfk-silver font-semibold">
-                    {index === 0
-                      ? "Nonkonduktif • ECU & wiring harness"
-                      : "Tanpa residu media pemadam"}
+                    {index === 0 ? copy.microCaption0 : copy.microCaption1}
                   </span>
                   <svg
                     viewBox="0 0 88 22"

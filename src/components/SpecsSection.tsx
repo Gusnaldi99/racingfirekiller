@@ -1,14 +1,15 @@
+"use client";
+
 import React from "react";
 import { Award, CheckCircle, FileText } from "lucide-react";
-import { TECH_SPECS } from "@/data/rfkData";
+import { getRfkData } from "@/data/rfkData";
+import { useLanguage } from "@/i18n/LanguageContext";
+import { getUiCopy } from "@/i18n/translations";
 
 export default function SpecsSection() {
-  const certifications = [
-    { title: "CE Marking", desc: "Penandaan kesesuaian terhadap persyaratan Uni Eropa" },
-    { title: "EN3", desc: "Standar untuk alat pemadam api portabel" },
-    { title: "ISO 9001", desc: "Sistem manajemen mutu" },
-    { title: "Bureau Veritas", desc: "Verifikasi independen integritas material tabung" },
-  ];
+  const { locale } = useLanguage();
+  const copy = getUiCopy(locale).specs;
+  const techSpecs = getRfkData(locale).techSpecs;
 
   return (
     <section id="spesifikasi" className="py-24 bg-rfk-black relative border-b border-rfk-border/50">
@@ -18,23 +19,23 @@ export default function SpecsSection() {
           <div>
             <div className="flex items-center gap-2 text-xs sm:text-sm font-heading font-bold text-rfk-red-light tracking-wider uppercase mb-3">
               <FileText className="w-4 h-4 text-rfk-red-light" aria-hidden="true" />
-              <span>SPESIFIKASI</span>
+              <span>{copy.eyebrowLeft}</span>
               <span className="text-rfk-border" aria-hidden="true">/</span>
-              <span className="text-rfk-silver">LEMBAR DATA TEKNIS</span>
+              <span className="text-rfk-silver">{copy.eyebrowRight}</span>
             </div>
             <h2 className="text-3xl sm:text-5xl font-extrabold uppercase font-heading tracking-tight text-rfk-white leading-tight">
-              DATA TEKNIS &amp; <br />
-              <span className="text-rfk-red-light">SERTIFIKASI</span> RESMI.
+              {copy.titleLine1} <br />
+              <span className="text-rfk-red-light">{copy.titleHighlight}</span> {copy.titleAfter}
             </h2>
           </div>
           <p className="text-base sm:text-lg text-rfk-silver-light max-w-lg font-sans leading-relaxed">
-            Informasi spesifikasi teknis dan sertifikasi produk Racing Fire Killer.
+            {copy.description}
           </p>
         </div>
 
         {/* Certification Badges Row */}
         <div className="grid grid-cols-1 min-[360px]:grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4 mb-12">
-          {certifications.map((cert) => (
+          {copy.certifications.map((cert) => (
             <div
               key={cert.title}
               className="p-4 sm:p-5 rounded-xl bg-rfk-surface/70 border border-rfk-border/70 flex flex-col items-start"
@@ -57,20 +58,20 @@ export default function SpecsSection() {
           <div className="p-5 sm:p-8 border-b border-rfk-border/70 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div>
               <h3 className="font-heading font-bold uppercase text-xl sm:text-2xl text-rfk-white tracking-wider">
-                Spesifikasi Teknis Produk RFK Hartindo AF11E
+                {copy.tableTitle}
               </h3>
               <p className="text-sm text-rfk-silver-light font-sans mt-0.5">
-                Kesesuaian parameter produk Racing Fire Killer Hartindo AF11E 2026
+                {copy.tableSubtitle}
               </p>
             </div>
             <div className="inline-flex flex-wrap items-center gap-2 px-3.5 py-2 rounded bg-rfk-black/80 border border-rfk-border text-xs sm:text-sm font-mono text-rfk-silver-light">
-              <span>Kode Batang Resmi:</span>
+              <span>{copy.barcodeLabel}</span>
               <span className="text-rfk-white font-bold">8 50026 73854 2</span>
             </div>
           </div>
 
           <div className="divide-y divide-rfk-border/50">
-            {TECH_SPECS.map((row, index) => (
+            {techSpecs.map((row, index) => (
               <div
                 key={row.parameter}
                 className={`grid grid-cols-1 md:grid-cols-12 gap-2 sm:gap-4 p-4 sm:p-5 text-sm sm:text-base transition-colors hover:bg-rfk-charcoal/40 ${
@@ -93,10 +94,10 @@ export default function SpecsSection() {
 
           <div className="p-4 sm:p-6 bg-rfk-black/80 border-t border-rfk-border/60 text-sm sm:text-base text-rfk-silver-light font-sans flex flex-col sm:flex-row items-center justify-between gap-4">
             <div>
-              Penggunaan tabung portabel: 1. Tarik pin pengaman &bull; 2. Arahkan ke sumber api &bull; 3. Tekan tuas &bull; 4. Sapukan semprotan secara merata.
+              {copy.usageGuide}
             </div>
             <div className="text-rfk-red-light font-heading font-bold uppercase tracking-wider text-xs sm:text-sm shrink-0">
-              DIRANCANG UNTUK KONDISI DARURAT
+              {copy.emergencyTag}
             </div>
           </div>
         </div>

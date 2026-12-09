@@ -1,6 +1,8 @@
 "use client";
 
 import React, { useEffect, useRef } from "react";
+import { useLanguage } from "@/i18n/LanguageContext";
+import { getUiCopy } from "@/i18n/translations";
 
 interface SuppressionDiagramProps {
   activeStep: number; // 0 = pull cable, 1 = valve open 14 bar, 2 = 8-nozzle gas suction
@@ -340,17 +342,19 @@ export default function SuppressionDiagram({
   const cablePulled = activeStep >= 0;
   const valvePressurized = activeStep >= 1;
   const nozzlesActive = activeStep >= 2;
+  const { locale } = useLanguage();
+  const copy = getUiCopy(locale).system.diagram;
 
   return (
     <div className="rounded-2xl bg-rfk-surface border border-rfk-border/80 p-5 sm:p-6">
       <div className="mb-4 pb-3 border-b border-rfk-border/50">
         <div className="text-xs font-heading font-bold uppercase tracking-wider text-rfk-silver">
-          Skema Distribusi Nosel &bull; Aktivasi Mekanis
+          {copy.header}
         </div>
         <div className="text-sm font-heading font-bold text-rfk-white uppercase">
-          {activeStep === 0 && "Aktivasi Kabel Darurat"}
-          {activeStep === 1 && "Katup Terbuka dan Media Mengalir ke Pipa Tembaga"}
-          {activeStep === 2 && "Media Pemadam Disalurkan melalui Nosel"}
+          {activeStep === 0 && copy.step0}
+          {activeStep === 1 && copy.step1}
+          {activeStep === 2 && copy.step2}
         </div>
       </div>
 
@@ -361,12 +365,12 @@ export default function SuppressionDiagram({
             viewBox="0 0 580 240"
             className="w-full h-full block"
             role="img"
-            aria-label="Diagram animasi sistem pemadam 4 KG RFK dengan kabel tarik, katup 14 Bar, dan nosel menyedot api di ruang mesin"
+            aria-label={copy.svgAria}
           >
             {/* Zone Containers: Cockpit | Tabung 4 KG | Engine Bay | Fuel Tank */}
             <rect x="16" y="24" width="110" height="180" rx="8" fill="#121212" stroke="#2A2A2A" />
             <text x="71" y="44" textAnchor="middle" fill="#B1B1B0" fontSize="10" fontWeight="700">
-              KOKPIT
+              {copy.zoneCockpit}
             </text>
 
             <rect
@@ -379,7 +383,7 @@ export default function SuppressionDiagram({
               stroke={valvePressurized ? "#D30201" : "#2A2A2A"}
             />
             <text x="199" y="44" textAnchor="middle" fill="#B1B1B0" fontSize="10" fontWeight="700">
-              TABUNG 4 kg
+              {copy.zoneCylinder}
             </text>
 
             <rect
@@ -393,7 +397,7 @@ export default function SuppressionDiagram({
               strokeOpacity={nozzlesActive ? "0.7" : "1"}
             />
             <text x="370" y="44" textAnchor="middle" fill="#B1B1B0" fontSize="10" fontWeight="700">
-              RUANG MESIN &amp; TURBO
+              {copy.zoneEngine}
             </text>
 
             <rect
@@ -407,7 +411,7 @@ export default function SuppressionDiagram({
               strokeOpacity={nozzlesActive ? "0.7" : "1"}
             />
             <text x="521" y="44" textAnchor="middle" fill="#B1B1B0" fontSize="10" fontWeight="700">
-              TANGKI BBM
+              {copy.zoneFuel}
             </text>
 
             {/* 1. Cockpit Emergency Pull Handle + Cable */}
@@ -423,7 +427,7 @@ export default function SuppressionDiagram({
               }`}
             />
             <text x="55" y="120" textAnchor="middle" fill="#FDFDFD" fontSize="9" fontWeight="700">
-              TARIK
+              {copy.pullText}
             </text>
             <path
               d="M72 116 L176 116"
@@ -490,7 +494,7 @@ export default function SuppressionDiagram({
 
             {/* Legend Strip */}
             <text x="290" y="226" textAnchor="middle" fill="#B1B1B0" fontSize="10">
-              Kabel mekanis (merah) &bull; Pipa tembaga (kuning) &bull; Media RFK Hartindo AF11E (biru muda)
+              {copy.legend}
             </text>
           </svg>
 

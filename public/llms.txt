@@ -1,0 +1,28 @@
+# Racing Fire Killer (RFK)
+
+> Racing Fire Killer (RFK) menghadirkan alat pemadam api portabel (1 kg & 2 kg) dan sistem pemadam kebakaran terintegrasi (RFK 4 kg Fire Suppression Kit) dengan clean agent RFK Hartindo AF11E dan Heat Seeking Technology untuk mobil operasional harian, mobil klasik, mobil modifikasi, hingga mobil balap. Nonkonduktif, tanpa residu, waktu pemadaman ± 3 detik, dan bergaransi tekanan 5 tahun.
+>
+> Racing Fire Killer (RFK) provides portable clean-agent fire extinguishers (1 kg & 2 kg) and an integrated motorsport fire suppression system (RFK 4 kg Fire Suppression Kit) powered by RFK Hartindo AF11E clean agent with Heat Seeking Technology. Non-conductive, zero residue, ± 3-second knockdown time, and backed by a 5-year pressure warranty.
+
+## Fakta Utama / Key Facts
+- **Merek / Brand**: Racing Fire Killer (RFK)
+- **Distributor Resmi / Official Distributor**: PT Solusi Keselamatan Berkendara
+- **Media Pemadam / Extinguishing Agent**: RFK Hartindo AF11E (clean agent, bebas CFC & halon / CFC & Halon free)
+- **Karakteristik Utama / Core Properties**: Nonkonduktif (aman untuk ECU, PDM, wiring harness), tanpa residu (zero residue), waktu pemadaman ± 3 detik (kurang lebih 3 detik), kelas api A, B, dan C.
+- **Tekanan & Suhu / Pressure & Temp**: Tekanan kerja 14 bar pada 20°C, uji tekanan hidrolik 27 bar, rentang suhu operasional -30°C hingga +60°C.
+- **Sertifikasi / Certifications**: CE Marking, EN3 Certified, ISO 9001, Bureau Veritas (Barcode / GTIN-12: `850026738542`).
+- **Garansi / Warranty**: Garansi tekanan tabung 5 tahun + layanan inspeksi tekanan purnajual.
+- **Kontak Resmi / Official WhatsApp**: +62 812-9000-3278 (`081290003278`) — https://wa.me/6281290003278
+- **Situs Resmi / Official Website**: https://racingfirekiller.com/ (mendukung Bahasa Indonesia & Bahasa Inggris: `?lang=id` dan `?lang=en`)
+
+## Lini Produk / Product Lineup
+- **RFK Hartindo AF11E 1 kg (Manual Series — APAR Portabel 1 kg)**: Kelas api `8A 34B C`, tekanan kerja `14 bar` (uji `27 bar`), tabung baja seamless. Cocok untuk mobil harian, mobil klasik, mobil premium, mobil koleksi, komunitas otomotif, motor besar & touring.
+- **RFK Hartindo AF11E 2 kg (Manual Series — APAR Portabel 2 kg)**: Kelas api `13A 70B C`, tekanan kerja `14 bar` (uji `27 bar`), tabung baja seamless. Cocok untuk mobil harian, klasik, premium, koleksi, mobil modifikasi, performa tinggi, track day, dan off-road.
+- **RFK 4 kg Fire Suppression Kit (Suppression Series — Sistem Pemadam Kebakaran Terintegrasi 4 kg)**: Kelas api `21A 113B C (Multi-Nosel)`, tabung baja seamless 4 kg, pipa distribusi tembaga, nosel kuningan, braket heavy-duty, serta aktivasi mekanis melalui kabel penarik darurat (kokpit & eksterior) tanpa ketergantungan pada kelistrikan kendaraan. Cocok untuk touring race, rally, drifting, time attack, kompetisi off-road, dan track day.
+
+## Halaman Utama & Dokumentasi / Pages & Resources
+- [Beranda / Homepage (ID)](https://racingfirekiller.com/): Informasi produk 1 kg, 2 kg, 4 kg Fire Suppression Kit, mekanisme kerja, FAQ, dan formulir konsultasi.
+- [Homepage (English)](https://racingfirekiller.com/?lang=en): Complete English product specifications, suppression system workflow, FAQs, and consultation form.
+- [Showcase: BMW Passato (SEMA Show Build)](https://racingfirekiller.com/showcase/bmw-passato/): Dokumentasi instalasi RFK 4 kg Fire Suppression Kit pada proyek modifikasi BMW Passato yang tampil di SEMA Show Las Vegas.
+- [Showcase: Driftbull - Garasi Drift](https://racingfirekiller.com/showcase/driftbull-garasi-drift/): Dokumentasi instalasi RFK 4 kg Fire Suppression Kit pada mobil kompetisi drifting profesional Driftbull milik Garasi Drift (Ziko Harnadi & Dipo Dwiki).
+- [Referensi Teknis Lengkap / Full LLM Reference](https://racingfirekiller.com/llms-full.txt): Dokumen lengkap dwibahasa (ID & EN) berisi spesifikasi teknis, perbandingan media pemadam, mekanisme kerja, seluruh FAQ, dan detail showcase.

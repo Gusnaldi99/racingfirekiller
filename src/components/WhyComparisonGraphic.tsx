@@ -2,6 +2,8 @@
 
 import React, { useEffect, useRef } from "react";
 import { AlertTriangle, ShieldCheck } from "lucide-react";
+import { useLanguage } from "@/i18n/LanguageContext";
+import { getUiCopy } from "@/i18n/translations";
 
 /**
  * Live dual-canvas comparison graphic:
@@ -10,6 +12,11 @@ import { AlertTriangle, ShieldCheck } from "lucide-react";
  * pulling flames inward, extinguishing them cleanly, and evaporating with 0% residue.
  */
 export default function WhyComparisonGraphic() {
+  const { locale } = useLanguage();
+  const copy = getUiCopy(locale).why.comparison;
+  const copyRef = useRef(copy);
+  copyRef.current = copy;
+
   const powderCanvasRef = useRef<HTMLCanvasElement | null>(null);
   const cleanCanvasRef = useRef<HTMLCanvasElement | null>(null);
 
@@ -215,7 +222,7 @@ export default function WhyComparisonGraphic() {
       pCtx.fillStyle = "#B1B1B0";
       pCtx.font = "600 10.5px sans-serif";
       pCtx.textAlign = "center";
-      pCtx.fillText("Residu serbuk dan potensi korosi serta karat", W / 2, 121);
+      pCtx.fillText(copyRef.current.powderCanvasText, W / 2, 121);
 
       // ==========================================
       // RIGHT CANVAS: GAS BERSIH HARTINDO AF11E
@@ -397,7 +404,7 @@ export default function WhyComparisonGraphic() {
       cCtx.fillStyle = "#E2E2E2";
       cCtx.font = "600 10.5px sans-serif";
       cCtx.textAlign = "center";
-      cCtx.fillText("Pemadaman api tanpa meninggalkan residu", W / 2, 121);
+      cCtx.fillText(copyRef.current.cleanCanvasText, W / 2, 121);
 
       rafId = requestAnimationFrame(tick);
     };
@@ -414,7 +421,7 @@ export default function WhyComparisonGraphic() {
     <div className="mb-14 p-4 sm:p-8 rounded-xl bg-rfk-surface border border-rfk-border/80">
       <div className="mb-6 pb-4 border-b border-rfk-border/50">
         <span className="text-xs font-heading font-bold uppercase tracking-wider text-rfk-silver">
-          Perbandingan Media Pemadam di Ruang Mesin
+          {copy.header}
         </span>
       </div>
 
@@ -427,10 +434,10 @@ export default function WhyComparisonGraphic() {
             </div>
             <div>
               <h3 className="font-heading font-bold uppercase text-base sm:text-lg tracking-wider text-rfk-white mb-1">
-                APAR Serbuk Kimia Konvensional
+                {copy.powderTitle}
               </h3>
               <p className="text-sm sm:text-base text-rfk-silver-light leading-relaxed font-sans">
-                Serbuk kimia dapat meninggalkan endapan pada mesin, saluran udara, dan konektor listrik. Residu tersebut sulit dibersihkan dan, apabila terpapar kelembapan, berpotensi menyebabkan korosi, termasuk karat pada komponen besi dan baja.
+                {copy.powderDesc}
               </p>
             </div>
           </div>
@@ -439,7 +446,7 @@ export default function WhyComparisonGraphic() {
             <canvas
               ref={powderCanvasRef}
               className="w-full aspect-[360/128] block"
-              aria-label="Animasi residu serbuk dan potensi korosi serta karat pada permukaan mesin"
+              aria-label={copy.powderCanvasAria}
             />
           </div>
         </div>
@@ -461,10 +468,10 @@ export default function WhyComparisonGraphic() {
             </div>
             <div>
               <h3 className="font-heading font-bold uppercase text-base sm:text-lg tracking-wider text-rfk-white mb-1">
-                Clean Agent RFK Hartindo AF11E
+                {copy.cleanTitle}
               </h3>
               <p className="text-sm sm:text-base text-rfk-silver-light leading-relaxed font-sans">
-                Dengan Heat Seeking Technology, clean agent RFK Hartindo AF11E menjangkau sumber panas dan memadamkan api hingga ke area yang sulit dijangkau, tanpa meninggalkan residu pada mesin, ECU, maupun kabin.
+                {copy.cleanDesc}
               </p>
             </div>
           </div>
@@ -473,7 +480,7 @@ export default function WhyComparisonGraphic() {
             <canvas
               ref={cleanCanvasRef}
               className="w-full aspect-[360/128] block"
-              aria-label="Animasi pemadaman api tanpa meninggalkan residu dengan clean agent RFK Hartindo AF11E"
+              aria-label={copy.cleanCanvasAria}
             />
           </div>
         </div>
