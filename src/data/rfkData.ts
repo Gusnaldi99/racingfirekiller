@@ -195,7 +195,7 @@ export const CANISTER_PRODUCTS: CanisterProduct[] = [
       workingPressure: "14 bar",
       testPressure: "27 bar",
       operatingTemp: "-30°C hingga +60°C",
-      material: "Tabung baja seamless 4 kg, pipa tembaga, dan 8 nosel kuningan",
+      material: "Tabung baja seamless 4 kg, pipa tembaga, dan nosel kuningan",
     },
   },
 ];
@@ -217,10 +217,10 @@ export const SYSTEM_STEPS: SystemStep[] = [
   },
   {
     step: "03",
-    title: "DISTRIBUSI MELALUI 8 NOSEL",
+    title: "DISTRIBUSI MELALUI NOSEL",
     tagline: "Media pemadam disalurkan ke area yang dilindungi",
     description:
-      "Delapan nosel kuningan menyalurkan RFK Hartindo AF11E ke area yang telah ditentukan. Clean agent menjangkau titik api dan bekerja tanpa meninggalkan residu.",
+      "Nosel kuningan menyalurkan RFK Hartindo AF11E ke area yang telah ditentukan. Clean agent menjangkau titik api dan bekerja tanpa meninggalkan residu.",
   },
 ];
 
@@ -260,7 +260,7 @@ export const FAQS: FaqItem[] = [
     id: "faq-4",
     question: "Bagaimana cara kerja RFK 4 kg Fire Suppression Kit?",
     answer:
-      "Sistem diaktifkan dengan menarik kabel darurat dari kokpit atau sisi luar kendaraan. Katup mekanis membuka dan menyalurkan media RFK Hartindo AF11E melalui pipa tembaga ke delapan nosel di area yang dilindungi. Sistem tidak bergantung pada kelistrikan kendaraan.",
+      "Sistem diaktifkan dengan menarik kabel darurat dari kokpit atau sisi luar kendaraan. Katup mekanis membuka dan menyalurkan media RFK Hartindo AF11E melalui pipa tembaga ke nosel di area yang dilindungi. Sistem tidak bergantung pada kelistrikan kendaraan.",
   },
   {
     id: "faq-5",

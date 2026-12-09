@@ -345,12 +345,12 @@ export default function SuppressionDiagram({
     <div className="rounded-2xl bg-rfk-surface border border-rfk-border/80 p-5 sm:p-6">
       <div className="mb-4 pb-3 border-b border-rfk-border/50">
         <div className="text-xs font-heading font-bold uppercase tracking-wider text-rfk-silver">
-          Skema Distribusi 8 Nosel &bull; Aktivasi Mekanis
+          Skema Distribusi Nosel &bull; Aktivasi Mekanis
         </div>
         <div className="text-sm font-heading font-bold text-rfk-white uppercase">
           {activeStep === 0 && "Aktivasi Kabel Darurat"}
           {activeStep === 1 && "Katup Terbuka dan Media Mengalir ke Pipa Tembaga"}
-          {activeStep === 2 && "Media Pemadam Disalurkan melalui 8 Nosel"}
+          {activeStep === 2 && "Media Pemadam Disalurkan melalui Nosel"}
         </div>
       </div>
 
@@ -361,7 +361,7 @@ export default function SuppressionDiagram({
             viewBox="0 0 580 240"
             className="w-full h-full block"
             role="img"
-            aria-label="Diagram animasi sistem pemadam 4 KG RFK dengan kabel tarik, katup 14 Bar, dan 8 nosel menyedot api di ruang mesin"
+            aria-label="Diagram animasi sistem pemadam 4 KG RFK dengan kabel tarik, katup 14 Bar, dan nosel menyedot api di ruang mesin"
           >
             {/* Zone Containers: Cockpit | Tabung 4 KG | Engine Bay | Fuel Tank */}
             <rect x="16" y="24" width="110" height="180" rx="8" fill="#121212" stroke="#2A2A2A" />

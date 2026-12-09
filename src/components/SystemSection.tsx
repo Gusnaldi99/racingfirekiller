@@ -85,7 +85,7 @@ export default function SystemSection() {
                   SISTEM PEMADAM TERINTEGRASI 4 kg
                 </h3>
                 <p className="text-sm sm:text-base text-rfk-silver-light font-sans leading-relaxed mb-6">
-                  Sistem diaktifkan secara manual melalui kabel penarik darurat. Media RFK Hartindo AF11E dari tabung 4 kg dialirkan melalui pipa tembaga menuju delapan nosel di area yang dilindungi. Aktivasi tidak bergantung pada kelistrikan kendaraan.
+                  Sistem diaktifkan secara manual melalui kabel penarik darurat. Media RFK Hartindo AF11E dari tabung 4 kg dialirkan melalui pipa tembaga menuju nosel di area yang dilindungi. Aktivasi tidak bergantung pada kelistrikan kendaraan.
                 </p>
               </div>
               <div className="pt-4 border-t border-rfk-border/40 text-xs sm:text-sm text-rfk-silver-light font-mono flex items-center justify-between">

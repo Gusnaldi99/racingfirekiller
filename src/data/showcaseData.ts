@@ -79,7 +79,7 @@ export const SHOWCASES: ShowcaseItem[] = [
       { label: "Kapasitas Tabung", value: "4 kg" },
       { label: "Aktivasi Sistem", value: "Aktivasi mekanis melalui kabel penarik darurat (tanpa kelistrikan)" },
       { label: "Tekanan Kerja", value: "14 bar (Uji Tekanan Hidrolik 27 bar)" },
-      { label: "Distribusi & Braket", value: "Pipa tembaga, 8 nosel kuningan, dan braket heavy-duty" },
+      { label: "Distribusi & Braket", value: "Pipa tembaga, nosel kuningan, dan braket heavy-duty" },
       { label: "Zona Proteksi", value: "Ruang Mesin (Turbo & Manifold), Tangki BBM & Kokpit" },
       { label: "Waktu Padam", value: "Kurang lebih 3 Detik Pelepasan Efektif" },
       { label: "Karakteristik Residu", value: "Tanpa residu; nonkonduktif" },
@@ -105,9 +105,9 @@ export const SHOWCASES: ShowcaseItem[] = [
       },
       {
         number: "04",
-        title: "DISTRIBUSI MELALUI 8 NOSEL",
+        title: "DISTRIBUSI MELALUI NOSEL",
         description:
-          "Delapan nosel kuningan yang terhubung melalui pipa tembaga menyalurkan media pemadam ke area yang telah ditentukan.",
+          "Nosel kuningan yang terhubung melalui pipa tembaga menyalurkan media pemadam ke area yang telah ditentukan.",
       },
     ],
     whyRfk: {
@@ -134,9 +134,9 @@ export const SHOWCASES: ShowcaseItem[] = [
             "Braket heavy-duty digunakan untuk menjaga posisi tabung saat kendaraan bergerak.",
         },
         {
-          location: "Pipa Tembaga & 8 Titik Nosel",
+          location: "Pipa Tembaga & Titik Nosel",
           description:
-            "Pipa tembaga menghubungkan tabung dengan delapan nosel di area turbocharger, manifold, tangki bahan bakar, dan kokpit.",
+            "Pipa tembaga menghubungkan tabung dengan nosel di area turbocharger, manifold, tangki bahan bakar, dan kokpit.",
         },
         {
           location: "Panel Indikator Tekanan",
@@ -218,7 +218,7 @@ export const SHOWCASES: ShowcaseItem[] = [
       { label: "Kapasitas Tabung", value: "4 kg" },
       { label: "Aktivasi Sistem", value: "Aktivasi mekanis melalui kabel penarik darurat (tanpa kelistrikan)" },
       { label: "Tekanan Kerja", value: "14 bar" },
-      { label: "Distribusi & Braket", value: "Pipa tembaga, 8 nosel kuningan, dan braket heavy-duty" },
+      { label: "Distribusi & Braket", value: "Pipa tembaga, nosel kuningan, dan braket heavy-duty" },
       { label: "Cakupan Zona", value: "Ruang Mesin, Jalur Turbocharger, Tangki Bahan Bakar & Kokpit" },
       { label: "Waktu Respons", value: "Waktu pemadaman kurang lebih 3 detik" },
       { label: "Dampak Kelistrikan", value: "Nonkonduktif; untuk penggunaan di sekitar ECU dan PDM" },
@@ -274,9 +274,9 @@ export const SHOWCASES: ShowcaseItem[] = [
             "Braket heavy-duty digunakan untuk menjaga posisi tabung saat kendaraan mengalami getaran dan perubahan arah.",
         },
         {
-          location: "Jalur Pipa Tembaga & 8 Nosel",
+          location: "Jalur Pipa Tembaga & Nosel",
           description:
-            "Delapan nosel kuningan menyalurkan media pemadam ke area ruang mesin, turbocharger, exhaust manifold, dan kompartemen tangki bahan bakar.",
+            "Nosel kuningan menyalurkan media pemadam ke area ruang mesin, turbocharger, exhaust manifold, dan kompartemen tangki bahan bakar.",
         },
         {
           location: "Kabel Penarik Darurat Manual (Pull-Cable)",
