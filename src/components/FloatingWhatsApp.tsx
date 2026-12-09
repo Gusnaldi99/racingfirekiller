@@ -15,7 +15,7 @@ export default function FloatingWhatsApp() {
       rel="noopener noreferrer"
       aria-label={`Chat WhatsApp langsung ke ${RFK_WHATSAPP_DISPLAY}`}
       title={`WhatsApp RFK (${RFK_WHATSAPP_DISPLAY})`}
-      className="fixed bottom-5 right-5 sm:bottom-7 sm:right-7 z-40 group inline-flex items-center gap-2.5 rounded-full bg-[#25D366] hover:bg-[#1ebe5b] text-white shadow-[0_10px_30px_rgba(37,211,102,0.35)] hover:shadow-[0_14px_34px_rgba(37,211,102,0.5)] px-4 py-3.5 sm:px-5 sm:py-3.5 min-w-[52px] min-h-[52px] transition-all duration-200 hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-rfk-black"
+      className="fixed bottom-4 right-4 sm:bottom-7 sm:right-7 z-30 group inline-flex items-center gap-2.5 rounded-full bg-[#25D366] hover:bg-[#1ebe5b] text-white shadow-[0_10px_30px_rgba(37,211,102,0.35)] hover:shadow-[0_14px_34px_rgba(37,211,102,0.5)] px-3.5 py-3.5 sm:px-5 sm:py-3.5 min-w-[48px] min-h-[48px] sm:min-w-[52px] sm:min-h-[52px] transition-all duration-200 hover:-translate-y-0.5 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-white focus-visible:ring-offset-2 focus-visible:ring-offset-rfk-black"
     >
       <svg
         viewBox="0 0 24 24"

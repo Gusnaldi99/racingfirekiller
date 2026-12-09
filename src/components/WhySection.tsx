@@ -63,7 +63,7 @@ export default function WhySection() {
         <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 mb-6">
           {flagshipPillars.map((pillar, index) => (
             <ScrollReveal key={pillar.number} delayMs={index * 100}>
-              <div className="relative overflow-hidden h-full group p-7 sm:p-8 rounded-xl bg-rfk-surface border border-rfk-border/70 hover:border-rfk-red/60 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between">
+              <div className="relative overflow-hidden h-full group p-5 sm:p-8 rounded-xl bg-rfk-surface border border-rfk-border/70 hover:border-rfk-red/60 hover:-translate-y-1.5 transition-all duration-300 flex flex-col justify-between">
                 <div
                   aria-hidden="true"
                   className="absolute top-0 left-0 right-0 h-[2px] bg-gradient-to-r from-rfk-red via-rfk-red-light to-transparent scale-x-0 group-hover:scale-x-100 origin-left transition-transform duration-300"
@@ -92,7 +92,7 @@ export default function WhySection() {
                 </div>
 
                 {/* Purposeful micro-diagram illustrating why AF11E protects racing hardware */}
-                <div className="mt-6 pt-4 border-t border-rfk-border/40 flex items-center justify-between gap-4">
+                <div className="mt-6 pt-4 border-t border-rfk-border/40 flex flex-wrap items-center justify-between gap-3 sm:gap-4">
                   <span className="text-xs sm:text-sm font-heading uppercase tracking-wider text-rfk-silver font-semibold">
                     {index === 0
                       ? "Nonkonduktif • ECU & wiring harness"
@@ -149,7 +149,7 @@ export default function WhySection() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
           {supportingPillars.map((pillar, index) => (
             <ScrollReveal key={pillar.number} delayMs={(index + 2) * 90}>
-              <div className="group h-full p-6 rounded-xl bg-rfk-surface/60 hover:bg-rfk-surface border border-rfk-border/60 hover:border-rfk-red/50 hover:-translate-y-1 transition-all duration-300 flex items-start gap-5">
+              <div className="group h-full p-4 sm:p-6 rounded-xl bg-rfk-surface/60 hover:bg-rfk-surface border border-rfk-border/60 hover:border-rfk-red/50 hover:-translate-y-1 transition-all duration-300 flex items-start gap-3.5 sm:gap-5">
                 <div className="flex flex-col items-center gap-2 shrink-0">
                   <span className="font-heading text-2xl font-black text-rfk-silver group-hover:text-rfk-red-light transition-colors">
                     {pillar.number}

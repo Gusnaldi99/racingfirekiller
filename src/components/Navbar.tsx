@@ -85,13 +85,16 @@ export default function Navbar() {
   ];
 
   return (
-    <header
-      className={`fixed top-0 left-0 right-0 z-50 transition-[background-color,border-color,padding,box-shadow] duration-300 ${
-        scrolled
-          ? "bg-rfk-black/90 backdrop-blur-md border-b border-rfk-border/80 py-3 shadow-lg"
-          : "bg-gradient-to-b from-rfk-black/95 to-transparent py-5"
-      }`}
-    >
+    <>
+      <header
+        className={`fixed top-0 left-0 right-0 z-50 transition-[background-color,border-color,padding,box-shadow] duration-300 ${
+          isOpen
+            ? "bg-rfk-black/95 backdrop-blur-md border-b border-rfk-border/80 py-3 sm:py-4 shadow-lg"
+            : scrolled
+              ? "bg-rfk-black/90 backdrop-blur-md border-b border-rfk-border/80 py-3 shadow-lg"
+              : "bg-gradient-to-b from-rfk-black/95 to-transparent py-4 sm:py-5"
+        }`}
+      >
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between">
           {/* Brand Logo */}
@@ -165,43 +168,46 @@ export default function Navbar() {
         />
       </div>
 
-      {/* Accessible Mobile Drawer & Backdrop */}
+      {/* Mobile Drawer anchored directly below header */}
       {isOpen && (
-        <>
-          <div
-            className="fixed inset-0 bg-rfk-black/60 backdrop-blur-sm z-40 md:hidden"
-            onClick={() => setIsOpen(false)}
-            aria-hidden="true"
-          />
-          <div
-            id="mobile-navigation"
-            role="dialog"
-            aria-modal="true"
-            aria-label="Menu navigasi"
-            className="md:hidden fixed inset-x-0 top-full bg-rfk-black/95 backdrop-blur-xl border-b border-rfk-border px-6 py-6 shadow-2xl transition-opacity duration-200 z-50"
-          >
-            <div className="flex flex-col gap-2 font-heading tracking-wider uppercase font-semibold text-base">
-              {navLinks.map((link) => (
-                <Link
-                  key={link.label}
-                  href={link.href}
-                  onClick={() => setIsOpen(false)}
-                  className="min-h-[48px] flex items-center px-3 rounded text-rfk-silver-light hover:text-rfk-white hover:bg-rfk-charcoal/40 transition-colors border-b border-rfk-charcoal/30 text-base"
-                >
-                  {link.label}
-                </Link>
-              ))}
+        <div
+          id="mobile-navigation"
+          role="dialog"
+          aria-modal="true"
+          aria-label="Menu navigasi"
+          className="md:hidden absolute inset-x-0 top-full bg-rfk-black/95 backdrop-blur-xl border-b border-rfk-border px-4 sm:px-6 py-4 sm:py-6 shadow-2xl max-h-[calc(100dvh-4.5rem)] overflow-y-auto z-50"
+        >
+          <div className="flex flex-col gap-1.5 font-heading tracking-wider uppercase font-semibold text-base">
+            {navLinks.map((link) => (
               <Link
-                href="/#kontak"
+                key={link.label}
+                href={link.href}
                 onClick={() => setIsOpen(false)}
-                className="mt-3 min-h-[48px] inline-flex items-center justify-center bg-rfk-red hover:bg-rfk-red-dark text-rfk-white font-bold py-3.5 px-4 rounded text-center tracking-wider text-base"
+                className="min-h-[44px] flex items-center px-3 rounded text-rfk-silver-light hover:text-rfk-white hover:bg-rfk-charcoal/40 transition-colors border-b border-rfk-charcoal/30 text-base"
               >
-                <span>KONSULTASI DENGAN TIM RFK</span>
+                {link.label}
               </Link>
-            </div>
+            ))}
+            <Link
+              href="/#kontak"
+              onClick={() => setIsOpen(false)}
+              className="mt-3 min-h-[46px] inline-flex items-center justify-center bg-rfk-red hover:bg-rfk-red-dark text-rfk-white font-bold py-3 px-4 rounded text-center tracking-wider text-sm sm:text-base"
+            >
+              <span>KONSULTASI DENGAN TIM RFK</span>
+            </Link>
           </div>
-        </>
+        </div>
       )}
     </header>
+
+      {/* Mobile Drawer Backdrop */}
+      {isOpen && (
+        <div
+          className="fixed inset-0 bg-rfk-black/65 backdrop-blur-sm z-40 md:hidden"
+          onClick={() => setIsOpen(false)}
+          aria-hidden="true"
+        />
+      )}
+    </>
   );
 }

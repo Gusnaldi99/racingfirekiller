@@ -62,12 +62,12 @@ export default function ContactSection() {
               </p>
 
               {/* 5 Year Warranty Badge Box */}
-              <div className="p-6 rounded-xl bg-rfk-surface border border-rfk-border/70 flex items-start gap-4 mb-8">
-                <div className="p-3 rounded-lg bg-rfk-red/10 text-rfk-red-light shrink-0">
-                  <ShieldCheck className="w-7 h-7 sm:w-8 sm:h-8" aria-hidden="true" />
+              <div className="p-4 sm:p-6 rounded-xl bg-rfk-surface border border-rfk-border/70 flex items-start gap-3.5 sm:gap-4 mb-8">
+                <div className="p-2.5 sm:p-3 rounded-lg bg-rfk-red/10 text-rfk-red-light shrink-0">
+                  <ShieldCheck className="w-6 h-6 sm:w-8 sm:h-8" aria-hidden="true" />
                 </div>
                 <div>
-                  <div className="font-heading font-extrabold text-xl sm:text-2xl text-rfk-white uppercase tracking-wider mb-1">
+                  <div className="font-heading font-extrabold text-lg sm:text-2xl text-rfk-white uppercase tracking-wider mb-1">
                     GARANSI TEKANAN 5 TAHUN
                   </div>
                   <div className="text-sm sm:text-base text-rfk-silver-light font-sans leading-relaxed">
@@ -107,7 +107,7 @@ export default function ContactSection() {
 
           {/* Right Column: Lead Capture Form */}
           <ScrollReveal variant="right" delayMs={100} className="lg:col-span-7">
-            <div className="p-8 sm:p-10 rounded-2xl bg-rfk-surface border border-rfk-border shadow-xl">
+            <div className="p-5 sm:p-10 rounded-2xl bg-rfk-surface border border-rfk-border shadow-xl">
               <h3 className="font-heading font-extrabold text-2xl sm:text-3xl uppercase tracking-wider text-rfk-white mb-2">
                 FORMULIR KONSULTASI RFK
               </h3>

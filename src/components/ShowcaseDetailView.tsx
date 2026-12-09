@@ -64,34 +64,35 @@ export default function ShowcaseDetailView({ item, otherShowcase }: ShowcaseDeta
   return (
     <div className="bg-rfk-black text-rfk-white min-h-screen pt-24 pb-20">
       {/* Top Breadcrumb & Back Navigation */}
-      <div className="border-b border-rfk-border/60 bg-rfk-surface/40 backdrop-blur-sm sticky top-16 z-30">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-3.5 flex items-center justify-between gap-4">
-          <div className="flex items-center gap-2 text-sm font-mono text-rfk-silver-light">
+      <div className="border-b border-rfk-border/60 bg-rfk-surface/40 backdrop-blur-sm sticky top-[58px] sm:top-16 z-30">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-2.5 sm:py-3.5 flex flex-wrap items-center justify-between gap-2 sm:gap-4">
+          <div className="flex items-center gap-1.5 sm:gap-2 text-xs sm:text-sm font-mono text-rfk-silver-light min-w-0">
             <Link
               href="/"
               className="hover:text-rfk-white transition-colors focus-visible:ring-1 focus-visible:ring-rfk-red rounded px-1"
             >
               Beranda
             </Link>
-            <ChevronRight className="w-4 h-4 text-rfk-border" />
+            <ChevronRight className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-rfk-border shrink-0" />
             <Link
               href="/#showcase"
               className="hover:text-rfk-white transition-colors focus-visible:ring-1 focus-visible:ring-rfk-red rounded px-1"
             >
               Showcase
             </Link>
-            <ChevronRight className="w-4 h-4 text-rfk-border" />
-            <span className="text-rfk-red-light font-medium truncate max-w-[180px] sm:max-w-none">
+            <ChevronRight className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-rfk-border shrink-0" />
+            <span className="text-rfk-red-light font-medium truncate max-w-[120px] sm:max-w-none">
               {item.title}
             </span>
           </div>
 
           <Link
             href="/#showcase"
-            className="inline-flex items-center gap-2 text-sm font-heading font-semibold uppercase tracking-wider text-rfk-silver-light hover:text-rfk-white transition-colors py-1.5 px-3 rounded bg-rfk-charcoal/50 hover:bg-rfk-charcoal border border-rfk-border focus-visible:ring-2 focus-visible:ring-rfk-red"
+            className="inline-flex items-center gap-1.5 sm:gap-2 text-xs sm:text-sm font-heading font-semibold uppercase tracking-wider text-rfk-silver-light hover:text-rfk-white transition-colors py-1.5 px-2.5 sm:px-3 rounded bg-rfk-charcoal/50 hover:bg-rfk-charcoal border border-rfk-border focus-visible:ring-2 focus-visible:ring-rfk-red shrink-0"
           >
-            <ArrowLeft className="w-4 h-4 text-rfk-red" />
-            <span>Kembali ke Showcase</span>
+            <ArrowLeft className="w-3.5 h-3.5 sm:w-4 sm:h-4 text-rfk-red" />
+            <span>Kembali</span>
+            <span className="hidden sm:inline">ke Showcase</span>
           </Link>
         </div>
       </div>
@@ -152,7 +153,7 @@ export default function ShowcaseDetailView({ item, otherShowcase }: ShowcaseDeta
           </div>
 
           {/* Featured Large Active Photo */}
-          <div className="relative w-full aspect-[16/10] sm:aspect-[16/9] rounded-2xl overflow-hidden bg-rfk-black border border-rfk-border/90 shadow-2xl group mb-6">
+          <div className="relative w-full aspect-[4/3] sm:aspect-[16/9] rounded-2xl overflow-hidden bg-rfk-black border border-rfk-border/90 shadow-2xl group mb-6">
             <Image
               src={activePhoto.src}
               alt={activePhoto.title}
@@ -182,14 +183,14 @@ export default function ShowcaseDetailView({ item, otherShowcase }: ShowcaseDeta
             </button>
 
             {/* Bottom Caption Overlay */}
-            <div className="absolute inset-x-0 bottom-0 p-5 sm:p-8 z-10">
-              <div className="flex items-center gap-2 mb-1.5">
-                <span className="w-2.5 h-2.5 rounded-full bg-rfk-red" />
-                <h3 className="text-xl sm:text-3xl font-extrabold uppercase font-heading text-rfk-white tracking-wide">
+            <div className="absolute inset-x-0 bottom-0 p-3.5 sm:p-8 z-10">
+              <div className="flex items-center gap-2 mb-1 sm:mb-1.5">
+                <span className="w-2 h-2 sm:w-2.5 sm:h-2.5 rounded-full bg-rfk-red shrink-0" />
+                <h3 className="text-lg sm:text-3xl font-extrabold uppercase font-heading text-rfk-white tracking-wide">
                   {activePhoto.title}
                 </h3>
               </div>
-              <p className="text-sm sm:text-base text-rfk-silver-light max-w-2xl font-sans leading-relaxed">
+              <p className="text-xs sm:text-base text-rfk-silver-light max-w-2xl font-sans leading-relaxed line-clamp-2 sm:line-clamp-none">
                 {activePhoto.caption}
               </p>
             </div>
@@ -349,18 +350,18 @@ export default function ShowcaseDetailView({ item, otherShowcase }: ShowcaseDeta
           {/* Dual Specs Comparison Tables */}
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-8">
             {/* Left: Vehicle Specs */}
-            <div className="p-6 sm:p-8 rounded-2xl bg-rfk-surface/80 border border-rfk-border">
+            <div className="p-5 sm:p-8 rounded-2xl bg-rfk-surface/80 border border-rfk-border">
               <div className="flex items-center gap-2 mb-4">
-                <Gauge className="w-5 h-5 text-rfk-red-light" aria-hidden="true" />
+                <Gauge className="w-5 h-5 text-rfk-red-light shrink-0" aria-hidden="true" />
                 <h3 className="font-heading font-bold text-lg uppercase text-rfk-white tracking-wider">
                   SPESIFIKASI KENDARAAN &amp; SASIS
                 </h3>
               </div>
               <div className="divide-y divide-rfk-border/50 text-sm sm:text-base">
                 {item.carSpecs.map((row, idx) => (
-                  <div key={idx} className="py-3 flex justify-between gap-4">
+                  <div key={idx} className="py-3 flex flex-col sm:flex-row sm:justify-between gap-1 sm:gap-4">
                     <span className="text-rfk-silver-light font-sans">{row.label}</span>
-                    <span className="text-rfk-white font-medium text-right font-mono">
+                    <span className="text-rfk-white font-medium sm:text-right font-mono">
                       {row.value}
                     </span>
                   </div>
@@ -369,23 +370,23 @@ export default function ShowcaseDetailView({ item, otherShowcase }: ShowcaseDeta
             </div>
 
             {/* Right: RFK Fire Suppression Specs */}
-            <div className="p-6 sm:p-8 rounded-2xl bg-rfk-surface/80 border border-rfk-red/40 relative shadow-xl">
-              <div className="absolute top-4 right-4">
-                <span className="px-2.5 py-0.5 rounded bg-rfk-red text-xs font-heading font-bold uppercase text-rfk-white">
+            <div className="p-5 sm:p-8 rounded-2xl bg-rfk-surface/80 border border-rfk-red/40 relative shadow-xl">
+              <div className="flex flex-wrap items-center justify-between gap-2 mb-4">
+                <div className="flex items-center gap-2">
+                  <Zap className="w-5 h-5 text-rfk-red-light shrink-0" aria-hidden="true" />
+                  <h3 className="font-heading font-bold text-lg uppercase text-rfk-white tracking-wider">
+                    SPESIFIKASI SISTEM PEMADAM TERPASANG
+                  </h3>
+                </div>
+                <span className="px-2.5 py-0.5 rounded bg-rfk-red text-xs font-heading font-bold uppercase text-rfk-white shrink-0">
                   SPEK RFK
                 </span>
               </div>
-              <div className="flex items-center gap-2 mb-4">
-                <Zap className="w-5 h-5 text-rfk-red-light" aria-hidden="true" />
-                <h3 className="font-heading font-bold text-lg uppercase text-rfk-white tracking-wider">
-                  SPESIFIKASI SISTEM PEMADAM TERPASANG
-                </h3>
-              </div>
               <div className="divide-y divide-rfk-border/50 text-sm sm:text-base">
                 {item.rfkSystemSpecs.map((row, idx) => (
-                  <div key={idx} className="py-3 flex justify-between gap-4">
+                  <div key={idx} className="py-3 flex flex-col sm:flex-row sm:justify-between gap-1 sm:gap-4">
                     <span className="text-rfk-silver-light font-sans">{row.label}</span>
-                    <span className="text-rfk-white font-medium text-right font-mono">
+                    <span className="text-rfk-white font-medium sm:text-right font-mono">
                       {row.value}
                     </span>
                   </div>

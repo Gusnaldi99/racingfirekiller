@@ -15,7 +15,7 @@ export default function Hero() {
   return (
     <section
       id="beranda"
-      className="relative min-h-screen flex flex-col justify-between pt-28 pb-0 overflow-hidden border-b border-rfk-border/50"
+      className="relative min-h-screen flex flex-col justify-between pt-20 sm:pt-24 lg:pt-28 pb-0 overflow-hidden border-b border-rfk-border/50"
     >
       {/* Live Clean-Agent Gas Suction & Fire Suppression Canvas */}
       <div className="absolute inset-0 pointer-events-none z-0">
@@ -23,15 +23,15 @@ export default function Hero() {
         <HeroSuppressionCanvas onPhaseChange={setPhase} />
       </div>
 
-      <div className="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full my-auto py-12">
-        <div className="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+      <div className="relative z-20 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full my-auto py-8 sm:py-12">
+        <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 sm:gap-12 items-center">
           {/* Main Hero Copy */}
           <div className="lg:col-span-7 flex flex-col items-start">
-            <p className="animate-rfk-hero-enter text-xs sm:text-sm font-heading font-bold tracking-wider uppercase text-rfk-silver mb-4">
+            <p className="animate-rfk-hero-enter text-xs sm:text-sm font-heading font-bold tracking-wider uppercase text-rfk-silver mb-3 sm:mb-4">
               PERLINDUNGAN KEBAKARAN OTOMOTIF &bull; RFK 2026
             </p>
 
-            <h1 className="animate-rfk-hero-enter text-4xl sm:text-6xl lg:text-7xl font-extrabold uppercase font-heading tracking-tight text-rfk-white leading-[0.95] mb-6">
+            <h1 className="animate-rfk-hero-enter text-3xl sm:text-6xl lg:text-7xl font-extrabold uppercase font-heading tracking-tight text-rfk-white leading-[0.95] mb-5 sm:mb-6">
               BUKAN SEKADAR <br />
               <span className="text-rfk-red-light">CEPAT.</span> SIAP <br />
               SAAT DIBUTUHKAN.
@@ -135,7 +135,7 @@ export default function Hero() {
               </div>
 
               {/* Material / Agent Label Card */}
-              <div className="absolute -bottom-4 -left-2 sm:-left-4 z-30 bg-rfk-black/95 border border-rfk-red/60 px-4 py-3.5 rounded-lg shadow-xl">
+              <div className="absolute -bottom-3 left-2 sm:-bottom-4 sm:-left-4 z-30 max-w-[calc(100%-1rem)] bg-rfk-black/95 border border-rfk-red/60 px-3.5 py-2.5 sm:px-4 sm:py-3.5 rounded-lg shadow-xl">
                 <div className="text-xs uppercase tracking-wider text-rfk-silver-light font-heading">
                   Media pemadam
                 </div>

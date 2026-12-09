@@ -411,7 +411,7 @@ export default function WhyComparisonGraphic() {
   }, []);
 
   return (
-    <div className="mb-14 p-6 sm:p-8 rounded-xl bg-rfk-surface border border-rfk-border/80">
+    <div className="mb-14 p-4 sm:p-8 rounded-xl bg-rfk-surface border border-rfk-border/80">
       <div className="mb-6 pb-4 border-b border-rfk-border/50">
         <span className="text-xs font-heading font-bold uppercase tracking-wider text-rfk-silver">
           Perbandingan Media Pemadam di Ruang Mesin

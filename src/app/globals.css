@@ -8,9 +8,15 @@
 }
 
 html {
-  font-size: 16.5px;
+  font-size: 15px;
   scroll-behavior: smooth;
   color-scheme: dark;
+}
+
+@media (min-width: 380px) {
+  html {
+    font-size: 16.5px;
+  }
 }
 
 @media (min-width: 640px) {

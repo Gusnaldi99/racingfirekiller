@@ -53,7 +53,7 @@ export default function SystemSection() {
         <div className="grid grid-cols-1 md:grid-cols-2 gap-8 mb-16">
           {/* Mode 1: Manual Portable Canister */}
           <ScrollReveal>
-            <div className="h-full p-8 rounded-xl bg-rfk-surface/70 border border-rfk-border/80 flex flex-col justify-between">
+            <div className="h-full p-5 sm:p-8 rounded-xl bg-rfk-surface/70 border border-rfk-border/80 flex flex-col justify-between">
               <div>
                 <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-rfk-charcoal text-rfk-silver-light text-xs sm:text-sm font-heading font-semibold uppercase tracking-wider mb-4 border border-rfk-border">
                   <Shield className="w-3.5 h-3.5 text-rfk-red-light" aria-hidden="true" />
@@ -66,7 +66,7 @@ export default function SystemSection() {
                   Tabung 1 kg atau 2 kg ditempatkan di dalam kabin menggunakan braket, pada lokasi yang mudah dijangkau. Tabung dapat dilepas dari dudukannya dan dioperasikan secara manual saat diperlukan.
                 </p>
               </div>
-              <div className="pt-4 border-t border-rfk-border/40 text-xs sm:text-sm text-rfk-silver-light font-mono flex items-center justify-between">
+              <div className="pt-4 border-t border-rfk-border/40 text-xs sm:text-sm text-rfk-silver-light font-mono flex flex-wrap items-center justify-between gap-2">
                 <span>Penempatan: lantai kabin atau konsol</span>
                 <span className="text-rfk-red-light font-bold">Pengoperasian manual</span>
               </div>
@@ -75,7 +75,7 @@ export default function SystemSection() {
 
           {/* Mode 2: Integrated Manual Release Suppression Kit */}
           <ScrollReveal delayMs={90}>
-            <div className="h-full p-8 rounded-xl bg-rfk-surface border border-rfk-red/45 flex flex-col justify-between">
+            <div className="h-full p-5 sm:p-8 rounded-xl bg-rfk-surface border border-rfk-red/45 flex flex-col justify-between">
               <div>
                 <div className="inline-flex items-center gap-2 px-3 py-1 rounded bg-rfk-red/20 text-rfk-red-light text-xs sm:text-sm font-heading font-semibold tracking-wider mb-4 border border-rfk-red/30">
                   <Radio className="w-3.5 h-3.5" aria-hidden="true" />
@@ -88,7 +88,7 @@ export default function SystemSection() {
                   Sistem diaktifkan secara manual melalui kabel penarik darurat. Media RFK Hartindo AF11E dari tabung 4 kg dialirkan melalui pipa tembaga menuju nosel di area yang dilindungi. Aktivasi tidak bergantung pada kelistrikan kendaraan.
                 </p>
               </div>
-              <div className="pt-4 border-t border-rfk-border/40 text-xs sm:text-sm text-rfk-silver-light font-mono flex items-center justify-between">
+              <div className="pt-4 border-t border-rfk-border/40 text-xs sm:text-sm text-rfk-silver-light font-mono flex flex-wrap items-center justify-between gap-2">
                 <span>Cakupan: ruang mesin dan tangki bahan bakar</span>
                 <span className="text-rfk-red-light font-bold">Aktivasi mekanis</span>
               </div>
@@ -155,7 +155,7 @@ export default function SystemSection() {
 
         {/* Technical Consultation CTA Banner */}
         <ScrollReveal>
-          <div className="p-8 rounded-xl bg-gradient-to-r from-rfk-charcoal/90 via-rfk-surface to-rfk-charcoal/90 border border-rfk-border flex flex-col sm:flex-row items-center justify-between gap-6 text-center sm:text-left">
+          <div className="p-5 sm:p-8 rounded-xl bg-gradient-to-r from-rfk-charcoal/90 via-rfk-surface to-rfk-charcoal/90 border border-rfk-border flex flex-col sm:flex-row items-center justify-between gap-6 text-center sm:text-left">
             <div>
               <h4 className="font-heading font-extrabold text-xl sm:text-2xl uppercase text-rfk-white tracking-wider mb-1">
                 Butuh Konfigurasi Khusus untuk Mobil Anda?
@@ -166,7 +166,7 @@ export default function SystemSection() {
             </div>
             <a
               href="#kontak"
-              className="rfk-cta-sheen inline-flex items-center justify-center bg-rfk-red hover:bg-rfk-red-dark text-rfk-white font-heading font-bold text-sm sm:text-base tracking-wider uppercase px-7 py-4 rounded transition-[transform,background-color] duration-200 hover:-translate-y-0.5 shrink-0 focus-visible:ring-2 focus-visible:ring-rfk-white min-h-[48px]"
+              className="rfk-cta-sheen w-full sm:w-auto inline-flex items-center justify-center bg-rfk-red hover:bg-rfk-red-dark text-rfk-white font-heading font-bold text-sm sm:text-base tracking-wider uppercase px-6 sm:px-7 py-4 rounded transition-[transform,background-color] duration-200 hover:-translate-y-0.5 shrink-0 focus-visible:ring-2 focus-visible:ring-rfk-white min-h-[48px]"
             >
               <span>DISKUSIKAN INSTALASI</span>
             </a>

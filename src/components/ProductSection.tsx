@@ -53,7 +53,7 @@ export default function ProductSection() {
           <div
             role="tablist"
             aria-label="Pilihan Kapasitas Tabung RFK"
-            className="flex flex-wrap gap-3 mb-10 border-b border-rfk-border/60 pb-4"
+            className="flex flex-wrap gap-2.5 sm:gap-3 mb-8 sm:mb-10 border-b border-rfk-border/60 pb-4"
           >
             {CANISTER_PRODUCTS.map((prod, index) => {
               const isSelected = prod.id === activeId;
@@ -68,7 +68,7 @@ export default function ProductSection() {
                   tabIndex={isSelected ? 0 : -1}
                   onClick={() => setActiveId(prod.id)}
                   onKeyDown={(e) => handleTabKeyDown(e, index)}
-                  className={`min-h-[46px] px-5 sm:px-6 py-3 rounded-lg font-heading font-bold tracking-wider text-sm sm:text-base transition-all duration-200 flex items-center gap-2.5 sm:gap-3 border focus:outline-none focus-visible:ring-2 focus-visible:ring-rfk-red ${
+                  className={`min-h-[44px] flex-1 sm:flex-none px-3.5 sm:px-6 py-2.5 sm:py-3 rounded-lg font-heading font-bold tracking-wider text-sm sm:text-base transition-all duration-200 flex flex-wrap items-center justify-center sm:justify-start gap-2 sm:gap-3 border focus:outline-none focus-visible:ring-2 focus-visible:ring-rfk-red ${
                     isSelected
                       ? "bg-rfk-red text-rfk-white border-rfk-red shadow-lg shadow-rfk-red/20"
                       : "bg-rfk-surface/80 text-rfk-silver border-rfk-border hover:text-rfk-white hover:border-rfk-silver"
@@ -97,7 +97,7 @@ export default function ProductSection() {
             id={`panel-${activeProduct.id}`}
             role="tabpanel"
             aria-labelledby={`tab-${activeProduct.id}`}
-            className="relative overflow-hidden grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center p-6 sm:p-8 md:p-12 rounded-2xl bg-rfk-surface border border-rfk-border shadow-xl"
+            className="relative overflow-hidden grid grid-cols-1 lg:grid-cols-12 gap-6 sm:gap-8 lg:gap-12 items-center p-4 sm:p-8 md:p-12 rounded-2xl bg-rfk-surface border border-rfk-border shadow-xl"
           >
             {/* Canister Render Image */}
             <div className="lg:col-span-6 flex justify-center items-center">
@@ -118,7 +118,7 @@ export default function ProductSection() {
                   className={`animate-rfk-product-swap relative w-full h-full flex items-center justify-center ${
                     activeProduct.id === "rfk-4kg"
                       ? "rounded-xl overflow-hidden"
-                      : "min-h-[340px] sm:min-h-[440px] md:min-h-[500px] lg:min-h-[540px]"
+                      : "min-h-[240px] sm:min-h-[440px] md:min-h-[500px] lg:min-h-[540px]"
                   }`}
                 >
                   <Image
@@ -143,7 +143,7 @@ export default function ProductSection() {
                 </span>
               </div>
 
-              <h3 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold font-heading text-rfk-white tracking-tight mb-2">
+              <h3 className="text-2xl sm:text-4xl lg:text-5xl font-extrabold font-heading text-rfk-white tracking-tight mb-2">
                 {activeProduct.name}
               </h3>
 
@@ -169,33 +169,33 @@ export default function ProductSection() {
               </div>
 
               {/* Technical Specs Key Values Grid */}
-              <div className="grid grid-cols-2 sm:grid-cols-3 gap-3 mb-8">
-                <div className="p-3.5 rounded-lg bg-rfk-charcoal/60 border border-rfk-border/50 hover:border-rfk-red/40 hover:-translate-y-0.5 transition-all duration-200">
+              <div className="grid grid-cols-2 sm:grid-cols-3 gap-2.5 sm:gap-3 mb-8">
+                <div className="p-3 sm:p-3.5 rounded-lg bg-rfk-charcoal/60 border border-rfk-border/50 hover:border-rfk-red/40 hover:-translate-y-0.5 transition-all duration-200">
                   <div className="flex items-center gap-1.5 text-rfk-silver-light text-xs uppercase font-heading font-semibold mb-1">
-                    <Shield className="w-4 h-4 text-rfk-red-light" aria-hidden="true" />
+                    <Shield className="w-4 h-4 text-rfk-red-light shrink-0" aria-hidden="true" />
                     <span>Kelas Pemadaman</span>
                   </div>
-                  <div className="text-base sm:text-lg font-bold text-rfk-white font-heading">
+                  <div className="text-sm sm:text-lg font-bold text-rfk-white font-heading">
                     {activeProduct.specs.fireRating}
                   </div>
                 </div>
 
-                <div className="p-3.5 rounded-lg bg-rfk-charcoal/60 border border-rfk-border/50 hover:border-rfk-red/40 hover:-translate-y-0.5 transition-all duration-200">
+                <div className="p-3 sm:p-3.5 rounded-lg bg-rfk-charcoal/60 border border-rfk-border/50 hover:border-rfk-red/40 hover:-translate-y-0.5 transition-all duration-200">
                   <div className="flex items-center gap-1.5 text-rfk-silver-light text-xs uppercase font-heading font-semibold mb-1">
-                    <Gauge className="w-4 h-4 text-rfk-red-light" aria-hidden="true" />
+                    <Gauge className="w-4 h-4 text-rfk-red-light shrink-0" aria-hidden="true" />
                     <span>Tekanan Kerja</span>
                   </div>
-                  <div className="text-base sm:text-lg font-bold text-rfk-white font-heading">
+                  <div className="text-sm sm:text-lg font-bold text-rfk-white font-heading">
                     {activeProduct.specs.workingPressure}
                   </div>
                 </div>
 
-                <div className="p-3.5 rounded-lg bg-rfk-charcoal/60 border border-rfk-border/50 hover:border-rfk-red/40 hover:-translate-y-0.5 transition-all duration-200">
+                <div className="p-3 sm:p-3.5 rounded-lg bg-rfk-charcoal/60 border border-rfk-border/50 hover:border-rfk-red/40 hover:-translate-y-0.5 transition-all duration-200 col-span-2 sm:col-span-1">
                   <div className="flex items-center gap-1.5 text-rfk-silver-light text-xs uppercase font-heading font-semibold mb-1">
-                    <Thermometer className="w-4 h-4 text-rfk-red-light" aria-hidden="true" />
+                    <Thermometer className="w-4 h-4 text-rfk-red-light shrink-0" aria-hidden="true" />
                     <span>Suhu Operasional</span>
                   </div>
-                  <div className="text-base sm:text-lg font-bold text-rfk-white font-heading">
+                  <div className="text-sm sm:text-lg font-bold text-rfk-white font-heading">
                     {activeProduct.specs.operatingTemp}
                   </div>
                 </div>
@@ -215,7 +215,7 @@ export default function ProductSection() {
               <div>
                 <a
                   href={`#kontak`}
-                  className="inline-flex items-center justify-center bg-rfk-red hover:bg-rfk-red-dark text-rfk-white font-heading font-bold text-sm sm:text-base tracking-wider px-7 py-4 rounded transition-colors duration-200 focus-visible:ring-2 focus-visible:ring-rfk-white min-h-[48px]"
+                  className="w-full sm:w-auto inline-flex items-center justify-center text-center bg-rfk-red hover:bg-rfk-red-dark text-rfk-white font-heading font-bold text-sm sm:text-base tracking-wider px-5 sm:px-7 py-4 rounded transition-colors duration-200 focus-visible:ring-2 focus-visible:ring-rfk-white min-h-[48px]"
                 >
                   <span>{activeProduct.ctaLabel}</span>
                 </a>

@@ -42,7 +42,7 @@ export default function ShowcaseSection() {
                 {/* Image Container with Hover Zoom & Sheen */}
                 <Link
                   href={`/showcase/${item.slug}/`}
-                  className="relative w-full aspect-[16/10] overflow-hidden bg-rfk-black block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rfk-red"
+                  className="relative w-full aspect-[4/3] sm:aspect-[16/10] overflow-hidden bg-rfk-black block focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-rfk-red"
                 >
                   <Image
                     src={item.coverImage}
@@ -67,18 +67,18 @@ export default function ShowcaseSection() {
                   </div>
 
                   {/* Bottom Overlay Info on Image */}
-                  <div className="absolute bottom-4 left-4 right-4 z-10 transition-transform duration-300 group-hover:translate-y-[-2px]">
-                    <div className="text-xs sm:text-sm font-mono text-rfk-red-light tracking-wider uppercase mb-1">
+                  <div className="absolute bottom-3.5 left-4 right-4 sm:bottom-4 z-10 transition-transform duration-300 group-hover:translate-y-[-2px]">
+                    <div className="text-xs sm:text-sm font-mono text-rfk-red-light tracking-wider uppercase mb-0.5 sm:mb-1">
                       {item.categoryTag}
                     </div>
-                    <h3 className="text-2xl sm:text-3xl font-extrabold uppercase font-heading text-rfk-white tracking-tight drop-shadow-md">
+                    <h3 className="text-xl sm:text-3xl font-extrabold uppercase font-heading text-rfk-white tracking-tight drop-shadow-md">
                       {item.title}
                     </h3>
                   </div>
                 </Link>
 
                 {/* Card Body Content */}
-                <div className="p-6 sm:p-8 flex-1 flex flex-col justify-between">
+                <div className="p-5 sm:p-8 flex-1 flex flex-col justify-between">
                   <div>
                     <p className="text-base text-rfk-silver-light font-sans leading-relaxed mb-6">
                       {item.cardSummary}
@@ -112,7 +112,7 @@ export default function ShowcaseSection() {
                     </span>
                     <Link
                       href={`/showcase/${item.slug}/`}
-                      className="inline-flex items-center justify-center gap-2 bg-rfk-red hover:bg-rfk-red-dark text-rfk-white font-heading font-bold text-sm uppercase tracking-wider px-6 py-3 rounded transition-colors duration-200 focus-visible:ring-2 focus-visible:ring-rfk-white min-h-[44px]"
+                      className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-rfk-red hover:bg-rfk-red-dark text-rfk-white font-heading font-bold text-sm uppercase tracking-wider px-5 sm:px-6 py-3 rounded transition-colors duration-200 focus-visible:ring-2 focus-visible:ring-rfk-white min-h-[44px]"
                     >
                       <span>
                         LIHAT DETAIL INSTALASI<span className="sr-only"> {item.title}</span>

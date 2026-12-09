@@ -33,7 +33,7 @@ export default function SpecsSection() {
         </div>
 
         {/* Certification Badges Row */}
-        <div className="grid grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4 mb-12">
+        <div className="grid grid-cols-1 min-[360px]:grid-cols-2 md:grid-cols-4 gap-3 sm:gap-4 mb-12">
           {certifications.map((cert) => (
             <div
               key={cert.title}
@@ -54,7 +54,7 @@ export default function SpecsSection() {
 
         {/* Specifications Data Table */}
         <div className="rounded-2xl border border-rfk-border/80 bg-rfk-surface/90 overflow-hidden shadow-2xl">
-          <div className="p-6 sm:p-8 border-b border-rfk-border/70 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+          <div className="p-5 sm:p-8 border-b border-rfk-border/70 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
             <div>
               <h3 className="font-heading font-bold uppercase text-xl sm:text-2xl text-rfk-white tracking-wider">
                 Spesifikasi Teknis Produk RFK Hartindo AF11E
@@ -63,7 +63,7 @@ export default function SpecsSection() {
                 Kesesuaian parameter produk Racing Fire Killer Hartindo AF11E 2026
               </p>
             </div>
-            <div className="inline-flex items-center gap-2 px-3.5 py-2 rounded bg-rfk-black/80 border border-rfk-border text-sm font-mono text-rfk-silver-light">
+            <div className="inline-flex flex-wrap items-center gap-2 px-3.5 py-2 rounded bg-rfk-black/80 border border-rfk-border text-xs sm:text-sm font-mono text-rfk-silver-light">
               <span>Kode Batang Resmi:</span>
               <span className="text-rfk-white font-bold">8 50026 73854 2</span>
             </div>
